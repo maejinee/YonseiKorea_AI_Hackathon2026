@@ -1,0 +1,32 @@
+공식 엔진 대전 12경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[ 1/12] 시드 0    연세 codex_bot3 vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3) 승 24:13  160턴 점수 판정  · 응답 최대 Y 22ms / K 3ms (첫 턴 76 / 33ms)
+[ 2/12] 시드 0    연세 team/test_submission_a1.zip vs 고려 codex_bot3
+    → 연세(team/test_submission_a1.zip) 승 26:6   160턴 점수 판정  · 응답 최대 Y 1ms / K 11ms (첫 턴 35 / 75ms)
+[ 3/12] 시드 1    연세 codex_bot3 vs 고려 team/test_submission_a1.zip
+    → 고려(team/test_submission_a1.zip) 승  0:34  147턴 즉시 승리  · 응답 최대 Y 11ms / K 1ms (첫 턴 78 / 34ms)
+[ 4/12] 시드 1    연세 team/test_submission_a1.zip vs 고려 codex_bot3
+    → 고려(codex_bot3) 승  5:30  160턴 점수 판정  · 응답 최대 Y 1ms / K 11ms (첫 턴 35 / 76ms)
+[ 5/12] 시드 2    연세 codex_bot3 vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3) 승 41:0   116턴 즉시 승리  · 응답 최대 Y 11ms / K 1ms (첫 턴 79 / 34ms)
+[ 6/12] 시드 2    연세 team/test_submission_a1.zip vs 고려 codex_bot3
+    → 고려(codex_bot3) 승  0:41  133턴 즉시 승리  · 응답 최대 Y 1ms / K 11ms (첫 턴 36 / 78ms)
+[ 7/12] 시드 3    연세 codex_bot3 vs 고려 team/test_submission_a1.zip
+    → 고려(team/test_submission_a1.zip) 승  0:30  102턴 즉시 승리  · 응답 최대 Y 11ms / K 1ms (첫 턴 77 / 34ms)
+[ 8/12] 시드 3    연세 team/test_submission_a1.zip vs 고려 codex_bot3
+    → 고려(codex_bot3) 승  0:31  103턴 즉시 승리  · 응답 최대 Y 1ms / K 11ms (첫 턴 36 / 77ms)
+[ 9/12] 시드 4    연세 codex_bot3 vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3) 승 33:14  160턴 점수 판정  · 응답 최대 Y 19ms / K 1ms (첫 턴 78 / 34ms)
+[10/12] 시드 4    연세 team/test_submission_a1.zip vs 고려 codex_bot3
+    → 고려(codex_bot3) 승  0:45  80턴 즉시 승리  · 응답 최대 Y 1ms / K 12ms (첫 턴 36 / 77ms)
+[11/12] 시드 5    연세 codex_bot3 vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3) 승 22:9   160턴 점수 판정  · 응답 최대 Y 11ms / K 1ms (첫 턴 79 / 35ms)
+[12/12] 시드 5    연세 team/test_submission_a1.zip vs 고려 codex_bot3
+    → 고려(codex_bot3) 승  9:24  160턴 점수 판정  · 응답 최대 Y 1ms / K 11ms (첫 턴 35 / 77ms)
+
+요약 (12경기, 진영 합산)
+  codex_bot3     9승 0무 3패 · 평균 점수차 +13.1
+  team/test_submission_a1.zip 3승 0무 9패 · 평균 점수차 -13.1
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 22ms (제한 300) · 첫 턴 최대 79ms (제한 3000)
+JSON: out/codex_bot3/reports/dev-v2-a1.json

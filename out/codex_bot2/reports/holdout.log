@@ -1,0 +1,108 @@
+공식 엔진 대전 50경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[ 1/50] 시드 100  연세 codex_bot2 vs 고려 codex
+    → 고려(codex) 승      16:19  160턴 점수 판정  · 응답 최대 Y 5ms / K 3ms (첫 턴 50 / 32ms)
+[ 2/50] 시드 100  연세 codex vs 고려 codex_bot2
+    → 연세(codex) 승      28:3   160턴 점수 판정  · 응답 최대 Y 3ms / K 5ms (첫 턴 32 / 47ms)
+[ 3/50] 시드 101  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 30:0   126턴 즉시 승리  · 응답 최대 Y 7ms / K 3ms (첫 턴 49 / 31ms)
+[ 4/50] 시드 101  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:31  84턴 즉시 승리  · 응답 최대 Y 3ms / K 7ms (첫 턴 33 / 48ms)
+[ 5/50] 시드 102  연세 codex_bot2 vs 고려 codex
+    → 고려(codex) 승      13:21  160턴 점수 판정  · 응답 최대 Y 8ms / K 3ms (첫 턴 48 / 31ms)
+[ 6/50] 시드 102  연세 codex vs 고려 codex_bot2
+    → 연세(codex) 승      34:0   147턴 즉시 승리  · 응답 최대 Y 3ms / K 7ms (첫 턴 32 / 47ms)
+[ 7/50] 시드 103  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 32:0   102턴 즉시 승리  · 응답 최대 Y 14ms / K 14ms (첫 턴 48 / 31ms)
+[ 8/50] 시드 103  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:25  70턴 즉시 승리  · 응답 최대 Y 3ms / K 6ms (첫 턴 33 / 48ms)
+[ 9/50] 시드 104  연세 codex_bot2 vs 고려 codex
+    → 고려(codex) 승       0:27  102턴 즉시 승리  · 응답 최대 Y 7ms / K 3ms (첫 턴 49 / 31ms)
+[10/50] 시드 104  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:26  135턴 즉시 승리  · 응답 최대 Y 3ms / K 7ms (첫 턴 33 / 48ms)
+[11/50] 시드 105  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 14:13  160턴 점수 판정  · 응답 최대 Y 7ms / K 3ms (첫 턴 49 / 32ms)
+[12/50] 시드 105  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:27  144턴 즉시 승리  · 응답 최대 Y 3ms / K 7ms (첫 턴 32 / 47ms)
+[13/50] 시드 106  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 18:10  160턴 점수 판정  · 응답 최대 Y 7ms / K 3ms (첫 턴 48 / 31ms)
+[14/50] 시드 106  연세 codex vs 고려 codex_bot2
+    → 연세(codex) 승      29:6   160턴 점수 판정  · 응답 최대 Y 3ms / K 6ms (첫 턴 32 / 47ms)
+[15/50] 시드 107  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 29:6   160턴 점수 판정  · 응답 최대 Y 8ms / K 3ms (첫 턴 49 / 31ms)
+[16/50] 시드 107  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  6:29  160턴 점수 판정  · 응답 최대 Y 3ms / K 8ms (첫 턴 32 / 47ms)
+[17/50] 시드 108  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 26:13  160턴 점수 판정  · 응답 최대 Y 6ms / K 3ms (첫 턴 48 / 31ms)
+[18/50] 시드 108  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  8:33  160턴 점수 판정  · 응답 최대 Y 3ms / K 6ms (첫 턴 32 / 46ms)
+[19/50] 시드 109  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 36:0   112턴 즉시 승리  · 응답 최대 Y 7ms / K 4ms (첫 턴 48 / 30ms)
+[20/50] 시드 109  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:35  116턴 즉시 승리  · 응답 최대 Y 4ms / K 7ms (첫 턴 32 / 47ms)
+[21/50] 시드 110  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 34:0   137턴 즉시 승리  · 응답 최대 Y 6ms / K 3ms (첫 턴 48 / 31ms)
+[22/50] 시드 110  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:28  91턴 즉시 승리  · 응답 최대 Y 3ms / K 7ms (첫 턴 33 / 47ms)
+[23/50] 시드 111  연세 codex_bot2 vs 고려 codex
+    → 고려(codex) 승      13:22  160턴 점수 판정  · 응답 최대 Y 7ms / K 3ms (첫 턴 49 / 31ms)
+[24/50] 시드 111  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:34  113턴 즉시 승리  · 응답 최대 Y 4ms / K 7ms (첫 턴 32 / 47ms)
+[25/50] 시드 112  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 35:0   122턴 즉시 승리  · 응답 최대 Y 7ms / K 3ms (첫 턴 48 / 31ms)
+[26/50] 시드 112  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승 10:29  160턴 점수 판정  · 응답 최대 Y 3ms / K 7ms (첫 턴 32 / 47ms)
+[27/50] 시드 113  연세 codex_bot2 vs 고려 codex
+    → 고려(codex) 승       1:31  160턴 점수 판정  · 응답 최대 Y 6ms / K 3ms (첫 턴 48 / 31ms)
+[28/50] 시드 113  연세 codex vs 고려 codex_bot2
+    → 연세(codex) 승      36:0   123턴 즉시 승리  · 응답 최대 Y 3ms / K 7ms (첫 턴 33 / 47ms)
+[29/50] 시드 114  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 28:9   160턴 점수 판정  · 응답 최대 Y 29ms / K 26ms (첫 턴 49 / 31ms)
+[30/50] 시드 114  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:35  140턴 즉시 승리  · 응답 최대 Y 3ms / K 8ms (첫 턴 32 / 47ms)
+[31/50] 시드 115  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 39:2   160턴 점수 판정  · 응답 최대 Y 7ms / K 3ms (첫 턴 48 / 31ms)
+[32/50] 시드 115  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:39  109턴 즉시 승리  · 응답 최대 Y 3ms / K 6ms (첫 턴 32 / 47ms)
+[33/50] 시드 116  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 31:0   100턴 즉시 승리  · 응답 최대 Y 6ms / K 3ms (첫 턴 49 / 31ms)
+[34/50] 시드 116  연세 codex vs 고려 codex_bot2
+    → 연세(codex) 승      22:0   143턴 즉시 승리  · 응답 최대 Y 3ms / K 6ms (첫 턴 32 / 47ms)
+[35/50] 시드 117  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 37:0   87턴 즉시 승리  · 응답 최대 Y 6ms / K 3ms (첫 턴 48 / 31ms)
+[36/50] 시드 117  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:37  95턴 즉시 승리  · 응답 최대 Y 3ms / K 6ms (첫 턴 32 / 47ms)
+[37/50] 시드 118  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 33:0   92턴 즉시 승리  · 응답 최대 Y 7ms / K 3ms (첫 턴 49 / 31ms)
+[38/50] 시드 118  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:33  77턴 즉시 승리  · 응답 최대 Y 3ms / K 7ms (첫 턴 32 / 47ms)
+[39/50] 시드 119  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 29:0   106턴 즉시 승리  · 응답 최대 Y 6ms / K 3ms (첫 턴 49 / 31ms)
+[40/50] 시드 119  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:30  81턴 즉시 승리  · 응답 최대 Y 3ms / K 6ms (첫 턴 33 / 47ms)
+[41/50] 시드 120  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 31:0   59턴 즉시 승리  · 응답 최대 Y 6ms / K 3ms (첫 턴 48 / 30ms)
+[42/50] 시드 120  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:29  94턴 즉시 승리  · 응답 최대 Y 3ms / K 6ms (첫 턴 32 / 47ms)
+[43/50] 시드 121  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 19:10  160턴 점수 판정  · 응답 최대 Y 7ms / K 3ms (첫 턴 48 / 31ms)
+[44/50] 시드 121  연세 codex vs 고려 codex_bot2
+    → 연세(codex) 승      20:4   160턴 점수 판정  · 응답 최대 Y 3ms / K 6ms (첫 턴 32 / 47ms)
+[45/50] 시드 122  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 31:0   94턴 즉시 승리  · 응답 최대 Y 8ms / K 3ms (첫 턴 48 / 31ms)
+[46/50] 시드 122  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:30  152턴 즉시 승리  · 응답 최대 Y 4ms / K 7ms (첫 턴 32 / 47ms)
+[47/50] 시드 123  연세 codex_bot2 vs 고려 codex
+    → 연세(codex_bot2) 승 34:0   130턴 즉시 승리  · 응답 최대 Y 7ms / K 3ms (첫 턴 49 / 31ms)
+[48/50] 시드 123  연세 codex vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:33  100턴 즉시 승리  · 응답 최대 Y 3ms / K 6ms (첫 턴 32 / 47ms)
+[49/50] 시드 124  연세 codex_bot2 vs 고려 codex
+    → 고려(codex) 승       0:34  156턴 즉시 승리  · 응답 최대 Y 6ms / K 3ms (첫 턴 48 / 31ms)
+[50/50] 시드 124  연세 codex vs 고려 codex_bot2
+    → 연세(codex) 승      38:0   146턴 즉시 승리  · 응답 최대 Y 3ms / K 6ms (첫 턴 32 / 47ms)
+
+요약 (50경기, 진영 합산)
+  codex_bot2     37승 0무 13패 · 평균 점수차 +14.7
+  codex          13승 0무 37패 · 평균 점수차 -14.7
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 29ms (제한 300) · 첫 턴 최대 50ms (제한 3000)
+JSON: out/codex_bot2/reports/holdout.json

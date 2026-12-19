@@ -1,0 +1,10 @@
+#define A4_DEFAULT_SPEC "xs=2&op_nopp=4&fp=0&sc=1&sc_cset=3&roll_ncand=32&sc_mset=1&sc_hba=1&roll_opp=4&roll_any=1&roll_order=1&roll_prune=2&roll_opp=3&roll_h=8"
+// a4 (C++): exact port of strategies/bots/a4fC.py (base policy B+fp, first-turn opening search, rollout
+// policy switching). Kit submission entry; build: c++ -std=c++20 -O2 -I <root> main.cpp
+#include "cpp/bots/a4/entry.hpp"
+
+#ifndef A4_DEFAULT_SPEC
+#define A4_DEFAULT_SPEC ""
+#endif
+
+int main(int argc, char** argv) { return a4::entry(argc, argv, A4_DEFAULT_SPEC); }

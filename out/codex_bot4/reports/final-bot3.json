@@ -1,0 +1,618 @@
+{
+  "summary": {
+    "codex_bot4/codex_bot4.zip": {
+      "W": 7,
+      "D": 0,
+      "L": 13,
+      "margin": -138
+    },
+    "codex_bot3": {
+      "W": 13,
+      "D": 0,
+      "L": 7,
+      "margin": 138
+    }
+  },
+  "matches": [
+    {
+      "seed": 400,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "K",
+        "reason": "score",
+        "score": {
+          "Y": 7,
+          "K": 20
+        },
+        "turns": 160,
+        "seed": 400
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 231.48,
+          "max_response_ms": 119.14
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 87.57,
+          "max_response_ms": 25.22
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s400_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 400,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 27
+        },
+        "turns": 63,
+        "seed": 400
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.5,
+          "max_response_ms": 22.21
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 204.8,
+          "max_response_ms": 109.49
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s400_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    },
+    {
+      "seed": 401,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 29
+        },
+        "turns": 84,
+        "seed": 401
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 213.04,
+          "max_response_ms": 97.95
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 67.73,
+          "max_response_ms": 21.67
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s401_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 401,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 29,
+          "K": 0
+        },
+        "turns": 136,
+        "seed": 401
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 68.72,
+          "max_response_ms": 22.35
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 209.89,
+          "max_response_ms": 104.95
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s401_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    },
+    {
+      "seed": 402,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "K",
+        "reason": "score",
+        "score": {
+          "Y": 19,
+          "K": 22
+        },
+        "turns": 160,
+        "seed": 402
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 220.04,
+          "max_response_ms": 144.73
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 68.24,
+          "max_response_ms": 22.0
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s402_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 402,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "score",
+        "score": {
+          "Y": 22,
+          "K": 19
+        },
+        "turns": 160,
+        "seed": 402
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.45,
+          "max_response_ms": 20.41
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 217.32,
+          "max_response_ms": 94.5
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s402_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    },
+    {
+      "seed": 403,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "K",
+        "reason": "score",
+        "score": {
+          "Y": 4,
+          "K": 31
+        },
+        "turns": 160,
+        "seed": 403
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 231.87,
+          "max_response_ms": 98.37
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 68.46,
+          "max_response_ms": 20.81
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s403_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 403,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 34
+        },
+        "turns": 100,
+        "seed": 403
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 73.12,
+          "max_response_ms": 25.18
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 233.26,
+          "max_response_ms": 105.2
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s403_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    },
+    {
+      "seed": 404,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 31
+        },
+        "turns": 119,
+        "seed": 404
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 215.38,
+          "max_response_ms": 90.13
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.22,
+          "max_response_ms": 20.8
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s404_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 404,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 29
+        },
+        "turns": 27,
+        "seed": 404
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.23,
+          "max_response_ms": 22.84
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 213.13,
+          "max_response_ms": 90.37
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s404_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    },
+    {
+      "seed": 405,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 34
+        },
+        "turns": 118,
+        "seed": 405
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 202.73,
+          "max_response_ms": 116.97
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.06,
+          "max_response_ms": 40.06
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s405_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 405,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 34,
+          "K": 0
+        },
+        "turns": 102,
+        "seed": 405
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.97,
+          "max_response_ms": 19.25
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 202.17,
+          "max_response_ms": 95.77
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s405_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    },
+    {
+      "seed": 406,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "Y",
+        "reason": "score",
+        "score": {
+          "Y": 17,
+          "K": 12
+        },
+        "turns": 160,
+        "seed": 406
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 213.82,
+          "max_response_ms": 91.57
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 66.98,
+          "max_response_ms": 20.71
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s406_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 406,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 27,
+          "K": 0
+        },
+        "turns": 145,
+        "seed": 406
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.5,
+          "max_response_ms": 20.54
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 213.25,
+          "max_response_ms": 91.75
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s406_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    },
+    {
+      "seed": 407,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 37,
+          "K": 0
+        },
+        "turns": 125,
+        "seed": 407
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 224.17,
+          "max_response_ms": 95.29
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 68.29,
+          "max_response_ms": 19.21
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s407_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 407,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 38
+        },
+        "turns": 138,
+        "seed": 407
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.4,
+          "max_response_ms": 20.62
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 225.49,
+          "max_response_ms": 91.27
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s407_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    },
+    {
+      "seed": 408,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 37
+        },
+        "turns": 79,
+        "seed": 408
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 215.8,
+          "max_response_ms": 100.1
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 68.47,
+          "max_response_ms": 20.74
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s408_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 408,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 37,
+          "K": 0
+        },
+        "turns": 77,
+        "seed": 408
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 70.13,
+          "max_response_ms": 25.72
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 213.68,
+          "max_response_ms": 116.83
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s408_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    },
+    {
+      "seed": 409,
+      "Y": "codex_bot4/codex_bot4.zip",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 33,
+          "K": 0
+        },
+        "turns": 100,
+        "seed": 409
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 215.51,
+          "max_response_ms": 111.97
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 72.07,
+          "max_response_ms": 19.22
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s409_codex_bot4_codex_bot4_zip-vs-codex_bot3.json"
+    },
+    {
+      "seed": 409,
+      "Y": "codex_bot3",
+      "K": "codex_bot4/codex_bot4.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 37,
+          "K": 0
+        },
+        "turns": 124,
+        "seed": 409
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.8,
+          "max_response_ms": 19.33
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 208.67,
+          "max_response_ms": 90.71
+        }
+      },
+      "replay": "out/codex_bot4/replays/final-bot3/s409_codex_bot3-vs-codex_bot4_codex_bot4_zip.json"
+    }
+  ]
+}

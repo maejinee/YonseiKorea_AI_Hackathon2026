@@ -1,0 +1,108 @@
+공식 엔진 대전 50경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[ 1/50] 시드 200  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 31:8   160턴 점수 판정  · 응답 최대 Y 19ms / K 1ms (첫 턴 79 / 34ms)
+[ 2/50] 시드 200  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승 14:25  160턴 점수 판정  · 응답 최대 Y 3ms / K 21ms (첫 턴 36 / 78ms)
+[ 3/50] 시드 201  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 24:7   160턴 점수 판정  · 응답 최대 Y 20ms / K 1ms (첫 턴 81 / 36ms)
+[ 4/50] 시드 201  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  5:26  160턴 점수 판정  · 응답 최대 Y 1ms / K 39ms (첫 턴 38 / 89ms)
+[ 5/50] 시드 202  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 21:18  160턴 점수 판정  · 응답 최대 Y 39ms / K 3ms (첫 턴 81 / 35ms)
+[ 6/50] 시드 202  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 연세(team/test_submission_a1.zip) 승 27:12  160턴 점수 판정  · 응답 최대 Y 1ms / K 22ms (첫 턴 41 / 83ms)
+[ 7/50] 시드 203  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 고려(team/test_submission_a1.zip) 승  0:33  122턴 즉시 승리  · 응답 최대 Y 22ms / K 1ms (첫 턴 80 / 35ms)
+[ 8/50] 시드 203  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 연세(team/test_submission_a1.zip) 승 33:0   133턴 즉시 승리  · 응답 최대 Y 1ms / K 21ms (첫 턴 36 / 79ms)
+[ 9/50] 시드 204  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 38:0   126턴 즉시 승리  · 응답 최대 Y 33ms / K 1ms (첫 턴 81 / 35ms)
+[10/50] 시드 204  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:38  109턴 즉시 승리  · 응답 최대 Y 1ms / K 20ms (첫 턴 36 / 80ms)
+[11/50] 시드 205  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 21:18  160턴 점수 판정  · 응답 최대 Y 22ms / K 1ms (첫 턴 82 / 36ms)
+[12/50] 시드 205  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 연세(team/test_submission_a1.zip) 승 23:16  160턴 점수 판정  · 응답 최대 Y 1ms / K 21ms (첫 턴 36 / 79ms)
+[13/50] 시드 206  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 36:0   79턴 즉시 승리  · 응답 최대 Y 19ms / K 1ms (첫 턴 81 / 34ms)
+[14/50] 시드 206  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:36  136턴 즉시 승리  · 응답 최대 Y 1ms / K 36ms (첫 턴 36 / 79ms)
+[15/50] 시드 207  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 31:0   92턴 즉시 승리  · 응답 최대 Y 18ms / K 1ms (첫 턴 81 / 35ms)
+[16/50] 시드 207  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:32  151턴 즉시 승리  · 응답 최대 Y 1ms / K 20ms (첫 턴 36 / 79ms)
+[17/50] 시드 208  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 32:0   80턴 즉시 승리  · 응답 최대 Y 18ms / K 1ms (첫 턴 81 / 36ms)
+[18/50] 시드 208  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 연세(team/test_submission_a1.zip) 승 32:0   110턴 즉시 승리  · 응답 최대 Y 1ms / K 18ms (첫 턴 36 / 79ms)
+[19/50] 시드 209  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 27:10  160턴 점수 판정  · 응답 최대 Y 20ms / K 1ms (첫 턴 80 / 34ms)
+[20/50] 시드 209  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  7:26  160턴 점수 판정  · 응답 최대 Y 1ms / K 21ms (첫 턴 36 / 79ms)
+[21/50] 시드 210  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 34:0   134턴 즉시 승리  · 응답 최대 Y 41ms / K 1ms (첫 턴 82 / 35ms)
+[22/50] 시드 210  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 연세(team/test_submission_a1.zip) 승 34:0   153턴 즉시 승리  · 응답 최대 Y 1ms / K 24ms (첫 턴 37 / 80ms)
+[23/50] 시드 211  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 고려(team/test_submission_a1.zip) 승  0:32  84턴 즉시 승리  · 응답 최대 Y 21ms / K 1ms (첫 턴 80 / 35ms)
+[24/50] 시드 211  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:29  64턴 즉시 승리  · 응답 최대 Y 1ms / K 21ms (첫 턴 36 / 78ms)
+[25/50] 시드 212  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 34:0   114턴 즉시 승리  · 응답 최대 Y 22ms / K 1ms (첫 턴 80 / 34ms)
+[26/50] 시드 212  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:34  72턴 즉시 승리  · 응답 최대 Y 1ms / K 22ms (첫 턴 36 / 78ms)
+[27/50] 시드 213  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 33:0   120턴 즉시 승리  · 응답 최대 Y 21ms / K 1ms (첫 턴 80 / 34ms)
+[28/50] 시드 213  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:33  143턴 즉시 승리  · 응답 최대 Y 1ms / K 22ms (첫 턴 36 / 78ms)
+[29/50] 시드 214  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 36:0   104턴 즉시 승리  · 응답 최대 Y 20ms / K 1ms (첫 턴 80 / 35ms)
+[30/50] 시드 214  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:35  91턴 즉시 승리  · 응답 최대 Y 1ms / K 20ms (첫 턴 36 / 79ms)
+[31/50] 시드 215  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 28:7   160턴 점수 판정  · 응답 최대 Y 20ms / K 1ms (첫 턴 80 / 35ms)
+[32/50] 시드 215  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:34  135턴 즉시 승리  · 응답 최대 Y 1ms / K 23ms (첫 턴 36 / 79ms)
+[33/50] 시드 216  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 33:0   120턴 즉시 승리  · 응답 최대 Y 36ms / K 1ms (첫 턴 80 / 35ms)
+[34/50] 시드 216  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:37  116턴 즉시 승리  · 응답 최대 Y 1ms / K 40ms (첫 턴 36 / 78ms)
+[35/50] 시드 217  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 30:0   72턴 즉시 승리  · 응답 최대 Y 34ms / K 1ms (첫 턴 83 / 37ms)
+[36/50] 시드 217  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:31  69턴 즉시 승리  · 응답 최대 Y 1ms / K 19ms (첫 턴 36 / 79ms)
+[37/50] 시드 218  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 21:11  160턴 점수 판정  · 응답 최대 Y 18ms / K 1ms (첫 턴 80 / 34ms)
+[38/50] 시드 218  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승 13:24  160턴 점수 판정  · 응답 최대 Y 1ms / K 19ms (첫 턴 36 / 80ms)
+[39/50] 시드 219  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 39:0   137턴 즉시 승리  · 응답 최대 Y 22ms / K 1ms (첫 턴 81 / 34ms)
+[40/50] 시드 219  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  9:28  160턴 점수 판정  · 응답 최대 Y 11ms / K 21ms (첫 턴 62 / 106ms)
+[41/50] 시드 220  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 35:0   111턴 즉시 승리  · 응답 최대 Y 22ms / K 1ms (첫 턴 80 / 35ms)
+[42/50] 시드 220  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  2:34  160턴 점수 판정  · 응답 최대 Y 1ms / K 22ms (첫 턴 35 / 79ms)
+[43/50] 시드 221  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 25:6   160턴 점수 판정  · 응답 최대 Y 19ms / K 1ms (첫 턴 80 / 35ms)
+[44/50] 시드 221  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승 11:20  160턴 점수 판정  · 응답 최대 Y 1ms / K 19ms (첫 턴 36 / 79ms)
+[45/50] 시드 222  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 31:2   160턴 점수 판정  · 응답 최대 Y 21ms / K 1ms (첫 턴 80 / 35ms)
+[46/50] 시드 222  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  8:25  160턴 점수 판정  · 응답 최대 Y 1ms / K 22ms (첫 턴 36 / 79ms)
+[47/50] 시드 223  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 38:0   103턴 즉시 승리  · 응답 최대 Y 21ms / K 1ms (첫 턴 81 / 34ms)
+[48/50] 시드 223  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  0:37  136턴 즉시 승리  · 응답 최대 Y 1ms / K 22ms (첫 턴 36 / 79ms)
+[49/50] 시드 224  연세 codex_bot3/codex_bot3.zip vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot3/codex_bot3.zip) 승 32:3   160턴 점수 판정  · 응답 최대 Y 23ms / K 1ms (첫 턴 80 / 34ms)
+[50/50] 시드 224  연세 team/test_submission_a1.zip vs 고려 codex_bot3/codex_bot3.zip
+    → 고려(codex_bot3/codex_bot3.zip) 승  5:30  160턴 점수 판정  · 응답 최대 Y 1ms / K 22ms (첫 턴 36 / 79ms)
+
+요약 (50경기, 진영 합산)
+  codex_bot3/codex_bot3.zip 43승 0무 7패 · 평균 점수차 +19.5
+  team/test_submission_a1.zip 7승 0무 43패 · 평균 점수차 -19.5
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 41ms (제한 300) · 첫 턴 최대 106ms (제한 3000)
+JSON: out/codex_bot3/reports/final-a1.json

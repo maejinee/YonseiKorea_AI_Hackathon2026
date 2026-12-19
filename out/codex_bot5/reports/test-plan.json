@@ -1,0 +1,109 @@
+{
+  "purpose": "General strategic improvement, with frozen paired evaluation and explicit negative results.",
+  "development": {
+    "seeds": [
+      1000,
+      1001,
+      1002,
+      1003
+    ],
+    "both_sides": true,
+    "opponents": [
+      "generic_rush",
+      "generic_hold",
+      "generic_expand",
+      "generic_deny",
+      "a1",
+      "bot4"
+    ],
+    "generic_provenance": "Unmodified bot4 generator with a fixed profile wrapper. Shared implementation means these are behavioral stress tests, not independent opponent families.",
+    "round": "phase1"
+  },
+  "ablation": {
+    "seeds": [
+      1000,
+      1001,
+      1002,
+      1003
+    ],
+    "both_sides": true,
+    "comparison": "Full candidate against variants disabling one feature at a time, with identical rivals and map/side pairs.",
+    "planned_features": [
+      "economy_retention_evaluation",
+      "persistent_missions",
+      "deeper_search",
+      "scouting"
+    ],
+    "report": "All outcomes, paired margin deltas and signs aggregated per map, legal-command issues, forfeits, first-turn and regular-turn response maxima.",
+    "round": "phase2"
+  },
+  "final": {
+    "seeds": [
+      1200,
+      1201,
+      1202,
+      1203,
+      1204,
+      1205,
+      1206,
+      1207,
+      1208,
+      1209
+    ],
+    "both_sides": true,
+    "opponents": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "v2",
+      "v8",
+      "bot3",
+      "bot4"
+    ],
+    "untouched_opponent_holdouts_this_iteration": [
+      "a2",
+      "v2",
+      "v8",
+      "bot3"
+    ],
+    "qualification": "a3/a4 become known opponents after the required phase2 diagnosis and revision. Final generalization is primarily evaluated on fresh maps. a2/v2/v8/bot3 are held out in this iteration but were evaluated during bot4 development, so no never-seen historical opponent-family claim is justified. Opponent archives sharing a lineage are not independent strategy families.",
+    "freeze": "Package bytes, every packaged source file and official engine/config hashes saved before any final game. No retuning on final results.",
+    "round": "phase3",
+    "known_opponents_after_diagnosis": [
+      "a1",
+      "a3",
+      "a4",
+      "bot4"
+    ],
+    "comparison": "Evaluate both saved phase1 candidate and revised candidate on identical map/side pairs where feasible; report all results, including regressions."
+  },
+  "safety_checks": [
+    "Scout MOVE2 intermediate cells do not fight or reveal scores; endpoint survivors reveal after combat.",
+    "Future information footprints never invent hidden score values.",
+    "MOVE2 only works for scouts, cannot cross obstacles and cannot chain arrivals.",
+    "Warriors cannot neutralize empty enemy buildings; a surviving friendly flag must capture in two stages.",
+    "Killing a resident enemy flag neutralizes during combat, allowing same-turn capture by a friendly flag.",
+    "Generated actions obey resource and movement source pools.",
+    "Official ZIP validation, Python 3.12 syntax, evaluated artifact identity and outside-folder hash audit."
+  ],
+  "timing": "First smoke match uses one worker. Throughput evaluation may use two independent matches; report this CPU-contention caveat. Official 3000ms/300ms limits remain enforced.",
+  "interpretation": "Explain wins and losses using economic control duration, unit replacement and actual replay events. Do not claim every opponent was beaten or that replay correlations establish a feature's causal benefit.",
+  "phased_revision": "User requested a further general improvement after first a3/a4 diagnosis. Preserve both packages and all results, then compare before/after on fresh maps.",
+  "diagnostic_and_revision": {
+    "round": "phase2",
+    "seeds": [
+      1100,
+      1101,
+      1102,
+      1103
+    ],
+    "both_sides": true,
+    "opponents": [
+      "a3",
+      "a4"
+    ],
+    "process": "Freeze phase1 candidate, evaluate new a3/a4, inspect wins/losses, then improve common strategic principles. These opponents are no longer untouched holdouts afterward. Preserve old candidate ZIP for paired before/after comparisons.",
+    "subsequent_development": "May reuse a3/a4 and phase1/phase2 maps with explicit phase2 labels. No seed 1200..1209 or v8 development games."
+  }
+}

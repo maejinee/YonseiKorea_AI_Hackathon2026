@@ -1,0 +1,48 @@
+공식 엔진 대전 20경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[ 1/20] 시드 400  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 28:0   61턴 즉시 승리  · 응답 최대 Y 95ms / K 5ms (첫 턴 205 / 42ms)
+[ 2/20] 시드 400  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:27  35턴 즉시 승리  · 응답 최대 Y 6ms / K 88ms (첫 턴 43 / 205ms)
+[ 3/20] 시드 401  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 29:0   53턴 즉시 승리  · 응답 최대 Y 89ms / K 6ms (첫 턴 213 / 42ms)
+[ 4/20] 시드 401  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:29  68턴 즉시 승리  · 응답 최대 Y 6ms / K 82ms (첫 턴 42 / 211ms)
+[ 5/20] 시드 402  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 37:0   55턴 즉시 승리  · 응답 최대 Y 87ms / K 7ms (첫 턴 218 / 41ms)
+[ 6/20] 시드 402  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:38  60턴 즉시 승리  · 응답 최대 Y 7ms / K 87ms (첫 턴 42 / 217ms)
+[ 7/20] 시드 403  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 32:3   160턴 점수 판정  · 응답 최대 Y 98ms / K 6ms (첫 턴 229 / 41ms)
+[ 8/20] 시드 403  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:33  63턴 즉시 승리  · 응답 최대 Y 7ms / K 97ms (첫 턴 43 / 230ms)
+[ 9/20] 시드 404  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 29:0   63턴 즉시 승리  · 응답 최대 Y 86ms / K 7ms (첫 턴 214 / 41ms)
+[10/20] 시드 404  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:32  56턴 즉시 승리  · 응답 최대 Y 7ms / K 90ms (첫 턴 43 / 212ms)
+[11/20] 시드 405  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 34:0   69턴 즉시 승리  · 응답 최대 Y 104ms / K 7ms (첫 턴 201 / 41ms)
+[12/20] 시드 405  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:33  69턴 즉시 승리  · 응답 최대 Y 6ms / K 79ms (첫 턴 43 / 200ms)
+[13/20] 시드 406  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 28:0   46턴 즉시 승리  · 응답 최대 Y 78ms / K 6ms (첫 턴 214 / 41ms)
+[14/20] 시드 406  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:27  58턴 즉시 승리  · 응답 최대 Y 7ms / K 80ms (첫 턴 42 / 213ms)
+[15/20] 시드 407  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 36:0   30턴 즉시 승리  · 응답 최대 Y 84ms / K 5ms (첫 턴 222 / 41ms)
+[16/20] 시드 407  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:37  44턴 즉시 승리  · 응답 최대 Y 5ms / K 84ms (첫 턴 42 / 223ms)
+[17/20] 시드 408  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 37:0   62턴 즉시 승리  · 응답 최대 Y 91ms / K 6ms (첫 턴 216 / 42ms)
+[18/20] 시드 408  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:37  54턴 즉시 승리  · 응답 최대 Y 6ms / K 108ms (첫 턴 43 / 213ms)
+[19/20] 시드 409  연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot2
+    → 연세(codex_bot4/codex_bot4.zip) 승 37:0   73턴 즉시 승리  · 응답 최대 Y 91ms / K 6ms (첫 턴 214 / 43ms)
+[20/20] 시드 409  연세 codex_bot2 vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:36  48턴 즉시 승리  · 응답 최대 Y 6ms / K 120ms (첫 턴 43 / 208ms)
+
+요약 (20경기, 진영 합산)
+  codex_bot4/codex_bot4.zip 20승 0무 0패 · 평균 점수차 +32.6
+  codex_bot2     0승 0무 20패 · 평균 점수차 -32.6
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 120ms (제한 300) · 첫 턴 최대 230ms (제한 3000)
+JSON: out/codex_bot4/reports/final-bot2.json

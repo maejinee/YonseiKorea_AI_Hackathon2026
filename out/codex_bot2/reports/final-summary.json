@@ -1,0 +1,51 @@
+{
+  "results": {
+    "holdout": {
+      "codex_bot2": {
+        "W": 37,
+        "D": 0,
+        "L": 13,
+        "margin": 737
+      },
+      "codex": {
+        "W": 13,
+        "D": 0,
+        "L": 37,
+        "margin": -737
+      }
+    },
+    "zip-vs-codex": {
+      "codex_bot2/codex_bot2.zip": {
+        "W": 3,
+        "D": 0,
+        "L": 1,
+        "margin": 65
+      },
+      "codex": {
+        "W": 1,
+        "D": 0,
+        "L": 3,
+        "margin": -65
+      }
+    },
+    "vs-lv2": {
+      "codex_bot2": {
+        "W": 6,
+        "D": 0,
+        "L": 0,
+        "margin": 183
+      },
+      "lv2": {
+        "W": 0,
+        "D": 0,
+        "L": 6,
+        "margin": -183
+      }
+    }
+  },
+  "submission_ok": true,
+  "existing_files_changed": [],
+  "new_files_outside_codex_bot2": [],
+  "zip_bytes": 12256,
+  "regression_tests": 4
+}

@@ -1,0 +1,25 @@
+{
+  "submission": {
+    "ok": true,
+    "language": "python",
+    "issues": [],
+    "zip_matches_sources": true,
+    "python_3_12_syntax": true,
+    "matches_evaluated_package": true,
+    "sha256": "bc3686df6f8f03213604ecc253de15d851df44168a938c40fecdcfeb8d3152d2"
+  },
+  "workspace": {
+    "modified": [],
+    "deleted": [],
+    "unexpected_additions_outside_bot4": [],
+    "original_files_checked": 163,
+    "user_uploaded_files_checked": [
+      "team/test_submission_a2.zip",
+      "team/v8_garrison_20260928_004948.zip"
+    ],
+    "excluded": [
+      "__pycache__",
+      ".DS_Store"
+    ]
+  }
+}

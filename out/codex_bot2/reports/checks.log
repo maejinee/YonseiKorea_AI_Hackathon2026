@@ -1,0 +1,9 @@
+test_both_sides_full_match_legality_and_prediction (test_bot.TestBot.test_both_sides_full_match_legality_and_prediction) ... ok
+test_input_is_not_mutated (test_bot.TestBot.test_input_is_not_mutated) ... ok
+test_teleport_remainder_and_new_production_decode (test_bot.TestBot.test_teleport_remainder_and_new_production_decode) ... ok
+test_unrevealed_scores_do_not_affect_output (test_bot.TestBot.test_unrevealed_scores_do_not_affect_output) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.246s
+
+OK

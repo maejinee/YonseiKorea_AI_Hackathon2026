@@ -1,0 +1,199 @@
+{
+  "seeds": [
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409
+  ],
+  "both_sides": true,
+  "package_sha256": "bc3686df6f8f03213604ecc253de15d851df44168a938c40fecdcfeb8d3152d2",
+  "rivals": {
+    "a2": {
+      "W": 10,
+      "L": 10,
+      "D": 0,
+      "games": 20,
+      "mean_score_margin": 1.35,
+      "sides": {
+        "Y": {
+          "W": 5,
+          "L": 5,
+          "D": 0
+        },
+        "K": {
+          "W": 5,
+          "L": 5,
+          "D": 0
+        }
+      },
+      "max_first_turn_ms": 249.28,
+      "max_regular_turn_ms": 123.54,
+      "issues": [],
+      "warnings": [],
+      "forfeits": []
+    },
+    "v8": {
+      "W": 20,
+      "D": 0,
+      "L": 0,
+      "games": 20,
+      "mean_score_margin": 32.15,
+      "sides": {
+        "Y": {
+          "W": 10,
+          "D": 0,
+          "L": 0
+        },
+        "K": {
+          "W": 10,
+          "D": 0,
+          "L": 0
+        }
+      },
+      "max_first_turn_ms": 235.37,
+      "max_regular_turn_ms": 112.62,
+      "issues": [],
+      "warnings": [],
+      "forfeits": []
+    },
+    "bot3": {
+      "L": 13,
+      "W": 7,
+      "D": 0,
+      "games": 20,
+      "mean_score_margin": -6.9,
+      "sides": {
+        "Y": {
+          "L": 7,
+          "W": 3,
+          "D": 0
+        },
+        "K": {
+          "W": 4,
+          "L": 6,
+          "D": 0
+        }
+      },
+      "max_first_turn_ms": 233.26,
+      "max_regular_turn_ms": 144.73,
+      "issues": [],
+      "warnings": [],
+      "forfeits": []
+    },
+    "a1": {
+      "L": 4,
+      "W": 16,
+      "D": 0,
+      "games": 20,
+      "mean_score_margin": 17.2,
+      "sides": {
+        "Y": {
+          "L": 3,
+          "W": 7,
+          "D": 0
+        },
+        "K": {
+          "W": 9,
+          "L": 1,
+          "D": 0
+        }
+      },
+      "max_first_turn_ms": 232.26,
+      "max_regular_turn_ms": 118.67,
+      "issues": [],
+      "warnings": [],
+      "forfeits": []
+    },
+    "codex": {
+      "W": 20,
+      "D": 0,
+      "L": 0,
+      "games": 20,
+      "mean_score_margin": 32.7,
+      "sides": {
+        "Y": {
+          "W": 10,
+          "D": 0,
+          "L": 0
+        },
+        "K": {
+          "W": 10,
+          "D": 0,
+          "L": 0
+        }
+      },
+      "max_first_turn_ms": 229.14,
+      "max_regular_turn_ms": 111.7,
+      "issues": [],
+      "warnings": [],
+      "forfeits": []
+    },
+    "bot2": {
+      "W": 20,
+      "D": 0,
+      "L": 0,
+      "games": 20,
+      "mean_score_margin": 32.65,
+      "sides": {
+        "Y": {
+          "W": 10,
+          "D": 0,
+          "L": 0
+        },
+        "K": {
+          "W": 10,
+          "D": 0,
+          "L": 0
+        }
+      },
+      "max_first_turn_ms": 229.6,
+      "max_regular_turn_ms": 119.84,
+      "issues": [],
+      "warnings": [],
+      "forfeits": []
+    },
+    "v2": {
+      "W": 20,
+      "D": 0,
+      "L": 0,
+      "games": 20,
+      "mean_score_margin": 32.1,
+      "sides": {
+        "Y": {
+          "W": 10,
+          "D": 0,
+          "L": 0
+        },
+        "K": {
+          "W": 10,
+          "D": 0,
+          "L": 0
+        }
+      },
+      "max_first_turn_ms": 236.63,
+      "max_regular_turn_ms": 109.86,
+      "issues": [],
+      "warnings": [],
+      "forfeits": []
+    }
+  },
+  "overall": {
+    "W": 113,
+    "L": 27,
+    "D": 0,
+    "games": 140,
+    "max_first_turn_ms": 249.28,
+    "max_regular_turn_ms": 144.73
+  },
+  "caveats": [
+    "Ten maps with sides swapped, not twenty independent maps.",
+    "Two matches ran concurrently; competition CPU/memory isolation is not reproduced.",
+    "Win explanations are replay observations, not component ablation results."
+  ]
+}

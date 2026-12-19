@@ -1,0 +1,5605 @@
+{
+  "ok": true,
+  "bot": "py_sample/main.py",
+  "source_sha256": {
+    "_generated.py": "8cf113fe574425e1f761911e59fe43394aad147946b07ed4a837e1da6b25fcfc",
+    "campus_bot.py": "2568119d19d9def58dd824b06eac332f018f23c0dee24ba1ccddf3169a151e7b",
+    "example_lv1.py": "15183b1c05b8daa12212cb2d64fe54dbc81deba69a7e9999b3fac4b3d5ccbc1d",
+    "example_lv2.py": "91c174b0259ea2759d3ff390bb80ff0d6494fbea59003cb5b0a607bf1370bd4f",
+    "main.py": "2e2f3488d25da31b725bf644373a8c01d7616fb5dde34311d01cd081db5a22ef",
+    "mybot_template.py": "6d6ee8564548c9bf81562d60c270b69968813045c900c94ce95b5c261456d43b",
+    "protocol.py": "67a5d27ced038de39d7cd3b069bf01786bf4cc9e6c1d39269d1f7e67b185c194",
+    "search.py": "34cc73421e056d857549d28523ada709c6531152e4a0e08b8f8eddbad5073e45",
+    "strategy.py": "66291c4663e5e5acd559b64aeff5a15a714bc693e37ab5047648f5dc8e2ed7da"
+  },
+  "matches": [
+    {
+      "ok": true,
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 32,
+          "K": 0
+        },
+        "turns": 131,
+        "seed": 7
+      },
+      "bots": {
+        "Y": {
+          "issues": [],
+          "max_response_ms": 31.443249999938416,
+          "max_turn_bytes": 819,
+          "max_turn_lines": 52,
+          "output_usage": {
+            "stdout_bytes": 77546,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 141,
+                "lines": 6
+              },
+              {
+                "turn": 2,
+                "bytes": 172,
+                "lines": 8
+              },
+              {
+                "turn": 3,
+                "bytes": 203,
+                "lines": 10
+              },
+              {
+                "turn": 4,
+                "bytes": 218,
+                "lines": 11
+              },
+              {
+                "turn": 5,
+                "bytes": 264,
+                "lines": 14
+              },
+              {
+                "turn": 6,
+                "bytes": 279,
+                "lines": 15
+              },
+              {
+                "turn": 7,
+                "bytes": 321,
+                "lines": 18
+              },
+              {
+                "turn": 8,
+                "bytes": 306,
+                "lines": 17
+              },
+              {
+                "turn": 9,
+                "bytes": 366,
+                "lines": 21
+              },
+              {
+                "turn": 10,
+                "bytes": 361,
+                "lines": 21
+              },
+              {
+                "turn": 11,
+                "bytes": 346,
+                "lines": 20
+              },
+              {
+                "turn": 12,
+                "bytes": 421,
+                "lines": 25
+              },
+              {
+                "turn": 13,
+                "bytes": 435,
+                "lines": 26
+              },
+              {
+                "turn": 14,
+                "bytes": 434,
+                "lines": 26
+              },
+              {
+                "turn": 15,
+                "bytes": 445,
+                "lines": 27
+              },
+              {
+                "turn": 16,
+                "bytes": 417,
+                "lines": 25
+              },
+              {
+                "turn": 17,
+                "bytes": 398,
+                "lines": 24
+              },
+              {
+                "turn": 18,
+                "bytes": 411,
+                "lines": 25
+              },
+              {
+                "turn": 19,
+                "bytes": 455,
+                "lines": 28
+              },
+              {
+                "turn": 20,
+                "bytes": 411,
+                "lines": 25
+              },
+              {
+                "turn": 21,
+                "bytes": 424,
+                "lines": 26
+              },
+              {
+                "turn": 22,
+                "bytes": 466,
+                "lines": 29
+              },
+              {
+                "turn": 23,
+                "bytes": 491,
+                "lines": 31
+              },
+              {
+                "turn": 24,
+                "bytes": 432,
+                "lines": 27
+              },
+              {
+                "turn": 25,
+                "bytes": 475,
+                "lines": 30
+              },
+              {
+                "turn": 26,
+                "bytes": 530,
+                "lines": 33
+              },
+              {
+                "turn": 27,
+                "bytes": 506,
+                "lines": 31
+              },
+              {
+                "turn": 28,
+                "bytes": 551,
+                "lines": 34
+              },
+              {
+                "turn": 29,
+                "bytes": 530,
+                "lines": 33
+              },
+              {
+                "turn": 30,
+                "bytes": 534,
+                "lines": 34
+              },
+              {
+                "turn": 31,
+                "bytes": 556,
+                "lines": 35
+              },
+              {
+                "turn": 32,
+                "bytes": 573,
+                "lines": 36
+              },
+              {
+                "turn": 33,
+                "bytes": 566,
+                "lines": 36
+              },
+              {
+                "turn": 34,
+                "bytes": 591,
+                "lines": 38
+              },
+              {
+                "turn": 35,
+                "bytes": 569,
+                "lines": 37
+              },
+              {
+                "turn": 36,
+                "bytes": 527,
+                "lines": 34
+              },
+              {
+                "turn": 37,
+                "bytes": 465,
+                "lines": 30
+              },
+              {
+                "turn": 38,
+                "bytes": 544,
+                "lines": 35
+              },
+              {
+                "turn": 39,
+                "bytes": 556,
+                "lines": 36
+              },
+              {
+                "turn": 40,
+                "bytes": 591,
+                "lines": 38
+              },
+              {
+                "turn": 41,
+                "bytes": 606,
+                "lines": 39
+              },
+              {
+                "turn": 42,
+                "bytes": 636,
+                "lines": 41
+              },
+              {
+                "turn": 43,
+                "bytes": 608,
+                "lines": 39
+              },
+              {
+                "turn": 44,
+                "bytes": 683,
+                "lines": 44
+              },
+              {
+                "turn": 45,
+                "bytes": 634,
+                "lines": 41
+              },
+              {
+                "turn": 46,
+                "bytes": 575,
+                "lines": 37
+              },
+              {
+                "turn": 47,
+                "bytes": 617,
+                "lines": 40
+              },
+              {
+                "turn": 48,
+                "bytes": 602,
+                "lines": 39
+              },
+              {
+                "turn": 49,
+                "bytes": 637,
+                "lines": 41
+              },
+              {
+                "turn": 50,
+                "bytes": 575,
+                "lines": 37
+              },
+              {
+                "turn": 51,
+                "bytes": 545,
+                "lines": 35
+              },
+              {
+                "turn": 52,
+                "bytes": 596,
+                "lines": 38
+              },
+              {
+                "turn": 53,
+                "bytes": 567,
+                "lines": 36
+              },
+              {
+                "turn": 54,
+                "bytes": 605,
+                "lines": 39
+              },
+              {
+                "turn": 55,
+                "bytes": 586,
+                "lines": 38
+              },
+              {
+                "turn": 56,
+                "bytes": 612,
+                "lines": 40
+              },
+              {
+                "turn": 57,
+                "bytes": 672,
+                "lines": 44
+              },
+              {
+                "turn": 58,
+                "bytes": 627,
+                "lines": 41
+              },
+              {
+                "turn": 59,
+                "bytes": 662,
+                "lines": 43
+              },
+              {
+                "turn": 60,
+                "bytes": 664,
+                "lines": 43
+              },
+              {
+                "turn": 61,
+                "bytes": 651,
+                "lines": 42
+              },
+              {
+                "turn": 62,
+                "bytes": 576,
+                "lines": 37
+              },
+              {
+                "turn": 63,
+                "bytes": 687,
+                "lines": 44
+              },
+              {
+                "turn": 64,
+                "bytes": 721,
+                "lines": 46
+              },
+              {
+                "turn": 65,
+                "bytes": 676,
+                "lines": 43
+              },
+              {
+                "turn": 66,
+                "bytes": 628,
+                "lines": 40
+              },
+              {
+                "turn": 67,
+                "bytes": 674,
+                "lines": 43
+              },
+              {
+                "turn": 68,
+                "bytes": 671,
+                "lines": 43
+              },
+              {
+                "turn": 69,
+                "bytes": 657,
+                "lines": 42
+              },
+              {
+                "turn": 70,
+                "bytes": 708,
+                "lines": 45
+              },
+              {
+                "turn": 71,
+                "bytes": 721,
+                "lines": 45
+              },
+              {
+                "turn": 72,
+                "bytes": 764,
+                "lines": 48
+              },
+              {
+                "turn": 73,
+                "bytes": 819,
+                "lines": 52
+              },
+              {
+                "turn": 74,
+                "bytes": 785,
+                "lines": 50
+              },
+              {
+                "turn": 75,
+                "bytes": 772,
+                "lines": 49
+              },
+              {
+                "turn": 76,
+                "bytes": 733,
+                "lines": 47
+              },
+              {
+                "turn": 77,
+                "bytes": 698,
+                "lines": 45
+              },
+              {
+                "turn": 78,
+                "bytes": 764,
+                "lines": 49
+              },
+              {
+                "turn": 79,
+                "bytes": 663,
+                "lines": 43
+              },
+              {
+                "turn": 80,
+                "bytes": 622,
+                "lines": 40
+              },
+              {
+                "turn": 81,
+                "bytes": 680,
+                "lines": 44
+              },
+              {
+                "turn": 82,
+                "bytes": 691,
+                "lines": 45
+              },
+              {
+                "turn": 83,
+                "bytes": 643,
+                "lines": 42
+              },
+              {
+                "turn": 84,
+                "bytes": 686,
+                "lines": 45
+              },
+              {
+                "turn": 85,
+                "bytes": 700,
+                "lines": 46
+              },
+              {
+                "turn": 86,
+                "bytes": 670,
+                "lines": 44
+              },
+              {
+                "turn": 87,
+                "bytes": 538,
+                "lines": 35
+              },
+              {
+                "turn": 88,
+                "bytes": 569,
+                "lines": 37
+              },
+              {
+                "turn": 89,
+                "bytes": 629,
+                "lines": 41
+              },
+              {
+                "turn": 90,
+                "bytes": 707,
+                "lines": 46
+              },
+              {
+                "turn": 91,
+                "bytes": 646,
+                "lines": 42
+              },
+              {
+                "turn": 92,
+                "bytes": 669,
+                "lines": 43
+              },
+              {
+                "turn": 93,
+                "bytes": 698,
+                "lines": 45
+              },
+              {
+                "turn": 94,
+                "bytes": 708,
+                "lines": 46
+              },
+              {
+                "turn": 95,
+                "bytes": 748,
+                "lines": 48
+              },
+              {
+                "turn": 96,
+                "bytes": 686,
+                "lines": 44
+              },
+              {
+                "turn": 97,
+                "bytes": 776,
+                "lines": 50
+              },
+              {
+                "turn": 98,
+                "bytes": 708,
+                "lines": 45
+              },
+              {
+                "turn": 99,
+                "bytes": 647,
+                "lines": 41
+              },
+              {
+                "turn": 100,
+                "bytes": 675,
+                "lines": 43
+              },
+              {
+                "turn": 101,
+                "bytes": 699,
+                "lines": 44
+              },
+              {
+                "turn": 102,
+                "bytes": 655,
+                "lines": 41
+              },
+              {
+                "turn": 103,
+                "bytes": 637,
+                "lines": 40
+              },
+              {
+                "turn": 104,
+                "bytes": 681,
+                "lines": 43
+              },
+              {
+                "turn": 105,
+                "bytes": 634,
+                "lines": 40
+              },
+              {
+                "turn": 106,
+                "bytes": 653,
+                "lines": 41
+              },
+              {
+                "turn": 107,
+                "bytes": 622,
+                "lines": 40
+              },
+              {
+                "turn": 108,
+                "bytes": 680,
+                "lines": 44
+              },
+              {
+                "turn": 109,
+                "bytes": 619,
+                "lines": 40
+              },
+              {
+                "turn": 110,
+                "bytes": 692,
+                "lines": 44
+              },
+              {
+                "turn": 111,
+                "bytes": 653,
+                "lines": 41
+              },
+              {
+                "turn": 112,
+                "bytes": 677,
+                "lines": 43
+              },
+              {
+                "turn": 113,
+                "bytes": 569,
+                "lines": 36
+              },
+              {
+                "turn": 114,
+                "bytes": 652,
+                "lines": 41
+              },
+              {
+                "turn": 115,
+                "bytes": 614,
+                "lines": 39
+              },
+              {
+                "turn": 116,
+                "bytes": 659,
+                "lines": 42
+              },
+              {
+                "turn": 117,
+                "bytes": 580,
+                "lines": 37
+              },
+              {
+                "turn": 118,
+                "bytes": 751,
+                "lines": 48
+              },
+              {
+                "turn": 119,
+                "bytes": 782,
+                "lines": 50
+              },
+              {
+                "turn": 120,
+                "bytes": 710,
+                "lines": 45
+              },
+              {
+                "turn": 121,
+                "bytes": 745,
+                "lines": 47
+              },
+              {
+                "turn": 122,
+                "bytes": 681,
+                "lines": 43
+              },
+              {
+                "turn": 123,
+                "bytes": 637,
+                "lines": 40
+              },
+              {
+                "turn": 124,
+                "bytes": 604,
+                "lines": 38
+              },
+              {
+                "turn": 125,
+                "bytes": 688,
+                "lines": 43
+              },
+              {
+                "turn": 126,
+                "bytes": 635,
+                "lines": 40
+              },
+              {
+                "turn": 127,
+                "bytes": 629,
+                "lines": 39
+              },
+              {
+                "turn": 128,
+                "bytes": 729,
+                "lines": 45
+              },
+              {
+                "turn": 129,
+                "bytes": 684,
+                "lines": 43
+              },
+              {
+                "turn": 130,
+                "bytes": 623,
+                "lines": 39
+              },
+              {
+                "turn": 131,
+                "bytes": 618,
+                "lines": 38
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 132,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        },
+        "K": {
+          "issues": [],
+          "max_response_ms": 29.997584000284405,
+          "max_turn_bytes": 608,
+          "max_turn_lines": 36,
+          "output_usage": {
+            "stdout_bytes": 51890,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 143,
+                "lines": 6
+              },
+              {
+                "turn": 2,
+                "bytes": 159,
+                "lines": 7
+              },
+              {
+                "turn": 3,
+                "bytes": 207,
+                "lines": 10
+              },
+              {
+                "turn": 4,
+                "bytes": 239,
+                "lines": 12
+              },
+              {
+                "turn": 5,
+                "bytes": 271,
+                "lines": 14
+              },
+              {
+                "turn": 6,
+                "bytes": 288,
+                "lines": 15
+              },
+              {
+                "turn": 7,
+                "bytes": 320,
+                "lines": 17
+              },
+              {
+                "turn": 8,
+                "bytes": 352,
+                "lines": 19
+              },
+              {
+                "turn": 9,
+                "bytes": 362,
+                "lines": 20
+              },
+              {
+                "turn": 10,
+                "bytes": 426,
+                "lines": 24
+              },
+              {
+                "turn": 11,
+                "bytes": 457,
+                "lines": 26
+              },
+              {
+                "turn": 12,
+                "bytes": 466,
+                "lines": 27
+              },
+              {
+                "turn": 13,
+                "bytes": 423,
+                "lines": 24
+              },
+              {
+                "turn": 14,
+                "bytes": 410,
+                "lines": 24
+              },
+              {
+                "turn": 15,
+                "bytes": 343,
+                "lines": 20
+              },
+              {
+                "turn": 16,
+                "bytes": 406,
+                "lines": 24
+              },
+              {
+                "turn": 17,
+                "bytes": 454,
+                "lines": 27
+              },
+              {
+                "turn": 18,
+                "bytes": 514,
+                "lines": 31
+              },
+              {
+                "turn": 19,
+                "bytes": 498,
+                "lines": 30
+              },
+              {
+                "turn": 20,
+                "bytes": 465,
+                "lines": 28
+              },
+              {
+                "turn": 21,
+                "bytes": 484,
+                "lines": 29
+              },
+              {
+                "turn": 22,
+                "bytes": 421,
+                "lines": 25
+              },
+              {
+                "turn": 23,
+                "bytes": 516,
+                "lines": 31
+              },
+              {
+                "turn": 24,
+                "bytes": 439,
+                "lines": 26
+              },
+              {
+                "turn": 25,
+                "bytes": 423,
+                "lines": 25
+              },
+              {
+                "turn": 26,
+                "bytes": 413,
+                "lines": 24
+              },
+              {
+                "turn": 27,
+                "bytes": 435,
+                "lines": 26
+              },
+              {
+                "turn": 28,
+                "bytes": 452,
+                "lines": 27
+              },
+              {
+                "turn": 29,
+                "bytes": 533,
+                "lines": 32
+              },
+              {
+                "turn": 30,
+                "bytes": 494,
+                "lines": 30
+              },
+              {
+                "turn": 31,
+                "bytes": 534,
+                "lines": 32
+              },
+              {
+                "turn": 32,
+                "bytes": 417,
+                "lines": 25
+              },
+              {
+                "turn": 33,
+                "bytes": 467,
+                "lines": 28
+              },
+              {
+                "turn": 34,
+                "bytes": 538,
+                "lines": 32
+              },
+              {
+                "turn": 35,
+                "bytes": 493,
+                "lines": 29
+              },
+              {
+                "turn": 36,
+                "bytes": 608,
+                "lines": 36
+              },
+              {
+                "turn": 37,
+                "bytes": 492,
+                "lines": 29
+              },
+              {
+                "turn": 38,
+                "bytes": 513,
+                "lines": 30
+              },
+              {
+                "turn": 39,
+                "bytes": 501,
+                "lines": 29
+              },
+              {
+                "turn": 40,
+                "bytes": 483,
+                "lines": 28
+              },
+              {
+                "turn": 41,
+                "bytes": 484,
+                "lines": 28
+              },
+              {
+                "turn": 42,
+                "bytes": 484,
+                "lines": 28
+              },
+              {
+                "turn": 43,
+                "bytes": 484,
+                "lines": 28
+              },
+              {
+                "turn": 44,
+                "bytes": 491,
+                "lines": 29
+              },
+              {
+                "turn": 45,
+                "bytes": 540,
+                "lines": 32
+              },
+              {
+                "turn": 46,
+                "bytes": 548,
+                "lines": 32
+              },
+              {
+                "turn": 47,
+                "bytes": 490,
+                "lines": 29
+              },
+              {
+                "turn": 48,
+                "bytes": 486,
+                "lines": 29
+              },
+              {
+                "turn": 49,
+                "bytes": 439,
+                "lines": 26
+              },
+              {
+                "turn": 50,
+                "bytes": 526,
+                "lines": 32
+              },
+              {
+                "turn": 51,
+                "bytes": 440,
+                "lines": 27
+              },
+              {
+                "turn": 52,
+                "bytes": 464,
+                "lines": 28
+              },
+              {
+                "turn": 53,
+                "bytes": 465,
+                "lines": 28
+              },
+              {
+                "turn": 54,
+                "bytes": 566,
+                "lines": 34
+              },
+              {
+                "turn": 55,
+                "bytes": 512,
+                "lines": 30
+              },
+              {
+                "turn": 56,
+                "bytes": 446,
+                "lines": 26
+              },
+              {
+                "turn": 57,
+                "bytes": 402,
+                "lines": 23
+              },
+              {
+                "turn": 58,
+                "bytes": 382,
+                "lines": 22
+              },
+              {
+                "turn": 59,
+                "bytes": 362,
+                "lines": 21
+              },
+              {
+                "turn": 60,
+                "bytes": 371,
+                "lines": 21
+              },
+              {
+                "turn": 61,
+                "bytes": 351,
+                "lines": 20
+              },
+              {
+                "turn": 62,
+                "bytes": 353,
+                "lines": 20
+              },
+              {
+                "turn": 63,
+                "bytes": 335,
+                "lines": 19
+              },
+              {
+                "turn": 64,
+                "bytes": 393,
+                "lines": 23
+              },
+              {
+                "turn": 65,
+                "bytes": 356,
+                "lines": 21
+              },
+              {
+                "turn": 66,
+                "bytes": 329,
+                "lines": 19
+              },
+              {
+                "turn": 67,
+                "bytes": 316,
+                "lines": 18
+              },
+              {
+                "turn": 68,
+                "bytes": 299,
+                "lines": 17
+              },
+              {
+                "turn": 69,
+                "bytes": 348,
+                "lines": 20
+              },
+              {
+                "turn": 70,
+                "bytes": 359,
+                "lines": 21
+              },
+              {
+                "turn": 71,
+                "bytes": 294,
+                "lines": 17
+              },
+              {
+                "turn": 72,
+                "bytes": 322,
+                "lines": 19
+              },
+              {
+                "turn": 73,
+                "bytes": 413,
+                "lines": 24
+              },
+              {
+                "turn": 74,
+                "bytes": 415,
+                "lines": 24
+              },
+              {
+                "turn": 75,
+                "bytes": 373,
+                "lines": 21
+              },
+              {
+                "turn": 76,
+                "bytes": 363,
+                "lines": 21
+              },
+              {
+                "turn": 77,
+                "bytes": 372,
+                "lines": 22
+              },
+              {
+                "turn": 78,
+                "bytes": 364,
+                "lines": 21
+              },
+              {
+                "turn": 79,
+                "bytes": 387,
+                "lines": 22
+              },
+              {
+                "turn": 80,
+                "bytes": 401,
+                "lines": 23
+              },
+              {
+                "turn": 81,
+                "bytes": 435,
+                "lines": 25
+              },
+              {
+                "turn": 82,
+                "bytes": 423,
+                "lines": 24
+              },
+              {
+                "turn": 83,
+                "bytes": 419,
+                "lines": 23
+              },
+              {
+                "turn": 84,
+                "bytes": 420,
+                "lines": 23
+              },
+              {
+                "turn": 85,
+                "bytes": 448,
+                "lines": 25
+              },
+              {
+                "turn": 86,
+                "bytes": 415,
+                "lines": 23
+              },
+              {
+                "turn": 87,
+                "bytes": 409,
+                "lines": 23
+              },
+              {
+                "turn": 88,
+                "bytes": 419,
+                "lines": 23
+              },
+              {
+                "turn": 89,
+                "bytes": 419,
+                "lines": 23
+              },
+              {
+                "turn": 90,
+                "bytes": 369,
+                "lines": 20
+              },
+              {
+                "turn": 91,
+                "bytes": 338,
+                "lines": 18
+              },
+              {
+                "turn": 92,
+                "bytes": 378,
+                "lines": 20
+              },
+              {
+                "turn": 93,
+                "bytes": 329,
+                "lines": 17
+              },
+              {
+                "turn": 94,
+                "bytes": 405,
+                "lines": 22
+              },
+              {
+                "turn": 95,
+                "bytes": 354,
+                "lines": 19
+              },
+              {
+                "turn": 96,
+                "bytes": 403,
+                "lines": 22
+              },
+              {
+                "turn": 97,
+                "bytes": 385,
+                "lines": 21
+              },
+              {
+                "turn": 98,
+                "bytes": 347,
+                "lines": 19
+              },
+              {
+                "turn": 99,
+                "bytes": 273,
+                "lines": 14
+              },
+              {
+                "turn": 100,
+                "bytes": 268,
+                "lines": 14
+              },
+              {
+                "turn": 101,
+                "bytes": 272,
+                "lines": 14
+              },
+              {
+                "turn": 102,
+                "bytes": 272,
+                "lines": 14
+              },
+              {
+                "turn": 103,
+                "bytes": 277,
+                "lines": 14
+              },
+              {
+                "turn": 104,
+                "bytes": 331,
+                "lines": 18
+              },
+              {
+                "turn": 105,
+                "bytes": 356,
+                "lines": 19
+              },
+              {
+                "turn": 106,
+                "bytes": 404,
+                "lines": 22
+              },
+              {
+                "turn": 107,
+                "bytes": 411,
+                "lines": 22
+              },
+              {
+                "turn": 108,
+                "bytes": 454,
+                "lines": 25
+              },
+              {
+                "turn": 109,
+                "bytes": 428,
+                "lines": 23
+              },
+              {
+                "turn": 110,
+                "bytes": 418,
+                "lines": 23
+              },
+              {
+                "turn": 111,
+                "bytes": 402,
+                "lines": 22
+              },
+              {
+                "turn": 112,
+                "bytes": 368,
+                "lines": 20
+              },
+              {
+                "turn": 113,
+                "bytes": 415,
+                "lines": 23
+              },
+              {
+                "turn": 114,
+                "bytes": 399,
+                "lines": 22
+              },
+              {
+                "turn": 115,
+                "bytes": 367,
+                "lines": 20
+              },
+              {
+                "turn": 116,
+                "bytes": 431,
+                "lines": 24
+              },
+              {
+                "turn": 117,
+                "bytes": 398,
+                "lines": 22
+              },
+              {
+                "turn": 118,
+                "bytes": 373,
+                "lines": 20
+              },
+              {
+                "turn": 119,
+                "bytes": 350,
+                "lines": 19
+              },
+              {
+                "turn": 120,
+                "bytes": 308,
+                "lines": 16
+              },
+              {
+                "turn": 121,
+                "bytes": 317,
+                "lines": 17
+              },
+              {
+                "turn": 122,
+                "bytes": 283,
+                "lines": 15
+              },
+              {
+                "turn": 123,
+                "bytes": 242,
+                "lines": 12
+              },
+              {
+                "turn": 124,
+                "bytes": 290,
+                "lines": 15
+              },
+              {
+                "turn": 125,
+                "bytes": 257,
+                "lines": 13
+              },
+              {
+                "turn": 126,
+                "bytes": 304,
+                "lines": 16
+              },
+              {
+                "turn": 127,
+                "bytes": 353,
+                "lines": 19
+              },
+              {
+                "turn": 128,
+                "bytes": 352,
+                "lines": 19
+              },
+              {
+                "turn": 129,
+                "bytes": 328,
+                "lines": 18
+              },
+              {
+                "turn": 130,
+                "bytes": 345,
+                "lines": 19
+              },
+              {
+                "turn": 131,
+                "bytes": 345,
+                "lines": 19
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 132,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        }
+      },
+      "opponent": "self",
+      "candidate_side": null,
+      "seed": 7
+    },
+    {
+      "ok": true,
+      "result": {
+        "winner": "Y",
+        "reason": "score",
+        "score": {
+          "Y": 17,
+          "K": 15
+        },
+        "turns": 160,
+        "seed": 0
+      },
+      "bots": {
+        "Y": {
+          "issues": [],
+          "max_response_ms": 30.03720800006704,
+          "max_turn_bytes": 634,
+          "max_turn_lines": 40,
+          "output_usage": {
+            "stdout_bytes": 74436,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 126,
+                "lines": 5
+              },
+              {
+                "turn": 2,
+                "bytes": 152,
+                "lines": 7
+              },
+              {
+                "turn": 3,
+                "bytes": 167,
+                "lines": 8
+              },
+              {
+                "turn": 4,
+                "bytes": 197,
+                "lines": 10
+              },
+              {
+                "turn": 5,
+                "bytes": 242,
+                "lines": 13
+              },
+              {
+                "turn": 6,
+                "bytes": 272,
+                "lines": 15
+              },
+              {
+                "turn": 7,
+                "bytes": 307,
+                "lines": 17
+              },
+              {
+                "turn": 8,
+                "bytes": 337,
+                "lines": 19
+              },
+              {
+                "turn": 9,
+                "bytes": 367,
+                "lines": 21
+              },
+              {
+                "turn": 10,
+                "bytes": 397,
+                "lines": 23
+              },
+              {
+                "turn": 11,
+                "bytes": 408,
+                "lines": 24
+              },
+              {
+                "turn": 12,
+                "bytes": 419,
+                "lines": 25
+              },
+              {
+                "turn": 13,
+                "bytes": 449,
+                "lines": 27
+              },
+              {
+                "turn": 14,
+                "bytes": 509,
+                "lines": 31
+              },
+              {
+                "turn": 15,
+                "bytes": 460,
+                "lines": 28
+              },
+              {
+                "turn": 16,
+                "bytes": 486,
+                "lines": 30
+              },
+              {
+                "turn": 17,
+                "bytes": 488,
+                "lines": 30
+              },
+              {
+                "turn": 18,
+                "bytes": 460,
+                "lines": 28
+              },
+              {
+                "turn": 19,
+                "bytes": 414,
+                "lines": 25
+              },
+              {
+                "turn": 20,
+                "bytes": 468,
+                "lines": 29
+              },
+              {
+                "turn": 21,
+                "bytes": 391,
+                "lines": 24
+              },
+              {
+                "turn": 22,
+                "bytes": 408,
+                "lines": 25
+              },
+              {
+                "turn": 23,
+                "bytes": 425,
+                "lines": 26
+              },
+              {
+                "turn": 24,
+                "bytes": 408,
+                "lines": 25
+              },
+              {
+                "turn": 25,
+                "bytes": 423,
+                "lines": 26
+              },
+              {
+                "turn": 26,
+                "bytes": 331,
+                "lines": 20
+              },
+              {
+                "turn": 27,
+                "bytes": 378,
+                "lines": 23
+              },
+              {
+                "turn": 28,
+                "bytes": 377,
+                "lines": 23
+              },
+              {
+                "turn": 29,
+                "bytes": 388,
+                "lines": 24
+              },
+              {
+                "turn": 30,
+                "bytes": 359,
+                "lines": 22
+              },
+              {
+                "turn": 31,
+                "bytes": 374,
+                "lines": 23
+              },
+              {
+                "turn": 32,
+                "bytes": 467,
+                "lines": 29
+              },
+              {
+                "turn": 33,
+                "bytes": 462,
+                "lines": 29
+              },
+              {
+                "turn": 34,
+                "bytes": 455,
+                "lines": 28
+              },
+              {
+                "turn": 35,
+                "bytes": 424,
+                "lines": 26
+              },
+              {
+                "turn": 36,
+                "bytes": 482,
+                "lines": 30
+              },
+              {
+                "turn": 37,
+                "bytes": 403,
+                "lines": 25
+              },
+              {
+                "turn": 38,
+                "bytes": 498,
+                "lines": 31
+              },
+              {
+                "turn": 39,
+                "bytes": 423,
+                "lines": 26
+              },
+              {
+                "turn": 40,
+                "bytes": 405,
+                "lines": 25
+              },
+              {
+                "turn": 41,
+                "bytes": 451,
+                "lines": 28
+              },
+              {
+                "turn": 42,
+                "bytes": 509,
+                "lines": 32
+              },
+              {
+                "turn": 43,
+                "bytes": 433,
+                "lines": 27
+              },
+              {
+                "turn": 44,
+                "bytes": 468,
+                "lines": 29
+              },
+              {
+                "turn": 45,
+                "bytes": 481,
+                "lines": 30
+              },
+              {
+                "turn": 46,
+                "bytes": 483,
+                "lines": 30
+              },
+              {
+                "turn": 47,
+                "bytes": 479,
+                "lines": 30
+              },
+              {
+                "turn": 48,
+                "bytes": 458,
+                "lines": 29
+              },
+              {
+                "turn": 49,
+                "bytes": 468,
+                "lines": 30
+              },
+              {
+                "turn": 50,
+                "bytes": 513,
+                "lines": 33
+              },
+              {
+                "turn": 51,
+                "bytes": 539,
+                "lines": 34
+              },
+              {
+                "turn": 52,
+                "bytes": 589,
+                "lines": 37
+              },
+              {
+                "turn": 53,
+                "bytes": 634,
+                "lines": 40
+              },
+              {
+                "turn": 54,
+                "bytes": 515,
+                "lines": 32
+              },
+              {
+                "turn": 55,
+                "bytes": 499,
+                "lines": 31
+              },
+              {
+                "turn": 56,
+                "bytes": 513,
+                "lines": 32
+              },
+              {
+                "turn": 57,
+                "bytes": 496,
+                "lines": 31
+              },
+              {
+                "turn": 58,
+                "bytes": 513,
+                "lines": 32
+              },
+              {
+                "turn": 59,
+                "bytes": 478,
+                "lines": 30
+              },
+              {
+                "turn": 60,
+                "bytes": 528,
+                "lines": 33
+              },
+              {
+                "turn": 61,
+                "bytes": 424,
+                "lines": 26
+              },
+              {
+                "turn": 62,
+                "bytes": 484,
+                "lines": 30
+              },
+              {
+                "turn": 63,
+                "bytes": 423,
+                "lines": 26
+              },
+              {
+                "turn": 64,
+                "bytes": 456,
+                "lines": 28
+              },
+              {
+                "turn": 65,
+                "bytes": 425,
+                "lines": 26
+              },
+              {
+                "turn": 66,
+                "bytes": 411,
+                "lines": 25
+              },
+              {
+                "turn": 67,
+                "bytes": 422,
+                "lines": 26
+              },
+              {
+                "turn": 68,
+                "bytes": 552,
+                "lines": 34
+              },
+              {
+                "turn": 69,
+                "bytes": 473,
+                "lines": 29
+              },
+              {
+                "turn": 70,
+                "bytes": 421,
+                "lines": 26
+              },
+              {
+                "turn": 71,
+                "bytes": 482,
+                "lines": 30
+              },
+              {
+                "turn": 72,
+                "bytes": 438,
+                "lines": 27
+              },
+              {
+                "turn": 73,
+                "bytes": 447,
+                "lines": 28
+              },
+              {
+                "turn": 74,
+                "bytes": 400,
+                "lines": 25
+              },
+              {
+                "turn": 75,
+                "bytes": 378,
+                "lines": 24
+              },
+              {
+                "turn": 76,
+                "bytes": 364,
+                "lines": 23
+              },
+              {
+                "turn": 77,
+                "bytes": 342,
+                "lines": 22
+              },
+              {
+                "turn": 78,
+                "bytes": 389,
+                "lines": 25
+              },
+              {
+                "turn": 79,
+                "bytes": 379,
+                "lines": 24
+              },
+              {
+                "turn": 80,
+                "bytes": 440,
+                "lines": 28
+              },
+              {
+                "turn": 81,
+                "bytes": 389,
+                "lines": 25
+              },
+              {
+                "turn": 82,
+                "bytes": 431,
+                "lines": 28
+              },
+              {
+                "turn": 83,
+                "bytes": 482,
+                "lines": 31
+              },
+              {
+                "turn": 84,
+                "bytes": 482,
+                "lines": 31
+              },
+              {
+                "turn": 85,
+                "bytes": 502,
+                "lines": 32
+              },
+              {
+                "turn": 86,
+                "bytes": 422,
+                "lines": 27
+              },
+              {
+                "turn": 87,
+                "bytes": 481,
+                "lines": 31
+              },
+              {
+                "turn": 88,
+                "bytes": 499,
+                "lines": 32
+              },
+              {
+                "turn": 89,
+                "bytes": 454,
+                "lines": 29
+              },
+              {
+                "turn": 90,
+                "bytes": 534,
+                "lines": 34
+              },
+              {
+                "turn": 91,
+                "bytes": 473,
+                "lines": 30
+              },
+              {
+                "turn": 92,
+                "bytes": 489,
+                "lines": 31
+              },
+              {
+                "turn": 93,
+                "bytes": 541,
+                "lines": 34
+              },
+              {
+                "turn": 94,
+                "bytes": 494,
+                "lines": 31
+              },
+              {
+                "turn": 95,
+                "bytes": 575,
+                "lines": 36
+              },
+              {
+                "turn": 96,
+                "bytes": 553,
+                "lines": 34
+              },
+              {
+                "turn": 97,
+                "bytes": 492,
+                "lines": 30
+              },
+              {
+                "turn": 98,
+                "bytes": 552,
+                "lines": 34
+              },
+              {
+                "turn": 99,
+                "bytes": 528,
+                "lines": 33
+              },
+              {
+                "turn": 100,
+                "bytes": 476,
+                "lines": 30
+              },
+              {
+                "turn": 101,
+                "bytes": 473,
+                "lines": 30
+              },
+              {
+                "turn": 102,
+                "bytes": 491,
+                "lines": 31
+              },
+              {
+                "turn": 103,
+                "bytes": 553,
+                "lines": 35
+              },
+              {
+                "turn": 104,
+                "bytes": 445,
+                "lines": 28
+              },
+              {
+                "turn": 105,
+                "bytes": 497,
+                "lines": 31
+              },
+              {
+                "turn": 106,
+                "bytes": 493,
+                "lines": 31
+              },
+              {
+                "turn": 107,
+                "bytes": 518,
+                "lines": 33
+              },
+              {
+                "turn": 108,
+                "bytes": 502,
+                "lines": 32
+              },
+              {
+                "turn": 109,
+                "bytes": 458,
+                "lines": 29
+              },
+              {
+                "turn": 110,
+                "bytes": 422,
+                "lines": 27
+              },
+              {
+                "turn": 111,
+                "bytes": 474,
+                "lines": 30
+              },
+              {
+                "turn": 112,
+                "bytes": 543,
+                "lines": 34
+              },
+              {
+                "turn": 113,
+                "bytes": 578,
+                "lines": 36
+              },
+              {
+                "turn": 114,
+                "bytes": 460,
+                "lines": 29
+              },
+              {
+                "turn": 115,
+                "bytes": 427,
+                "lines": 27
+              },
+              {
+                "turn": 116,
+                "bytes": 441,
+                "lines": 28
+              },
+              {
+                "turn": 117,
+                "bytes": 444,
+                "lines": 28
+              },
+              {
+                "turn": 118,
+                "bytes": 439,
+                "lines": 28
+              },
+              {
+                "turn": 119,
+                "bytes": 458,
+                "lines": 29
+              },
+              {
+                "turn": 120,
+                "bytes": 448,
+                "lines": 28
+              },
+              {
+                "turn": 121,
+                "bytes": 403,
+                "lines": 25
+              },
+              {
+                "turn": 122,
+                "bytes": 495,
+                "lines": 31
+              },
+              {
+                "turn": 123,
+                "bytes": 473,
+                "lines": 30
+              },
+              {
+                "turn": 124,
+                "bytes": 455,
+                "lines": 28
+              },
+              {
+                "turn": 125,
+                "bytes": 502,
+                "lines": 31
+              },
+              {
+                "turn": 126,
+                "bytes": 548,
+                "lines": 34
+              },
+              {
+                "turn": 127,
+                "bytes": 445,
+                "lines": 27
+              },
+              {
+                "turn": 128,
+                "bytes": 524,
+                "lines": 32
+              },
+              {
+                "turn": 129,
+                "bytes": 522,
+                "lines": 32
+              },
+              {
+                "turn": 130,
+                "bytes": 430,
+                "lines": 26
+              },
+              {
+                "turn": 131,
+                "bytes": 382,
+                "lines": 23
+              },
+              {
+                "turn": 132,
+                "bytes": 401,
+                "lines": 25
+              },
+              {
+                "turn": 133,
+                "bytes": 471,
+                "lines": 30
+              },
+              {
+                "turn": 134,
+                "bytes": 467,
+                "lines": 29
+              },
+              {
+                "turn": 135,
+                "bytes": 485,
+                "lines": 30
+              },
+              {
+                "turn": 136,
+                "bytes": 515,
+                "lines": 32
+              },
+              {
+                "turn": 137,
+                "bytes": 505,
+                "lines": 31
+              },
+              {
+                "turn": 138,
+                "bytes": 546,
+                "lines": 34
+              },
+              {
+                "turn": 139,
+                "bytes": 592,
+                "lines": 37
+              },
+              {
+                "turn": 140,
+                "bytes": 575,
+                "lines": 36
+              },
+              {
+                "turn": 141,
+                "bytes": 500,
+                "lines": 31
+              },
+              {
+                "turn": 142,
+                "bytes": 601,
+                "lines": 38
+              },
+              {
+                "turn": 143,
+                "bytes": 603,
+                "lines": 38
+              },
+              {
+                "turn": 144,
+                "bytes": 544,
+                "lines": 34
+              },
+              {
+                "turn": 145,
+                "bytes": 586,
+                "lines": 37
+              },
+              {
+                "turn": 146,
+                "bytes": 558,
+                "lines": 35
+              },
+              {
+                "turn": 147,
+                "bytes": 602,
+                "lines": 38
+              },
+              {
+                "turn": 148,
+                "bytes": 622,
+                "lines": 39
+              },
+              {
+                "turn": 149,
+                "bytes": 575,
+                "lines": 36
+              },
+              {
+                "turn": 150,
+                "bytes": 601,
+                "lines": 38
+              },
+              {
+                "turn": 151,
+                "bytes": 549,
+                "lines": 34
+              },
+              {
+                "turn": 152,
+                "bytes": 561,
+                "lines": 35
+              },
+              {
+                "turn": 153,
+                "bytes": 546,
+                "lines": 34
+              },
+              {
+                "turn": 154,
+                "bytes": 576,
+                "lines": 36
+              },
+              {
+                "turn": 155,
+                "bytes": 563,
+                "lines": 35
+              },
+              {
+                "turn": 156,
+                "bytes": 575,
+                "lines": 36
+              },
+              {
+                "turn": 157,
+                "bytes": 546,
+                "lines": 34
+              },
+              {
+                "turn": 158,
+                "bytes": 579,
+                "lines": 36
+              },
+              {
+                "turn": 159,
+                "bytes": 499,
+                "lines": 31
+              },
+              {
+                "turn": 160,
+                "bytes": 498,
+                "lines": 31
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 161,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        },
+        "K": {
+          "issues": [],
+          "max_response_ms": 28.651790999902005,
+          "max_turn_bytes": 667,
+          "max_turn_lines": 40,
+          "output_usage": {
+            "stdout_bytes": 80665,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 128,
+                "lines": 5
+              },
+              {
+                "turn": 2,
+                "bytes": 156,
+                "lines": 7
+              },
+              {
+                "turn": 3,
+                "bytes": 173,
+                "lines": 8
+              },
+              {
+                "turn": 4,
+                "bytes": 207,
+                "lines": 10
+              },
+              {
+                "turn": 5,
+                "bytes": 241,
+                "lines": 12
+              },
+              {
+                "turn": 6,
+                "bytes": 274,
+                "lines": 14
+              },
+              {
+                "turn": 7,
+                "bytes": 329,
+                "lines": 17
+              },
+              {
+                "turn": 8,
+                "bytes": 363,
+                "lines": 19
+              },
+              {
+                "turn": 9,
+                "bytes": 395,
+                "lines": 21
+              },
+              {
+                "turn": 10,
+                "bytes": 409,
+                "lines": 22
+              },
+              {
+                "turn": 11,
+                "bytes": 419,
+                "lines": 23
+              },
+              {
+                "turn": 12,
+                "bytes": 446,
+                "lines": 25
+              },
+              {
+                "turn": 13,
+                "bytes": 460,
+                "lines": 26
+              },
+              {
+                "turn": 14,
+                "bytes": 487,
+                "lines": 28
+              },
+              {
+                "turn": 15,
+                "bytes": 532,
+                "lines": 31
+              },
+              {
+                "turn": 16,
+                "bytes": 508,
+                "lines": 30
+              },
+              {
+                "turn": 17,
+                "bytes": 454,
+                "lines": 27
+              },
+              {
+                "turn": 18,
+                "bytes": 497,
+                "lines": 30
+              },
+              {
+                "turn": 19,
+                "bytes": 512,
+                "lines": 31
+              },
+              {
+                "turn": 20,
+                "bytes": 476,
+                "lines": 29
+              },
+              {
+                "turn": 21,
+                "bytes": 460,
+                "lines": 28
+              },
+              {
+                "turn": 22,
+                "bytes": 558,
+                "lines": 34
+              },
+              {
+                "turn": 23,
+                "bytes": 431,
+                "lines": 26
+              },
+              {
+                "turn": 24,
+                "bytes": 432,
+                "lines": 26
+              },
+              {
+                "turn": 25,
+                "bytes": 455,
+                "lines": 28
+              },
+              {
+                "turn": 26,
+                "bytes": 414,
+                "lines": 25
+              },
+              {
+                "turn": 27,
+                "bytes": 400,
+                "lines": 24
+              },
+              {
+                "turn": 28,
+                "bytes": 476,
+                "lines": 29
+              },
+              {
+                "turn": 29,
+                "bytes": 449,
+                "lines": 27
+              },
+              {
+                "turn": 30,
+                "bytes": 414,
+                "lines": 25
+              },
+              {
+                "turn": 31,
+                "bytes": 428,
+                "lines": 26
+              },
+              {
+                "turn": 32,
+                "bytes": 479,
+                "lines": 29
+              },
+              {
+                "turn": 33,
+                "bytes": 480,
+                "lines": 29
+              },
+              {
+                "turn": 34,
+                "bytes": 500,
+                "lines": 30
+              },
+              {
+                "turn": 35,
+                "bytes": 543,
+                "lines": 33
+              },
+              {
+                "turn": 36,
+                "bytes": 562,
+                "lines": 34
+              },
+              {
+                "turn": 37,
+                "bytes": 530,
+                "lines": 32
+              },
+              {
+                "turn": 38,
+                "bytes": 432,
+                "lines": 26
+              },
+              {
+                "turn": 39,
+                "bytes": 543,
+                "lines": 33
+              },
+              {
+                "turn": 40,
+                "bytes": 572,
+                "lines": 34
+              },
+              {
+                "turn": 41,
+                "bytes": 541,
+                "lines": 32
+              },
+              {
+                "turn": 42,
+                "bytes": 533,
+                "lines": 32
+              },
+              {
+                "turn": 43,
+                "bytes": 554,
+                "lines": 34
+              },
+              {
+                "turn": 44,
+                "bytes": 557,
+                "lines": 34
+              },
+              {
+                "turn": 45,
+                "bytes": 500,
+                "lines": 30
+              },
+              {
+                "turn": 46,
+                "bytes": 526,
+                "lines": 31
+              },
+              {
+                "turn": 47,
+                "bytes": 577,
+                "lines": 35
+              },
+              {
+                "turn": 48,
+                "bytes": 540,
+                "lines": 32
+              },
+              {
+                "turn": 49,
+                "bytes": 569,
+                "lines": 34
+              },
+              {
+                "turn": 50,
+                "bytes": 554,
+                "lines": 33
+              },
+              {
+                "turn": 51,
+                "bytes": 535,
+                "lines": 32
+              },
+              {
+                "turn": 52,
+                "bytes": 509,
+                "lines": 31
+              },
+              {
+                "turn": 53,
+                "bytes": 535,
+                "lines": 33
+              },
+              {
+                "turn": 54,
+                "bytes": 551,
+                "lines": 34
+              },
+              {
+                "turn": 55,
+                "bytes": 537,
+                "lines": 33
+              },
+              {
+                "turn": 56,
+                "bytes": 555,
+                "lines": 34
+              },
+              {
+                "turn": 57,
+                "bytes": 519,
+                "lines": 31
+              },
+              {
+                "turn": 58,
+                "bytes": 533,
+                "lines": 32
+              },
+              {
+                "turn": 59,
+                "bytes": 482,
+                "lines": 29
+              },
+              {
+                "turn": 60,
+                "bytes": 510,
+                "lines": 31
+              },
+              {
+                "turn": 61,
+                "bytes": 547,
+                "lines": 33
+              },
+              {
+                "turn": 62,
+                "bytes": 547,
+                "lines": 33
+              },
+              {
+                "turn": 63,
+                "bytes": 498,
+                "lines": 30
+              },
+              {
+                "turn": 64,
+                "bytes": 503,
+                "lines": 30
+              },
+              {
+                "turn": 65,
+                "bytes": 517,
+                "lines": 31
+              },
+              {
+                "turn": 66,
+                "bytes": 566,
+                "lines": 34
+              },
+              {
+                "turn": 67,
+                "bytes": 579,
+                "lines": 35
+              },
+              {
+                "turn": 68,
+                "bytes": 463,
+                "lines": 28
+              },
+              {
+                "turn": 69,
+                "bytes": 426,
+                "lines": 26
+              },
+              {
+                "turn": 70,
+                "bytes": 521,
+                "lines": 32
+              },
+              {
+                "turn": 71,
+                "bytes": 523,
+                "lines": 32
+              },
+              {
+                "turn": 72,
+                "bytes": 532,
+                "lines": 32
+              },
+              {
+                "turn": 73,
+                "bytes": 552,
+                "lines": 33
+              },
+              {
+                "turn": 74,
+                "bytes": 496,
+                "lines": 29
+              },
+              {
+                "turn": 75,
+                "bytes": 413,
+                "lines": 24
+              },
+              {
+                "turn": 76,
+                "bytes": 456,
+                "lines": 26
+              },
+              {
+                "turn": 77,
+                "bytes": 500,
+                "lines": 29
+              },
+              {
+                "turn": 78,
+                "bytes": 484,
+                "lines": 28
+              },
+              {
+                "turn": 79,
+                "bytes": 616,
+                "lines": 37
+              },
+              {
+                "turn": 80,
+                "bytes": 586,
+                "lines": 35
+              },
+              {
+                "turn": 81,
+                "bytes": 595,
+                "lines": 35
+              },
+              {
+                "turn": 82,
+                "bytes": 596,
+                "lines": 35
+              },
+              {
+                "turn": 83,
+                "bytes": 579,
+                "lines": 34
+              },
+              {
+                "turn": 84,
+                "bytes": 559,
+                "lines": 33
+              },
+              {
+                "turn": 85,
+                "bytes": 558,
+                "lines": 33
+              },
+              {
+                "turn": 86,
+                "bytes": 556,
+                "lines": 33
+              },
+              {
+                "turn": 87,
+                "bytes": 588,
+                "lines": 35
+              },
+              {
+                "turn": 88,
+                "bytes": 544,
+                "lines": 32
+              },
+              {
+                "turn": 89,
+                "bytes": 562,
+                "lines": 33
+              },
+              {
+                "turn": 90,
+                "bytes": 566,
+                "lines": 33
+              },
+              {
+                "turn": 91,
+                "bytes": 600,
+                "lines": 35
+              },
+              {
+                "turn": 92,
+                "bytes": 554,
+                "lines": 32
+              },
+              {
+                "turn": 93,
+                "bytes": 579,
+                "lines": 34
+              },
+              {
+                "turn": 94,
+                "bytes": 529,
+                "lines": 31
+              },
+              {
+                "turn": 95,
+                "bytes": 592,
+                "lines": 35
+              },
+              {
+                "turn": 96,
+                "bytes": 591,
+                "lines": 35
+              },
+              {
+                "turn": 97,
+                "bytes": 536,
+                "lines": 32
+              },
+              {
+                "turn": 98,
+                "bytes": 542,
+                "lines": 32
+              },
+              {
+                "turn": 99,
+                "bytes": 608,
+                "lines": 36
+              },
+              {
+                "turn": 100,
+                "bytes": 566,
+                "lines": 33
+              },
+              {
+                "turn": 101,
+                "bytes": 516,
+                "lines": 30
+              },
+              {
+                "turn": 102,
+                "bytes": 564,
+                "lines": 33
+              },
+              {
+                "turn": 103,
+                "bytes": 667,
+                "lines": 40
+              },
+              {
+                "turn": 104,
+                "bytes": 592,
+                "lines": 35
+              },
+              {
+                "turn": 105,
+                "bytes": 619,
+                "lines": 37
+              },
+              {
+                "turn": 106,
+                "bytes": 512,
+                "lines": 30
+              },
+              {
+                "turn": 107,
+                "bytes": 596,
+                "lines": 35
+              },
+              {
+                "turn": 108,
+                "bytes": 660,
+                "lines": 39
+              },
+              {
+                "turn": 109,
+                "bytes": 596,
+                "lines": 35
+              },
+              {
+                "turn": 110,
+                "bytes": 485,
+                "lines": 28
+              },
+              {
+                "turn": 111,
+                "bytes": 534,
+                "lines": 31
+              },
+              {
+                "turn": 112,
+                "bytes": 468,
+                "lines": 27
+              },
+              {
+                "turn": 113,
+                "bytes": 533,
+                "lines": 31
+              },
+              {
+                "turn": 114,
+                "bytes": 566,
+                "lines": 33
+              },
+              {
+                "turn": 115,
+                "bytes": 504,
+                "lines": 29
+              },
+              {
+                "turn": 116,
+                "bytes": 475,
+                "lines": 27
+              },
+              {
+                "turn": 117,
+                "bytes": 505,
+                "lines": 29
+              },
+              {
+                "turn": 118,
+                "bytes": 482,
+                "lines": 28
+              },
+              {
+                "turn": 119,
+                "bytes": 493,
+                "lines": 29
+              },
+              {
+                "turn": 120,
+                "bytes": 459,
+                "lines": 27
+              },
+              {
+                "turn": 121,
+                "bytes": 408,
+                "lines": 24
+              },
+              {
+                "turn": 122,
+                "bytes": 481,
+                "lines": 29
+              },
+              {
+                "turn": 123,
+                "bytes": 526,
+                "lines": 32
+              },
+              {
+                "turn": 124,
+                "bytes": 447,
+                "lines": 27
+              },
+              {
+                "turn": 125,
+                "bytes": 466,
+                "lines": 29
+              },
+              {
+                "turn": 126,
+                "bytes": 429,
+                "lines": 27
+              },
+              {
+                "turn": 127,
+                "bytes": 414,
+                "lines": 26
+              },
+              {
+                "turn": 128,
+                "bytes": 459,
+                "lines": 29
+              },
+              {
+                "turn": 129,
+                "bytes": 466,
+                "lines": 29
+              },
+              {
+                "turn": 130,
+                "bytes": 524,
+                "lines": 32
+              },
+              {
+                "turn": 131,
+                "bytes": 497,
+                "lines": 30
+              },
+              {
+                "turn": 132,
+                "bytes": 439,
+                "lines": 26
+              },
+              {
+                "turn": 133,
+                "bytes": 466,
+                "lines": 27
+              },
+              {
+                "turn": 134,
+                "bytes": 461,
+                "lines": 27
+              },
+              {
+                "turn": 135,
+                "bytes": 486,
+                "lines": 29
+              },
+              {
+                "turn": 136,
+                "bytes": 497,
+                "lines": 30
+              },
+              {
+                "turn": 137,
+                "bytes": 510,
+                "lines": 31
+              },
+              {
+                "turn": 138,
+                "bytes": 518,
+                "lines": 32
+              },
+              {
+                "turn": 139,
+                "bytes": 510,
+                "lines": 31
+              },
+              {
+                "turn": 140,
+                "bytes": 506,
+                "lines": 31
+              },
+              {
+                "turn": 141,
+                "bytes": 508,
+                "lines": 31
+              },
+              {
+                "turn": 142,
+                "bytes": 490,
+                "lines": 30
+              },
+              {
+                "turn": 143,
+                "bytes": 541,
+                "lines": 33
+              },
+              {
+                "turn": 144,
+                "bytes": 468,
+                "lines": 28
+              },
+              {
+                "turn": 145,
+                "bytes": 480,
+                "lines": 29
+              },
+              {
+                "turn": 146,
+                "bytes": 531,
+                "lines": 32
+              },
+              {
+                "turn": 147,
+                "bytes": 622,
+                "lines": 38
+              },
+              {
+                "turn": 148,
+                "bytes": 577,
+                "lines": 35
+              },
+              {
+                "turn": 149,
+                "bytes": 657,
+                "lines": 40
+              },
+              {
+                "turn": 150,
+                "bytes": 621,
+                "lines": 38
+              },
+              {
+                "turn": 151,
+                "bytes": 637,
+                "lines": 38
+              },
+              {
+                "turn": 152,
+                "bytes": 600,
+                "lines": 36
+              },
+              {
+                "turn": 153,
+                "bytes": 476,
+                "lines": 28
+              },
+              {
+                "turn": 154,
+                "bytes": 479,
+                "lines": 29
+              },
+              {
+                "turn": 155,
+                "bytes": 565,
+                "lines": 34
+              },
+              {
+                "turn": 156,
+                "bytes": 537,
+                "lines": 33
+              },
+              {
+                "turn": 157,
+                "bytes": 563,
+                "lines": 34
+              },
+              {
+                "turn": 158,
+                "bytes": 514,
+                "lines": 31
+              },
+              {
+                "turn": 159,
+                "bytes": 470,
+                "lines": 28
+              },
+              {
+                "turn": 160,
+                "bytes": 527,
+                "lines": 31
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 161,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        }
+      },
+      "opponent": "self",
+      "candidate_side": null,
+      "seed": 0
+    },
+    {
+      "ok": true,
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 35,
+          "K": 0
+        },
+        "turns": 34,
+        "seed": 0
+      },
+      "bots": {
+        "Y": {
+          "issues": [],
+          "max_response_ms": 30.368749999979627,
+          "max_turn_bytes": 646,
+          "max_turn_lines": 41,
+          "output_usage": {
+            "stdout_bytes": 15054,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 126,
+                "lines": 5
+              },
+              {
+                "turn": 2,
+                "bytes": 152,
+                "lines": 7
+              },
+              {
+                "turn": 3,
+                "bytes": 167,
+                "lines": 8
+              },
+              {
+                "turn": 4,
+                "bytes": 197,
+                "lines": 10
+              },
+              {
+                "turn": 5,
+                "bytes": 242,
+                "lines": 13
+              },
+              {
+                "turn": 6,
+                "bytes": 287,
+                "lines": 16
+              },
+              {
+                "turn": 7,
+                "bytes": 322,
+                "lines": 18
+              },
+              {
+                "turn": 8,
+                "bytes": 367,
+                "lines": 21
+              },
+              {
+                "turn": 9,
+                "bytes": 397,
+                "lines": 23
+              },
+              {
+                "turn": 10,
+                "bytes": 412,
+                "lines": 24
+              },
+              {
+                "turn": 11,
+                "bytes": 423,
+                "lines": 25
+              },
+              {
+                "turn": 12,
+                "bytes": 434,
+                "lines": 26
+              },
+              {
+                "turn": 13,
+                "bytes": 465,
+                "lines": 28
+              },
+              {
+                "turn": 14,
+                "bytes": 509,
+                "lines": 31
+              },
+              {
+                "turn": 15,
+                "bytes": 536,
+                "lines": 33
+              },
+              {
+                "turn": 16,
+                "bytes": 534,
+                "lines": 33
+              },
+              {
+                "turn": 17,
+                "bytes": 550,
+                "lines": 34
+              },
+              {
+                "turn": 18,
+                "bytes": 646,
+                "lines": 41
+              },
+              {
+                "turn": 19,
+                "bytes": 588,
+                "lines": 37
+              },
+              {
+                "turn": 20,
+                "bytes": 563,
+                "lines": 35
+              },
+              {
+                "turn": 21,
+                "bytes": 580,
+                "lines": 36
+              },
+              {
+                "turn": 22,
+                "bytes": 595,
+                "lines": 37
+              },
+              {
+                "turn": 23,
+                "bytes": 638,
+                "lines": 40
+              },
+              {
+                "turn": 24,
+                "bytes": 628,
+                "lines": 39
+              },
+              {
+                "turn": 25,
+                "bytes": 575,
+                "lines": 36
+              },
+              {
+                "turn": 26,
+                "bytes": 564,
+                "lines": 36
+              },
+              {
+                "turn": 27,
+                "bytes": 557,
+                "lines": 35
+              },
+              {
+                "turn": 28,
+                "bytes": 542,
+                "lines": 34
+              },
+              {
+                "turn": 29,
+                "bytes": 491,
+                "lines": 31
+              },
+              {
+                "turn": 30,
+                "bytes": 444,
+                "lines": 28
+              },
+              {
+                "turn": 31,
+                "bytes": 417,
+                "lines": 26
+              },
+              {
+                "turn": 32,
+                "bytes": 386,
+                "lines": 24
+              },
+              {
+                "turn": 33,
+                "bytes": 368,
+                "lines": 23
+              },
+              {
+                "turn": 34,
+                "bytes": 352,
+                "lines": 22
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 35,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        },
+        "K": {
+          "issues": [],
+          "max_response_ms": 19.207249999908527,
+          "max_turn_bytes": 277,
+          "max_turn_lines": 18,
+          "output_usage": {
+            "stdout_bytes": 5791,
+            "stderr_bytes": 0,
+            "max_line_bytes": 17,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 14,
+                "lines": 2
+              },
+              {
+                "turn": 2,
+                "bytes": 41,
+                "lines": 4
+              },
+              {
+                "turn": 3,
+                "bytes": 65,
+                "lines": 5
+              },
+              {
+                "turn": 4,
+                "bytes": 82,
+                "lines": 6
+              },
+              {
+                "turn": 5,
+                "bytes": 99,
+                "lines": 7
+              },
+              {
+                "turn": 6,
+                "bytes": 116,
+                "lines": 8
+              },
+              {
+                "turn": 7,
+                "bytes": 132,
+                "lines": 9
+              },
+              {
+                "turn": 8,
+                "bytes": 148,
+                "lines": 10
+              },
+              {
+                "turn": 9,
+                "bytes": 165,
+                "lines": 11
+              },
+              {
+                "turn": 10,
+                "bytes": 182,
+                "lines": 12
+              },
+              {
+                "turn": 11,
+                "bytes": 199,
+                "lines": 13
+              },
+              {
+                "turn": 12,
+                "bytes": 198,
+                "lines": 13
+              },
+              {
+                "turn": 13,
+                "bytes": 197,
+                "lines": 13
+              },
+              {
+                "turn": 14,
+                "bytes": 212,
+                "lines": 14
+              },
+              {
+                "turn": 15,
+                "bytes": 228,
+                "lines": 15
+              },
+              {
+                "turn": 16,
+                "bytes": 245,
+                "lines": 16
+              },
+              {
+                "turn": 17,
+                "bytes": 260,
+                "lines": 17
+              },
+              {
+                "turn": 18,
+                "bytes": 277,
+                "lines": 18
+              },
+              {
+                "turn": 19,
+                "bytes": 229,
+                "lines": 15
+              },
+              {
+                "turn": 20,
+                "bytes": 212,
+                "lines": 14
+              },
+              {
+                "turn": 21,
+                "bytes": 212,
+                "lines": 14
+              },
+              {
+                "turn": 22,
+                "bytes": 212,
+                "lines": 14
+              },
+              {
+                "turn": 23,
+                "bytes": 229,
+                "lines": 15
+              },
+              {
+                "turn": 24,
+                "bytes": 229,
+                "lines": 15
+              },
+              {
+                "turn": 25,
+                "bytes": 229,
+                "lines": 15
+              },
+              {
+                "turn": 26,
+                "bytes": 180,
+                "lines": 12
+              },
+              {
+                "turn": 27,
+                "bytes": 197,
+                "lines": 13
+              },
+              {
+                "turn": 28,
+                "bytes": 180,
+                "lines": 12
+              },
+              {
+                "turn": 29,
+                "bytes": 163,
+                "lines": 11
+              },
+              {
+                "turn": 30,
+                "bytes": 146,
+                "lines": 10
+              },
+              {
+                "turn": 31,
+                "bytes": 145,
+                "lines": 10
+              },
+              {
+                "turn": 32,
+                "bytes": 128,
+                "lines": 9
+              },
+              {
+                "turn": 33,
+                "bytes": 128,
+                "lines": 9
+              },
+              {
+                "turn": 34,
+                "bytes": 112,
+                "lines": 8
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 35,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        }
+      },
+      "opponent": "lv2",
+      "candidate_side": "Y",
+      "seed": 0
+    },
+    {
+      "ok": true,
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 33
+        },
+        "turns": 41,
+        "seed": 0
+      },
+      "bots": {
+        "Y": {
+          "issues": [],
+          "max_response_ms": 20.37000000018452,
+          "max_turn_bytes": 254,
+          "max_turn_lines": 18,
+          "output_usage": {
+            "stdout_bytes": 6134,
+            "stderr_bytes": 0,
+            "max_line_bytes": 15,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 14,
+                "lines": 2
+              },
+              {
+                "turn": 2,
+                "bytes": 39,
+                "lines": 4
+              },
+              {
+                "turn": 3,
+                "bytes": 59,
+                "lines": 5
+              },
+              {
+                "turn": 4,
+                "bytes": 74,
+                "lines": 6
+              },
+              {
+                "turn": 5,
+                "bytes": 89,
+                "lines": 7
+              },
+              {
+                "turn": 6,
+                "bytes": 104,
+                "lines": 8
+              },
+              {
+                "turn": 7,
+                "bytes": 119,
+                "lines": 9
+              },
+              {
+                "turn": 8,
+                "bytes": 134,
+                "lines": 10
+              },
+              {
+                "turn": 9,
+                "bytes": 149,
+                "lines": 11
+              },
+              {
+                "turn": 10,
+                "bytes": 164,
+                "lines": 12
+              },
+              {
+                "turn": 11,
+                "bytes": 179,
+                "lines": 13
+              },
+              {
+                "turn": 12,
+                "bytes": 179,
+                "lines": 13
+              },
+              {
+                "turn": 13,
+                "bytes": 179,
+                "lines": 13
+              },
+              {
+                "turn": 14,
+                "bytes": 194,
+                "lines": 14
+              },
+              {
+                "turn": 15,
+                "bytes": 209,
+                "lines": 15
+              },
+              {
+                "turn": 16,
+                "bytes": 224,
+                "lines": 16
+              },
+              {
+                "turn": 17,
+                "bytes": 234,
+                "lines": 17
+              },
+              {
+                "turn": 18,
+                "bytes": 254,
+                "lines": 18
+              },
+              {
+                "turn": 19,
+                "bytes": 209,
+                "lines": 15
+              },
+              {
+                "turn": 20,
+                "bytes": 194,
+                "lines": 14
+              },
+              {
+                "turn": 21,
+                "bytes": 204,
+                "lines": 15
+              },
+              {
+                "turn": 22,
+                "bytes": 204,
+                "lines": 15
+              },
+              {
+                "turn": 23,
+                "bytes": 194,
+                "lines": 14
+              },
+              {
+                "turn": 24,
+                "bytes": 209,
+                "lines": 15
+              },
+              {
+                "turn": 25,
+                "bytes": 194,
+                "lines": 14
+              },
+              {
+                "turn": 26,
+                "bytes": 204,
+                "lines": 15
+              },
+              {
+                "turn": 27,
+                "bytes": 194,
+                "lines": 14
+              },
+              {
+                "turn": 28,
+                "bytes": 179,
+                "lines": 13
+              },
+              {
+                "turn": 29,
+                "bytes": 159,
+                "lines": 12
+              },
+              {
+                "turn": 30,
+                "bytes": 159,
+                "lines": 12
+              },
+              {
+                "turn": 31,
+                "bytes": 149,
+                "lines": 11
+              },
+              {
+                "turn": 32,
+                "bytes": 159,
+                "lines": 12
+              },
+              {
+                "turn": 33,
+                "bytes": 149,
+                "lines": 11
+              },
+              {
+                "turn": 34,
+                "bytes": 149,
+                "lines": 11
+              },
+              {
+                "turn": 35,
+                "bytes": 129,
+                "lines": 10
+              },
+              {
+                "turn": 36,
+                "bytes": 114,
+                "lines": 9
+              },
+              {
+                "turn": 37,
+                "bytes": 84,
+                "lines": 7
+              },
+              {
+                "turn": 38,
+                "bytes": 84,
+                "lines": 7
+              },
+              {
+                "turn": 39,
+                "bytes": 84,
+                "lines": 7
+              },
+              {
+                "turn": 40,
+                "bytes": 89,
+                "lines": 7
+              },
+              {
+                "turn": 41,
+                "bytes": 44,
+                "lines": 4
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 42,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        },
+        "K": {
+          "issues": [],
+          "max_response_ms": 28.5237920002146,
+          "max_turn_bytes": 640,
+          "max_turn_lines": 42,
+          "output_usage": {
+            "stdout_bytes": 18169,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 128,
+                "lines": 5
+              },
+              {
+                "turn": 2,
+                "bytes": 156,
+                "lines": 7
+              },
+              {
+                "turn": 3,
+                "bytes": 173,
+                "lines": 8
+              },
+              {
+                "turn": 4,
+                "bytes": 207,
+                "lines": 10
+              },
+              {
+                "turn": 5,
+                "bytes": 241,
+                "lines": 12
+              },
+              {
+                "turn": 6,
+                "bytes": 291,
+                "lines": 15
+              },
+              {
+                "turn": 7,
+                "bytes": 363,
+                "lines": 19
+              },
+              {
+                "turn": 8,
+                "bytes": 380,
+                "lines": 20
+              },
+              {
+                "turn": 9,
+                "bytes": 413,
+                "lines": 22
+              },
+              {
+                "turn": 10,
+                "bytes": 425,
+                "lines": 23
+              },
+              {
+                "turn": 11,
+                "bytes": 433,
+                "lines": 24
+              },
+              {
+                "turn": 12,
+                "bytes": 459,
+                "lines": 26
+              },
+              {
+                "turn": 13,
+                "bytes": 523,
+                "lines": 30
+              },
+              {
+                "turn": 14,
+                "bytes": 487,
+                "lines": 28
+              },
+              {
+                "turn": 15,
+                "bytes": 565,
+                "lines": 33
+              },
+              {
+                "turn": 16,
+                "bytes": 559,
+                "lines": 33
+              },
+              {
+                "turn": 17,
+                "bytes": 547,
+                "lines": 33
+              },
+              {
+                "turn": 18,
+                "bytes": 586,
+                "lines": 36
+              },
+              {
+                "turn": 19,
+                "bytes": 566,
+                "lines": 35
+              },
+              {
+                "turn": 20,
+                "bytes": 550,
+                "lines": 34
+              },
+              {
+                "turn": 21,
+                "bytes": 565,
+                "lines": 35
+              },
+              {
+                "turn": 22,
+                "bytes": 526,
+                "lines": 33
+              },
+              {
+                "turn": 23,
+                "bytes": 515,
+                "lines": 33
+              },
+              {
+                "turn": 24,
+                "bytes": 544,
+                "lines": 35
+              },
+              {
+                "turn": 25,
+                "bytes": 540,
+                "lines": 35
+              },
+              {
+                "turn": 26,
+                "bytes": 640,
+                "lines": 42
+              },
+              {
+                "turn": 27,
+                "bytes": 579,
+                "lines": 38
+              },
+              {
+                "turn": 28,
+                "bytes": 475,
+                "lines": 31
+              },
+              {
+                "turn": 29,
+                "bytes": 491,
+                "lines": 32
+              },
+              {
+                "turn": 30,
+                "bytes": 477,
+                "lines": 31
+              },
+              {
+                "turn": 31,
+                "bytes": 432,
+                "lines": 28
+              },
+              {
+                "turn": 32,
+                "bytes": 506,
+                "lines": 33
+              },
+              {
+                "turn": 33,
+                "bytes": 463,
+                "lines": 30
+              },
+              {
+                "turn": 34,
+                "bytes": 551,
+                "lines": 36
+              },
+              {
+                "turn": 35,
+                "bytes": 491,
+                "lines": 32
+              },
+              {
+                "turn": 36,
+                "bytes": 417,
+                "lines": 27
+              },
+              {
+                "turn": 37,
+                "bytes": 381,
+                "lines": 25
+              },
+              {
+                "turn": 38,
+                "bytes": 362,
+                "lines": 24
+              },
+              {
+                "turn": 39,
+                "bytes": 388,
+                "lines": 26
+              },
+              {
+                "turn": 40,
+                "bytes": 388,
+                "lines": 26
+              },
+              {
+                "turn": 41,
+                "bytes": 386,
+                "lines": 26
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 42,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        }
+      },
+      "opponent": "lv2",
+      "candidate_side": "K",
+      "seed": 0
+    },
+    {
+      "ok": true,
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 35,
+          "K": 0
+        },
+        "turns": 39,
+        "seed": 7
+      },
+      "bots": {
+        "Y": {
+          "issues": [],
+          "max_response_ms": 31.394541999816283,
+          "max_turn_bytes": 542,
+          "max_turn_lines": 33,
+          "output_usage": {
+            "stdout_bytes": 15047,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 141,
+                "lines": 6
+              },
+              {
+                "turn": 2,
+                "bytes": 172,
+                "lines": 8
+              },
+              {
+                "turn": 3,
+                "bytes": 203,
+                "lines": 10
+              },
+              {
+                "turn": 4,
+                "bytes": 218,
+                "lines": 11
+              },
+              {
+                "turn": 5,
+                "bytes": 249,
+                "lines": 13
+              },
+              {
+                "turn": 6,
+                "bytes": 264,
+                "lines": 14
+              },
+              {
+                "turn": 7,
+                "bytes": 321,
+                "lines": 18
+              },
+              {
+                "turn": 8,
+                "bytes": 335,
+                "lines": 19
+              },
+              {
+                "turn": 9,
+                "bytes": 350,
+                "lines": 20
+              },
+              {
+                "turn": 10,
+                "bytes": 392,
+                "lines": 23
+              },
+              {
+                "turn": 11,
+                "bytes": 438,
+                "lines": 26
+              },
+              {
+                "turn": 12,
+                "bytes": 438,
+                "lines": 26
+              },
+              {
+                "turn": 13,
+                "bytes": 453,
+                "lines": 27
+              },
+              {
+                "turn": 14,
+                "bytes": 495,
+                "lines": 30
+              },
+              {
+                "turn": 15,
+                "bytes": 462,
+                "lines": 28
+              },
+              {
+                "turn": 16,
+                "bytes": 472,
+                "lines": 29
+              },
+              {
+                "turn": 17,
+                "bytes": 476,
+                "lines": 29
+              },
+              {
+                "turn": 18,
+                "bytes": 496,
+                "lines": 30
+              },
+              {
+                "turn": 19,
+                "bytes": 536,
+                "lines": 33
+              },
+              {
+                "turn": 20,
+                "bytes": 542,
+                "lines": 33
+              },
+              {
+                "turn": 21,
+                "bytes": 459,
+                "lines": 28
+              },
+              {
+                "turn": 22,
+                "bytes": 498,
+                "lines": 31
+              },
+              {
+                "turn": 23,
+                "bytes": 483,
+                "lines": 30
+              },
+              {
+                "turn": 24,
+                "bytes": 504,
+                "lines": 31
+              },
+              {
+                "turn": 25,
+                "bytes": 459,
+                "lines": 28
+              },
+              {
+                "turn": 26,
+                "bytes": 428,
+                "lines": 26
+              },
+              {
+                "turn": 27,
+                "bytes": 471,
+                "lines": 29
+              },
+              {
+                "turn": 28,
+                "bytes": 441,
+                "lines": 27
+              },
+              {
+                "turn": 29,
+                "bytes": 401,
+                "lines": 25
+              },
+              {
+                "turn": 30,
+                "bytes": 408,
+                "lines": 26
+              },
+              {
+                "turn": 31,
+                "bytes": 390,
+                "lines": 25
+              },
+              {
+                "turn": 32,
+                "bytes": 371,
+                "lines": 24
+              },
+              {
+                "turn": 33,
+                "bytes": 384,
+                "lines": 25
+              },
+              {
+                "turn": 34,
+                "bytes": 383,
+                "lines": 25
+              },
+              {
+                "turn": 35,
+                "bytes": 350,
+                "lines": 23
+              },
+              {
+                "turn": 36,
+                "bytes": 352,
+                "lines": 23
+              },
+              {
+                "turn": 37,
+                "bytes": 308,
+                "lines": 20
+              },
+              {
+                "turn": 38,
+                "bytes": 260,
+                "lines": 17
+              },
+              {
+                "turn": 39,
+                "bytes": 244,
+                "lines": 16
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 40,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        },
+        "K": {
+          "issues": [],
+          "max_response_ms": 20.540874999824155,
+          "max_turn_bytes": 190,
+          "max_turn_lines": 13,
+          "output_usage": {
+            "stdout_bytes": 3871,
+            "stderr_bytes": 0,
+            "max_line_bytes": 17,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 14,
+                "lines": 2
+              },
+              {
+                "turn": 2,
+                "bytes": 40,
+                "lines": 4
+              },
+              {
+                "turn": 3,
+                "bytes": 62,
+                "lines": 5
+              },
+              {
+                "turn": 4,
+                "bytes": 78,
+                "lines": 6
+              },
+              {
+                "turn": 5,
+                "bytes": 94,
+                "lines": 7
+              },
+              {
+                "turn": 6,
+                "bytes": 110,
+                "lines": 8
+              },
+              {
+                "turn": 7,
+                "bytes": 125,
+                "lines": 9
+              },
+              {
+                "turn": 8,
+                "bytes": 124,
+                "lines": 9
+              },
+              {
+                "turn": 9,
+                "bytes": 140,
+                "lines": 10
+              },
+              {
+                "turn": 10,
+                "bytes": 155,
+                "lines": 11
+              },
+              {
+                "turn": 11,
+                "bytes": 170,
+                "lines": 12
+              },
+              {
+                "turn": 12,
+                "bytes": 156,
+                "lines": 11
+              },
+              {
+                "turn": 13,
+                "bytes": 173,
+                "lines": 12
+              },
+              {
+                "turn": 14,
+                "bytes": 190,
+                "lines": 13
+              },
+              {
+                "turn": 15,
+                "bytes": 190,
+                "lines": 13
+              },
+              {
+                "turn": 16,
+                "bytes": 174,
+                "lines": 12
+              },
+              {
+                "turn": 17,
+                "bytes": 175,
+                "lines": 12
+              },
+              {
+                "turn": 18,
+                "bytes": 157,
+                "lines": 11
+              },
+              {
+                "turn": 19,
+                "bytes": 189,
+                "lines": 13
+              },
+              {
+                "turn": 20,
+                "bytes": 125,
+                "lines": 9
+              },
+              {
+                "turn": 21,
+                "bytes": 127,
+                "lines": 9
+              },
+              {
+                "turn": 22,
+                "bytes": 125,
+                "lines": 9
+              },
+              {
+                "turn": 23,
+                "bytes": 121,
+                "lines": 9
+              },
+              {
+                "turn": 24,
+                "bytes": 90,
+                "lines": 7
+              },
+              {
+                "turn": 25,
+                "bytes": 91,
+                "lines": 7
+              },
+              {
+                "turn": 26,
+                "bytes": 79,
+                "lines": 6
+              },
+              {
+                "turn": 27,
+                "bytes": 79,
+                "lines": 6
+              },
+              {
+                "turn": 28,
+                "bytes": 72,
+                "lines": 6
+              },
+              {
+                "turn": 29,
+                "bytes": 56,
+                "lines": 5
+              },
+              {
+                "turn": 30,
+                "bytes": 56,
+                "lines": 5
+              },
+              {
+                "turn": 31,
+                "bytes": 40,
+                "lines": 4
+              },
+              {
+                "turn": 32,
+                "bytes": 56,
+                "lines": 5
+              },
+              {
+                "turn": 33,
+                "bytes": 56,
+                "lines": 5
+              },
+              {
+                "turn": 34,
+                "bytes": 56,
+                "lines": 5
+              },
+              {
+                "turn": 35,
+                "bytes": 40,
+                "lines": 4
+              },
+              {
+                "turn": 36,
+                "bytes": 24,
+                "lines": 3
+              },
+              {
+                "turn": 37,
+                "bytes": 24,
+                "lines": 3
+              },
+              {
+                "turn": 38,
+                "bytes": 14,
+                "lines": 2
+              },
+              {
+                "turn": 39,
+                "bytes": 24,
+                "lines": 3
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 40,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        }
+      },
+      "opponent": "lv2",
+      "candidate_side": "Y",
+      "seed": 7
+    },
+    {
+      "ok": true,
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 34
+        },
+        "turns": 36,
+        "seed": 7
+      },
+      "bots": {
+        "Y": {
+          "issues": [],
+          "max_response_ms": 20.70120799999131,
+          "max_turn_bytes": 197,
+          "max_turn_lines": 14,
+          "output_usage": {
+            "stdout_bytes": 4479,
+            "stderr_bytes": 0,
+            "max_line_bytes": 17,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 14,
+                "lines": 2
+              },
+              {
+                "turn": 2,
+                "bytes": 39,
+                "lines": 4
+              },
+              {
+                "turn": 3,
+                "bytes": 59,
+                "lines": 5
+              },
+              {
+                "turn": 4,
+                "bytes": 74,
+                "lines": 6
+              },
+              {
+                "turn": 5,
+                "bytes": 89,
+                "lines": 7
+              },
+              {
+                "turn": 6,
+                "bytes": 104,
+                "lines": 8
+              },
+              {
+                "turn": 7,
+                "bytes": 119,
+                "lines": 9
+              },
+              {
+                "turn": 8,
+                "bytes": 120,
+                "lines": 9
+              },
+              {
+                "turn": 9,
+                "bytes": 136,
+                "lines": 10
+              },
+              {
+                "turn": 10,
+                "bytes": 152,
+                "lines": 11
+              },
+              {
+                "turn": 11,
+                "bytes": 168,
+                "lines": 12
+              },
+              {
+                "turn": 12,
+                "bytes": 152,
+                "lines": 11
+              },
+              {
+                "turn": 13,
+                "bytes": 168,
+                "lines": 12
+              },
+              {
+                "turn": 14,
+                "bytes": 183,
+                "lines": 13
+              },
+              {
+                "turn": 15,
+                "bytes": 182,
+                "lines": 13
+              },
+              {
+                "turn": 16,
+                "bytes": 191,
+                "lines": 14
+              },
+              {
+                "turn": 17,
+                "bytes": 196,
+                "lines": 14
+              },
+              {
+                "turn": 18,
+                "bytes": 197,
+                "lines": 14
+              },
+              {
+                "turn": 19,
+                "bytes": 197,
+                "lines": 14
+              },
+              {
+                "turn": 20,
+                "bytes": 167,
+                "lines": 12
+              },
+              {
+                "turn": 21,
+                "bytes": 167,
+                "lines": 12
+              },
+              {
+                "turn": 22,
+                "bytes": 152,
+                "lines": 11
+              },
+              {
+                "turn": 23,
+                "bytes": 152,
+                "lines": 11
+              },
+              {
+                "turn": 24,
+                "bytes": 151,
+                "lines": 11
+              },
+              {
+                "turn": 25,
+                "bytes": 120,
+                "lines": 9
+              },
+              {
+                "turn": 26,
+                "bytes": 136,
+                "lines": 10
+              },
+              {
+                "turn": 27,
+                "bytes": 146,
+                "lines": 11
+              },
+              {
+                "turn": 28,
+                "bytes": 152,
+                "lines": 11
+              },
+              {
+                "turn": 29,
+                "bytes": 105,
+                "lines": 8
+              },
+              {
+                "turn": 30,
+                "bytes": 91,
+                "lines": 7
+              },
+              {
+                "turn": 31,
+                "bytes": 92,
+                "lines": 7
+              },
+              {
+                "turn": 32,
+                "bytes": 72,
+                "lines": 6
+              },
+              {
+                "turn": 33,
+                "bytes": 72,
+                "lines": 6
+              },
+              {
+                "turn": 34,
+                "bytes": 72,
+                "lines": 6
+              },
+              {
+                "turn": 35,
+                "bytes": 46,
+                "lines": 4
+              },
+              {
+                "turn": 36,
+                "bytes": 46,
+                "lines": 4
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 37,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        },
+        "K": {
+          "issues": [],
+          "max_response_ms": 28.614791000109108,
+          "max_turn_bytes": 567,
+          "max_turn_lines": 36,
+          "output_usage": {
+            "stdout_bytes": 15742,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 143,
+                "lines": 6
+              },
+              {
+                "turn": 2,
+                "bytes": 159,
+                "lines": 7
+              },
+              {
+                "turn": 3,
+                "bytes": 207,
+                "lines": 10
+              },
+              {
+                "turn": 4,
+                "bytes": 239,
+                "lines": 12
+              },
+              {
+                "turn": 5,
+                "bytes": 255,
+                "lines": 13
+              },
+              {
+                "turn": 6,
+                "bytes": 272,
+                "lines": 14
+              },
+              {
+                "turn": 7,
+                "bytes": 304,
+                "lines": 16
+              },
+              {
+                "turn": 8,
+                "bytes": 320,
+                "lines": 17
+              },
+              {
+                "turn": 9,
+                "bytes": 330,
+                "lines": 18
+              },
+              {
+                "turn": 10,
+                "bytes": 361,
+                "lines": 20
+              },
+              {
+                "turn": 11,
+                "bytes": 423,
+                "lines": 24
+              },
+              {
+                "turn": 12,
+                "bytes": 434,
+                "lines": 25
+              },
+              {
+                "turn": 13,
+                "bytes": 465,
+                "lines": 27
+              },
+              {
+                "turn": 14,
+                "bytes": 537,
+                "lines": 32
+              },
+              {
+                "turn": 15,
+                "bytes": 445,
+                "lines": 26
+              },
+              {
+                "turn": 16,
+                "bytes": 460,
+                "lines": 27
+              },
+              {
+                "turn": 17,
+                "bytes": 451,
+                "lines": 27
+              },
+              {
+                "turn": 18,
+                "bytes": 491,
+                "lines": 30
+              },
+              {
+                "turn": 19,
+                "bytes": 502,
+                "lines": 31
+              },
+              {
+                "turn": 20,
+                "bytes": 512,
+                "lines": 32
+              },
+              {
+                "turn": 21,
+                "bytes": 496,
+                "lines": 31
+              },
+              {
+                "turn": 22,
+                "bytes": 536,
+                "lines": 34
+              },
+              {
+                "turn": 23,
+                "bytes": 535,
+                "lines": 34
+              },
+              {
+                "turn": 24,
+                "bytes": 548,
+                "lines": 35
+              },
+              {
+                "turn": 25,
+                "bytes": 567,
+                "lines": 36
+              },
+              {
+                "turn": 26,
+                "bytes": 489,
+                "lines": 31
+              },
+              {
+                "turn": 27,
+                "bytes": 535,
+                "lines": 34
+              },
+              {
+                "turn": 28,
+                "bytes": 536,
+                "lines": 34
+              },
+              {
+                "turn": 29,
+                "bytes": 548,
+                "lines": 35
+              },
+              {
+                "turn": 30,
+                "bytes": 526,
+                "lines": 34
+              },
+              {
+                "turn": 31,
+                "bytes": 516,
+                "lines": 33
+              },
+              {
+                "turn": 32,
+                "bytes": 537,
+                "lines": 34
+              },
+              {
+                "turn": 33,
+                "bytes": 553,
+                "lines": 35
+              },
+              {
+                "turn": 34,
+                "bytes": 504,
+                "lines": 32
+              },
+              {
+                "turn": 35,
+                "bytes": 513,
+                "lines": 33
+              },
+              {
+                "turn": 36,
+                "bytes": 493,
+                "lines": 32
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 37,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        }
+      },
+      "opponent": "lv2",
+      "candidate_side": "K",
+      "seed": 7
+    },
+    {
+      "ok": true,
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 27,
+          "K": 0
+        },
+        "turns": 33,
+        "seed": 42
+      },
+      "bots": {
+        "Y": {
+          "issues": [],
+          "max_response_ms": 29.63154199960627,
+          "max_turn_bytes": 694,
+          "max_turn_lines": 45,
+          "output_usage": {
+            "stdout_bytes": 14639,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 126,
+                "lines": 5
+              },
+              {
+                "turn": 2,
+                "bytes": 141,
+                "lines": 6
+              },
+              {
+                "turn": 3,
+                "bytes": 182,
+                "lines": 9
+              },
+              {
+                "turn": 4,
+                "bytes": 227,
+                "lines": 12
+              },
+              {
+                "turn": 5,
+                "bytes": 257,
+                "lines": 14
+              },
+              {
+                "turn": 6,
+                "bytes": 313,
+                "lines": 18
+              },
+              {
+                "turn": 7,
+                "bytes": 348,
+                "lines": 20
+              },
+              {
+                "turn": 8,
+                "bytes": 348,
+                "lines": 20
+              },
+              {
+                "turn": 9,
+                "bytes": 389,
+                "lines": 23
+              },
+              {
+                "turn": 10,
+                "bytes": 404,
+                "lines": 24
+              },
+              {
+                "turn": 11,
+                "bytes": 467,
+                "lines": 29
+              },
+              {
+                "turn": 12,
+                "bytes": 522,
+                "lines": 33
+              },
+              {
+                "turn": 13,
+                "bytes": 528,
+                "lines": 33
+              },
+              {
+                "turn": 14,
+                "bytes": 599,
+                "lines": 38
+              },
+              {
+                "turn": 15,
+                "bytes": 595,
+                "lines": 38
+              },
+              {
+                "turn": 16,
+                "bytes": 558,
+                "lines": 36
+              },
+              {
+                "turn": 17,
+                "bytes": 555,
+                "lines": 35
+              },
+              {
+                "turn": 18,
+                "bytes": 508,
+                "lines": 32
+              },
+              {
+                "turn": 19,
+                "bytes": 586,
+                "lines": 38
+              },
+              {
+                "turn": 20,
+                "bytes": 555,
+                "lines": 36
+              },
+              {
+                "turn": 21,
+                "bytes": 601,
+                "lines": 39
+              },
+              {
+                "turn": 22,
+                "bytes": 557,
+                "lines": 36
+              },
+              {
+                "turn": 23,
+                "bytes": 694,
+                "lines": 45
+              },
+              {
+                "turn": 24,
+                "bytes": 562,
+                "lines": 36
+              },
+              {
+                "turn": 25,
+                "bytes": 593,
+                "lines": 38
+              },
+              {
+                "turn": 26,
+                "bytes": 555,
+                "lines": 35
+              },
+              {
+                "turn": 27,
+                "bytes": 506,
+                "lines": 32
+              },
+              {
+                "turn": 28,
+                "bytes": 423,
+                "lines": 27
+              },
+              {
+                "turn": 29,
+                "bytes": 374,
+                "lines": 24
+              },
+              {
+                "turn": 30,
+                "bytes": 392,
+                "lines": 25
+              },
+              {
+                "turn": 31,
+                "bytes": 410,
+                "lines": 26
+              },
+              {
+                "turn": 32,
+                "bytes": 413,
+                "lines": 26
+              },
+              {
+                "turn": 33,
+                "bytes": 351,
+                "lines": 22
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 34,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        },
+        "K": {
+          "issues": [],
+          "max_response_ms": 18.962416999784182,
+          "max_turn_bytes": 239,
+          "max_turn_lines": 16,
+          "output_usage": {
+            "stdout_bytes": 4447,
+            "stderr_bytes": 0,
+            "max_line_bytes": 17,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 14,
+                "lines": 2
+              },
+              {
+                "turn": 2,
+                "bytes": 41,
+                "lines": 4
+              },
+              {
+                "turn": 3,
+                "bytes": 65,
+                "lines": 5
+              },
+              {
+                "turn": 4,
+                "bytes": 82,
+                "lines": 6
+              },
+              {
+                "turn": 5,
+                "bytes": 99,
+                "lines": 7
+              },
+              {
+                "turn": 6,
+                "bytes": 114,
+                "lines": 8
+              },
+              {
+                "turn": 7,
+                "bytes": 129,
+                "lines": 9
+              },
+              {
+                "turn": 8,
+                "bytes": 145,
+                "lines": 10
+              },
+              {
+                "turn": 9,
+                "bytes": 162,
+                "lines": 11
+              },
+              {
+                "turn": 10,
+                "bytes": 178,
+                "lines": 12
+              },
+              {
+                "turn": 11,
+                "bytes": 191,
+                "lines": 13
+              },
+              {
+                "turn": 12,
+                "bytes": 206,
+                "lines": 14
+              },
+              {
+                "turn": 13,
+                "bytes": 222,
+                "lines": 15
+              },
+              {
+                "turn": 14,
+                "bytes": 238,
+                "lines": 16
+              },
+              {
+                "turn": 15,
+                "bytes": 239,
+                "lines": 16
+              },
+              {
+                "turn": 16,
+                "bytes": 224,
+                "lines": 15
+              },
+              {
+                "turn": 17,
+                "bytes": 199,
+                "lines": 13
+              },
+              {
+                "turn": 18,
+                "bytes": 223,
+                "lines": 15
+              },
+              {
+                "turn": 19,
+                "bytes": 208,
+                "lines": 14
+              },
+              {
+                "turn": 20,
+                "bytes": 160,
+                "lines": 11
+              },
+              {
+                "turn": 21,
+                "bytes": 171,
+                "lines": 12
+              },
+              {
+                "turn": 22,
+                "bytes": 161,
+                "lines": 11
+              },
+              {
+                "turn": 23,
+                "bytes": 138,
+                "lines": 10
+              },
+              {
+                "turn": 24,
+                "bytes": 112,
+                "lines": 8
+              },
+              {
+                "turn": 25,
+                "bytes": 129,
+                "lines": 9
+              },
+              {
+                "turn": 26,
+                "bytes": 95,
+                "lines": 7
+              },
+              {
+                "turn": 27,
+                "bytes": 80,
+                "lines": 6
+              },
+              {
+                "turn": 28,
+                "bytes": 80,
+                "lines": 6
+              },
+              {
+                "turn": 29,
+                "bytes": 80,
+                "lines": 6
+              },
+              {
+                "turn": 30,
+                "bytes": 80,
+                "lines": 6
+              },
+              {
+                "turn": 31,
+                "bytes": 73,
+                "lines": 6
+              },
+              {
+                "turn": 32,
+                "bytes": 63,
+                "lines": 5
+              },
+              {
+                "turn": 33,
+                "bytes": 46,
+                "lines": 4
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 34,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        }
+      },
+      "opponent": "lv2",
+      "candidate_side": "Y",
+      "seed": 42
+    },
+    {
+      "ok": true,
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 27
+        },
+        "turns": 37,
+        "seed": 42
+      },
+      "bots": {
+        "Y": {
+          "issues": [],
+          "max_response_ms": 20.433874999980617,
+          "max_turn_bytes": 226,
+          "max_turn_lines": 16,
+          "output_usage": {
+            "stdout_bytes": 4566,
+            "stderr_bytes": 0,
+            "max_line_bytes": 16,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 14,
+                "lines": 2
+              },
+              {
+                "turn": 2,
+                "bytes": 39,
+                "lines": 4
+              },
+              {
+                "turn": 3,
+                "bytes": 59,
+                "lines": 5
+              },
+              {
+                "turn": 4,
+                "bytes": 74,
+                "lines": 6
+              },
+              {
+                "turn": 5,
+                "bytes": 89,
+                "lines": 7
+              },
+              {
+                "turn": 6,
+                "bytes": 104,
+                "lines": 8
+              },
+              {
+                "turn": 7,
+                "bytes": 119,
+                "lines": 9
+              },
+              {
+                "turn": 8,
+                "bytes": 134,
+                "lines": 10
+              },
+              {
+                "turn": 9,
+                "bytes": 149,
+                "lines": 11
+              },
+              {
+                "turn": 10,
+                "bytes": 164,
+                "lines": 12
+              },
+              {
+                "turn": 11,
+                "bytes": 180,
+                "lines": 13
+              },
+              {
+                "turn": 12,
+                "bytes": 196,
+                "lines": 14
+              },
+              {
+                "turn": 13,
+                "bytes": 211,
+                "lines": 15
+              },
+              {
+                "turn": 14,
+                "bytes": 226,
+                "lines": 16
+              },
+              {
+                "turn": 15,
+                "bytes": 226,
+                "lines": 16
+              },
+              {
+                "turn": 16,
+                "bytes": 211,
+                "lines": 15
+              },
+              {
+                "turn": 17,
+                "bytes": 197,
+                "lines": 14
+              },
+              {
+                "turn": 18,
+                "bytes": 198,
+                "lines": 14
+              },
+              {
+                "turn": 19,
+                "bytes": 213,
+                "lines": 15
+              },
+              {
+                "turn": 20,
+                "bytes": 192,
+                "lines": 14
+              },
+              {
+                "turn": 21,
+                "bytes": 206,
+                "lines": 15
+              },
+              {
+                "turn": 22,
+                "bytes": 195,
+                "lines": 14
+              },
+              {
+                "turn": 23,
+                "bytes": 149,
+                "lines": 11
+              },
+              {
+                "turn": 24,
+                "bytes": 149,
+                "lines": 11
+              },
+              {
+                "turn": 25,
+                "bytes": 150,
+                "lines": 11
+              },
+              {
+                "turn": 26,
+                "bytes": 150,
+                "lines": 11
+              },
+              {
+                "turn": 27,
+                "bytes": 100,
+                "lines": 8
+              },
+              {
+                "turn": 28,
+                "bytes": 90,
+                "lines": 7
+              },
+              {
+                "turn": 29,
+                "bytes": 75,
+                "lines": 6
+              },
+              {
+                "turn": 30,
+                "bytes": 45,
+                "lines": 4
+              },
+              {
+                "turn": 31,
+                "bytes": 55,
+                "lines": 5
+              },
+              {
+                "turn": 32,
+                "bytes": 30,
+                "lines": 3
+              },
+              {
+                "turn": 33,
+                "bytes": 30,
+                "lines": 3
+              },
+              {
+                "turn": 34,
+                "bytes": 30,
+                "lines": 3
+              },
+              {
+                "turn": 35,
+                "bytes": 39,
+                "lines": 4
+              },
+              {
+                "turn": 36,
+                "bytes": 39,
+                "lines": 4
+              },
+              {
+                "turn": 37,
+                "bytes": 39,
+                "lines": 4
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 38,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        },
+        "K": {
+          "issues": [],
+          "max_response_ms": 28.009583000311977,
+          "max_turn_bytes": 617,
+          "max_turn_lines": 39,
+          "output_usage": {
+            "stdout_bytes": 15980,
+            "stderr_bytes": 0,
+            "max_line_bytes": 87,
+            "turns": [
+              {
+                "turn": 1,
+                "bytes": 128,
+                "lines": 5
+              },
+              {
+                "turn": 2,
+                "bytes": 145,
+                "lines": 6
+              },
+              {
+                "turn": 3,
+                "bytes": 190,
+                "lines": 9
+              },
+              {
+                "turn": 4,
+                "bytes": 240,
+                "lines": 12
+              },
+              {
+                "turn": 5,
+                "bytes": 273,
+                "lines": 14
+              },
+              {
+                "turn": 6,
+                "bytes": 318,
+                "lines": 17
+              },
+              {
+                "turn": 7,
+                "bytes": 357,
+                "lines": 19
+              },
+              {
+                "turn": 8,
+                "bytes": 369,
+                "lines": 20
+              },
+              {
+                "turn": 9,
+                "bytes": 430,
+                "lines": 24
+              },
+              {
+                "turn": 10,
+                "bytes": 425,
+                "lines": 24
+              },
+              {
+                "turn": 11,
+                "bytes": 480,
+                "lines": 28
+              },
+              {
+                "turn": 12,
+                "bytes": 550,
+                "lines": 33
+              },
+              {
+                "turn": 13,
+                "bytes": 571,
+                "lines": 34
+              },
+              {
+                "turn": 14,
+                "bytes": 607,
+                "lines": 37
+              },
+              {
+                "turn": 15,
+                "bytes": 552,
+                "lines": 34
+              },
+              {
+                "turn": 16,
+                "bytes": 511,
+                "lines": 32
+              },
+              {
+                "turn": 17,
+                "bytes": 551,
+                "lines": 34
+              },
+              {
+                "turn": 18,
+                "bytes": 548,
+                "lines": 34
+              },
+              {
+                "turn": 19,
+                "bytes": 617,
+                "lines": 39
+              },
+              {
+                "turn": 20,
+                "bytes": 549,
+                "lines": 35
+              },
+              {
+                "turn": 21,
+                "bytes": 580,
+                "lines": 37
+              },
+              {
+                "turn": 22,
+                "bytes": 594,
+                "lines": 38
+              },
+              {
+                "turn": 23,
+                "bytes": 519,
+                "lines": 33
+              },
+              {
+                "turn": 24,
+                "bytes": 486,
+                "lines": 31
+              },
+              {
+                "turn": 25,
+                "bytes": 508,
+                "lines": 32
+              },
+              {
+                "turn": 26,
+                "bytes": 538,
+                "lines": 34
+              },
+              {
+                "turn": 27,
+                "bytes": 582,
+                "lines": 37
+              },
+              {
+                "turn": 28,
+                "bytes": 490,
+                "lines": 31
+              },
+              {
+                "turn": 29,
+                "bytes": 468,
+                "lines": 30
+              },
+              {
+                "turn": 30,
+                "bytes": 437,
+                "lines": 28
+              },
+              {
+                "turn": 31,
+                "bytes": 410,
+                "lines": 26
+              },
+              {
+                "turn": 32,
+                "bytes": 393,
+                "lines": 25
+              },
+              {
+                "turn": 33,
+                "bytes": 378,
+                "lines": 24
+              },
+              {
+                "turn": 34,
+                "bytes": 312,
+                "lines": 20
+              },
+              {
+                "turn": 35,
+                "bytes": 296,
+                "lines": 19
+              },
+              {
+                "turn": 36,
+                "bytes": 277,
+                "lines": 18
+              },
+              {
+                "turn": 37,
+                "bytes": 301,
+                "lines": 20
+              }
+            ],
+            "unfinished_turn": {
+              "turn": 38,
+              "bytes": 0,
+              "lines": 0
+            },
+            "warnings": []
+          }
+        }
+      },
+      "opponent": "lv2",
+      "candidate_side": "K",
+      "seed": 42
+    }
+  ],
+  "elapsed_seconds": 1.459338375000243,
+  "limits": {
+    "turn_timeout_ms": 300,
+    "first_turn_timeout_ms": 3000,
+    "source": "docs/rulebook.md; platform-public-rules-v4",
+    "memory_mib": 384,
+    "process_limit": 32,
+    "stdout_turn_bytes": 65536,
+    "stdout_turn_lines": 4096,
+    "stdout_line_bytes": 1024,
+    "stderr_game_bytes": 1048576,
+    "cpu_only": true,
+    "language_versions": {
+      "python": "3.12.14",
+      "numpy": "2.3.3",
+      "cpp": "C++20",
+      "gcc": "12.2.0"
+    }
+  },
+  "candidate_summary": {
+    "responses": 802,
+    "max_response_ms": 31.443249999938416,
+    "max_turn_bytes": 819,
+    "max_turn_lines": 52,
+    "max_line_bytes": 87,
+    "stderr_bytes": 0,
+    "issues": 0,
+    "warnings": 0,
+    "forfeits": 0
+  }
+}

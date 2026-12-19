@@ -1,0 +1,14 @@
+{
+  "modified": [],
+  "deleted": [],
+  "unexpected_additions_outside_bot4": [],
+  "original_files_checked": 163,
+  "user_uploaded_files_checked": [
+    "team/test_submission_a2.zip",
+    "team/v8_garrison_20260928_004948.zip"
+  ],
+  "excluded": [
+    "__pycache__",
+    ".DS_Store"
+  ]
+}

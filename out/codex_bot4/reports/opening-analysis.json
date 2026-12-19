@@ -1,0 +1,434 @@
+[
+  {
+    "seed": 0,
+    "team": "K",
+    "opening": {
+      "names": [
+        "balanced",
+        "expand",
+        "economy",
+        "forward",
+        "pressure"
+      ],
+      "threats": [
+        "expand",
+        "pressure",
+        "forward"
+      ],
+      "horizon": 14,
+      "matrix": [
+        [
+          0.599909090909088,
+          -7.144241518746194,
+          -0.47112770562770995
+        ],
+        [
+          -18.299898428062964,
+          -9.243857340832603,
+          -2.2823686868686908
+        ],
+        [
+          -28.84696534908509,
+          -19.22238890831938,
+          -13.056813924397353
+        ],
+        [
+          -16.490585296749845,
+          11.56614153435366,
+          -0.46139610389610286
+        ],
+        [
+          -10.268364900820094,
+          -18.646944463874934,
+          -12.285554905638332
+        ]
+      ],
+      "selected": "balanced"
+    },
+    "first_commands": [
+      "SPAWN F 2",
+      "MOVE 14 14 F 2 U",
+      "PRIORITY 14 13"
+    ],
+    "first_search": {
+      "depth": 2,
+      "leaves": 2,
+      "value": -0.3594519478171292,
+      "gap": 0.0,
+      "profile": "balanced",
+      "probabilities": [
+        1.0
+      ],
+      "actions": [
+        "balanced"
+      ],
+      "elapsed_ms": 194.44674999976996
+    },
+    "hospitals": [
+      {
+        "xy": [
+          3,
+          6
+        ],
+        "base_distance": 19,
+        "production_benefit": 24.0
+      },
+      {
+        "xy": [
+          11,
+          8
+        ],
+        "base_distance": 9,
+        "production_benefit": 16.317
+      }
+    ],
+    "chokes": 10
+  },
+  {
+    "seed": 1,
+    "team": "K",
+    "opening": {
+      "names": [
+        "balanced",
+        "expand",
+        "economy",
+        "forward",
+        "pressure"
+      ],
+      "threats": [
+        "expand",
+        "pressure",
+        "forward"
+      ],
+      "horizon": 14,
+      "matrix": [
+        [
+          -0.309704400119647,
+          -0.17363199368647902,
+          -12.23536757597868
+        ],
+        [
+          3.8517311495563122,
+          101.57128494942121,
+          2.556120706035955
+        ],
+        [
+          -34.76978269510999,
+          3.0137061489908117,
+          -17.019887056498167
+        ],
+        [
+          -2.150834991750234,
+          38.89677594664512,
+          14.743594016205126
+        ],
+        [
+          -79.44259181781378,
+          1.8318679906315083e-15,
+          -36.87054090391006
+        ]
+      ],
+      "selected": "expand"
+    },
+    "first_commands": [
+      "SPAWN F 2",
+      "MOVE 14 10 F 2 L"
+    ],
+    "first_search": {
+      "depth": 2,
+      "leaves": 13,
+      "value": -0.2667859996287403,
+      "gap": 0.0,
+      "profile": "forward",
+      "probabilities": [
+        0.0,
+        1.0
+      ],
+      "actions": [
+        "expand",
+        "forward"
+      ],
+      "elapsed_ms": 172.59416700107977
+    },
+    "hospitals": [
+      {
+        "xy": [
+          4,
+          7
+        ],
+        "base_distance": 13,
+        "production_benefit": 16.412
+      },
+      {
+        "xy": [
+          10,
+          7
+        ],
+        "base_distance": 7,
+        "production_benefit": 11.348
+      }
+    ],
+    "chokes": 4
+  },
+  {
+    "seed": 2,
+    "team": "K",
+    "opening": {
+      "names": [
+        "balanced",
+        "expand",
+        "economy",
+        "forward",
+        "pressure"
+      ],
+      "threats": [
+        "expand",
+        "pressure",
+        "forward"
+      ],
+      "horizon": 14,
+      "matrix": [
+        [
+          -1.9476612276612326,
+          -7.4558246401833825,
+          3.9992262548626916
+        ],
+        [
+          -18.214741825013256,
+          14.447060844497024,
+          -17.51422162299306
+        ],
+        [
+          -19.76448694120923,
+          27.110881296652735,
+          3.079415510051941
+        ],
+        [
+          -3.7562714207961427,
+          7.823586691086685,
+          -1.3322676295501878e-15
+        ],
+        [
+          -16.191685998898485,
+          13.696601704192977,
+          10.363324640183393
+        ]
+      ],
+      "selected": "forward"
+    },
+    "first_commands": [
+      "SPAWN F 2",
+      "MOVE 14 3 F 1 U",
+      "MOVE 14 3 F 1 L"
+    ],
+    "first_search": {
+      "depth": 2,
+      "leaves": 4,
+      "value": -0.790384906669245,
+      "gap": 0.0,
+      "profile": "forward",
+      "probabilities": [
+        0.0,
+        1.0
+      ],
+      "actions": [
+        "forward",
+        "forward"
+      ],
+      "elapsed_ms": 171.56183399856673
+    },
+    "hospitals": [
+      {
+        "xy": [
+          2,
+          6
+        ],
+        "base_distance": 15,
+        "production_benefit": 19.31
+      },
+      {
+        "xy": [
+          12,
+          8
+        ],
+        "base_distance": 7,
+        "production_benefit": 11.485
+      }
+    ],
+    "chokes": 12
+  },
+  {
+    "seed": 3,
+    "team": "K",
+    "opening": {
+      "names": [
+        "balanced",
+        "expand",
+        "economy",
+        "forward",
+        "pressure"
+      ],
+      "threats": [
+        "expand",
+        "pressure",
+        "forward"
+      ],
+      "horizon": 14,
+      "matrix": [
+        [
+          15.819670205982186,
+          -2.1125914640914614,
+          24.97190552290911
+        ],
+        [
+          -16.270779800540254,
+          -19.253098959019486,
+          -33.19385732392453
+        ],
+        [
+          4.643402889887367,
+          -31.69280917969464,
+          28.179478893627053
+        ],
+        [
+          13.583256064568042,
+          12.538511247721107,
+          -2.0261570199409107e-15
+        ],
+        [
+          -25.15622503456865,
+          -2.9698465908722937e-15,
+          -12.496087005296872
+        ]
+      ],
+      "selected": "forward"
+    },
+    "first_commands": [
+      "SPAWN F 2",
+      "MOVE 10 12 F 2 U"
+    ],
+    "first_search": {
+      "depth": 2,
+      "leaves": 4,
+      "value": -37.1217683509475,
+      "gap": 0.0,
+      "profile": "forward",
+      "probabilities": [
+        0.0,
+        1.0
+      ],
+      "actions": [
+        "forward",
+        "forward"
+      ],
+      "elapsed_ms": 181.8108330007817
+    },
+    "hospitals": [
+      {
+        "xy": [
+          2,
+          3
+        ],
+        "base_distance": 17,
+        "production_benefit": 12.695
+      },
+      {
+        "xy": [
+          12,
+          11
+        ],
+        "base_distance": 3,
+        "production_benefit": 3.75
+      }
+    ],
+    "chokes": 4
+  },
+  {
+    "seed": 58,
+    "team": "K",
+    "opening": {
+      "names": [
+        "balanced",
+        "expand",
+        "economy",
+        "forward",
+        "pressure"
+      ],
+      "threats": [
+        "expand",
+        "pressure",
+        "forward"
+      ],
+      "horizon": 14,
+      "matrix": [
+        [
+          -26.698299782969674,
+          41.06719587637168,
+          4.665158835495682
+        ],
+        [
+          0.7469953379953352,
+          38.72533585800576,
+          32.91098129907744
+        ],
+        [
+          -32.24124750191738,
+          26.955023725693618,
+          -6.035454540354633
+        ],
+        [
+          -97.0651942136213,
+          -42.6665105605694,
+          -24.501918842458554
+        ],
+        [
+          -38.001421328091226,
+          -4.3576253716537394e-15,
+          -22.08452000718989
+        ]
+      ],
+      "selected": "expand"
+    },
+    "first_commands": [
+      "SPAWN F 2",
+      "MOVE 12 14 F 2 U"
+    ],
+    "first_search": {
+      "depth": 2,
+      "leaves": 12,
+      "value": -0.17631257244626442,
+      "gap": 0.0,
+      "profile": "expand",
+      "probabilities": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actions": [
+        "expand",
+        "forward",
+        "expand"
+      ],
+      "elapsed_ms": 177.34204099906492
+    },
+    "hospitals": [
+      {
+        "xy": [
+          2,
+          10
+        ],
+        "base_distance": 14,
+        "production_benefit": 18.883
+      },
+      {
+        "xy": [
+          12,
+          4
+        ],
+        "base_distance": 12,
+        "production_benefit": 17.951
+      }
+    ],
+    "chokes": 14
+  }
+]

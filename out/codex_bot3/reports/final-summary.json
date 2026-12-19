@@ -1,0 +1,56 @@
+{
+  "a1": {
+    "matches": 50,
+    "wins": 43,
+    "draws": 0,
+    "losses": 7,
+    "total_margin": 974,
+    "max_response_ms": 40.59,
+    "max_first_turn_ms": 106.48,
+    "issues": 0,
+    "warnings": 0,
+    "forfeits": 0,
+    "sides": {
+      "Y": {
+        "wins": 23,
+        "draws": 0,
+        "losses": 2
+      },
+      "K": {
+        "wins": 20,
+        "draws": 0,
+        "losses": 5
+      }
+    },
+    "average_margin": 19.48,
+    "win_rate": 0.86
+  },
+  "bot2": {
+    "matches": 50,
+    "wins": 50,
+    "draws": 0,
+    "losses": 0,
+    "total_margin": 1710,
+    "max_response_ms": 51.66,
+    "max_first_turn_ms": 120.49,
+    "issues": 0,
+    "warnings": 0,
+    "forfeits": 0,
+    "sides": {
+      "Y": {
+        "wins": 25,
+        "draws": 0,
+        "losses": 0
+      },
+      "K": {
+        "wins": 25,
+        "draws": 0,
+        "losses": 0
+      }
+    },
+    "average_margin": 34.2,
+    "win_rate": 1.0
+  },
+  "source_unchanged_since_freeze": true,
+  "seeds": "200-224, both sides"
+}

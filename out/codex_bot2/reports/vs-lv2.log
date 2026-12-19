@@ -1,0 +1,20 @@
+공식 엔진 대전 6경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[1/6] 시드 42   연세 codex_bot2 vs 고려 lv2
+    → 연세(codex_bot2) 승 28:0   42턴 즉시 승리  · 응답 최대 Y 38ms / K 1ms (첫 턴 62 / 30ms)
+[2/6] 시드 42   연세 lv2 vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:27  34턴 즉시 승리  · 응답 최대 Y 1ms / K 9ms (첫 턴 26 / 51ms)
+[3/6] 시드 271  연세 codex_bot2 vs 고려 lv2
+    → 연세(codex_bot2) 승 30:0   36턴 즉시 승리  · 응답 최대 Y 7ms / K 1ms (첫 턴 50 / 23ms)
+[4/6] 시드 271  연세 lv2 vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:30  40턴 즉시 승리  · 응답 최대 Y 1ms / K 7ms (첫 턴 23 / 50ms)
+[5/6] 시드 2026 연세 codex_bot2 vs 고려 lv2
+    → 연세(codex_bot2) 승 34:0   32턴 즉시 승리  · 응답 최대 Y 7ms / K 1ms (첫 턴 52 / 23ms)
+[6/6] 시드 2026 연세 lv2 vs 고려 codex_bot2
+    → 고려(codex_bot2) 승  0:34  35턴 즉시 승리  · 응답 최대 Y 1ms / K 9ms (첫 턴 24 / 49ms)
+
+요약 (6경기, 진영 합산)
+  codex_bot2     6승 0무 0패 · 평균 점수차 +30.5
+  lv2            0승 0무 6패 · 평균 점수차 -30.5
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 38ms (제한 300) · 첫 턴 최대 62ms (제한 3000)
+JSON: out/codex_bot2/reports/vs-lv2.json

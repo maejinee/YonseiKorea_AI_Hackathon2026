@@ -1,0 +1,258 @@
+{
+  "summary": {
+    "codex_bot4": {
+      "W": 5,
+      "D": 0,
+      "L": 3,
+      "margin": 0
+    },
+    "codex_bot3": {
+      "W": 3,
+      "D": 0,
+      "L": 5,
+      "margin": 0
+    }
+  },
+  "matches": [
+    {
+      "seed": 0,
+      "Y": "codex_bot4",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 36,
+          "K": 0
+        },
+        "turns": 141,
+        "seed": 0
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 197.3,
+          "max_response_ms": 70.13
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 75.14,
+          "max_response_ms": 18.89
+        }
+      },
+      "replay": null
+    },
+    {
+      "seed": 0,
+      "Y": "codex_bot3",
+      "K": "codex_bot4",
+      "result": {
+        "winner": "K",
+        "reason": "score",
+        "score": {
+          "Y": 13,
+          "K": 24
+        },
+        "turns": 160,
+        "seed": 0
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 70.09,
+          "max_response_ms": 19.6
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 199.83,
+          "max_response_ms": 72.09
+        }
+      },
+      "replay": null
+    },
+    {
+      "seed": 1,
+      "Y": "codex_bot4",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 34
+        },
+        "turns": 86,
+        "seed": 1
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 210.82,
+          "max_response_ms": 61.2
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 68.06,
+          "max_response_ms": 19.47
+        }
+      },
+      "replay": null
+    },
+    {
+      "seed": 1,
+      "Y": "codex_bot3",
+      "K": "codex_bot4",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 34,
+          "K": 0
+        },
+        "turns": 120,
+        "seed": 1
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 68.82,
+          "max_response_ms": 18.93
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 236.29,
+          "max_response_ms": 62.23
+        }
+      },
+      "replay": null
+    },
+    {
+      "seed": 2,
+      "Y": "codex_bot4",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "Y",
+        "reason": "score",
+        "score": {
+          "Y": 23,
+          "K": 20
+        },
+        "turns": 160,
+        "seed": 2
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 211.26,
+          "max_response_ms": 71.78
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.54,
+          "max_response_ms": 20.78
+        }
+      },
+      "replay": null
+    },
+    {
+      "seed": 2,
+      "Y": "codex_bot3",
+      "K": "codex_bot4",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 39,
+          "K": 0
+        },
+        "turns": 146,
+        "seed": 2
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.96,
+          "max_response_ms": 20.76
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 209.74,
+          "max_response_ms": 67.32
+        }
+      },
+      "replay": null
+    },
+    {
+      "seed": 3,
+      "Y": "codex_bot4",
+      "K": "codex_bot3",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 31,
+          "K": 0
+        },
+        "turns": 117,
+        "seed": 3
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 221.1,
+          "max_response_ms": 65.75
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 67.57,
+          "max_response_ms": 20.47
+        }
+      },
+      "replay": null
+    },
+    {
+      "seed": 3,
+      "Y": "codex_bot3",
+      "K": "codex_bot4",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 26
+        },
+        "turns": 107,
+        "seed": 3
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 69.09,
+          "max_response_ms": 20.22
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 219.23,
+          "max_response_ms": 69.92
+        }
+      },
+      "replay": null
+    }
+  ]
+}

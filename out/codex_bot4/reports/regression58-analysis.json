@@ -1,0 +1,3068 @@
+[
+  {
+    "file": "out/codex_bot4/replays/regression58/s58_codex_bot-vs-codex_bot4_codex_bot4_zip.json",
+    "seed": 58,
+    "teams": {
+      "Y": {
+        "name": "codex_bot",
+        "command": "검사 대상"
+      },
+      "K": {
+        "name": "codex_bot4/codex_bot4.zip",
+        "command": "검사 대상"
+      }
+    },
+    "result": {
+      "winner": "K",
+      "reason": "instant",
+      "score": {
+        "Y": 0,
+        "K": 34
+      },
+      "turns": 64,
+      "seed": 58
+    },
+    "statistics": {
+      "Y": {
+        "produced": {
+          "F": 19,
+          "W": 250
+        },
+        "hospital_w": 201,
+        "flag_losses": 12,
+        "warrior_losses": 237,
+        "owned_building_turns": {
+          "DEPOT": 27,
+          "ENG": 48,
+          "HALL": 13,
+          "LIBRARY": 47,
+          "HOSPITAL": 47,
+          "WATCH": 6,
+          "STATION": 32,
+          "PLAZA": 7
+        },
+        "first_capture": {
+          "DEPOT": 5,
+          "ENG": 11,
+          "HALL": 12,
+          "LIBRARY": 13,
+          "HOSPITAL": 13,
+          "WATCH": 13,
+          "STATION": 14,
+          "PLAZA": 16
+        },
+        "ownership_events": [
+          {
+            "turn": 11,
+            "type": "ENG",
+            "xy": [
+              0,
+              9
+            ]
+          },
+          {
+            "turn": 12,
+            "type": "HALL",
+            "xy": [
+              12,
+              2
+            ]
+          },
+          {
+            "turn": 13,
+            "type": "HOSPITAL",
+            "xy": [
+              2,
+              10
+            ]
+          },
+          {
+            "turn": 37,
+            "type": "HALL",
+            "xy": [
+              2,
+              12
+            ]
+          },
+          {
+            "turn": 61,
+            "type": "ENG",
+            "xy": [
+              0,
+              9
+            ]
+          }
+        ]
+      },
+      "K": {
+        "produced": {
+          "F": 9,
+          "W": 340
+        },
+        "hospital_w": 202,
+        "flag_losses": 4,
+        "warrior_losses": 237,
+        "owned_building_turns": {
+          "DEPOT": 92,
+          "ENG": 56,
+          "HALL": 78,
+          "LIBRARY": 52,
+          "HOSPITAL": 56,
+          "STATION": 157,
+          "WATCH": 85,
+          "PLAZA": 39
+        },
+        "first_capture": {
+          "DEPOT": 5,
+          "ENG": 11,
+          "HALL": 12,
+          "LIBRARY": 13,
+          "HOSPITAL": 13,
+          "STATION": 14,
+          "WATCH": 14,
+          "PLAZA": 21
+        },
+        "ownership_events": [
+          {
+            "turn": 11,
+            "type": "ENG",
+            "xy": [
+              14,
+              5
+            ]
+          },
+          {
+            "turn": 12,
+            "type": "HALL",
+            "xy": [
+              2,
+              12
+            ]
+          },
+          {
+            "turn": 13,
+            "type": "HOSPITAL",
+            "xy": [
+              12,
+              4
+            ]
+          },
+          {
+            "turn": 16,
+            "type": "HALL",
+            "xy": [
+              12,
+              2
+            ]
+          },
+          {
+            "turn": 48,
+            "type": "HALL",
+            "xy": [
+              2,
+              12
+            ]
+          },
+          {
+            "turn": 58,
+            "type": "ENG",
+            "xy": [
+              0,
+              9
+            ]
+          },
+          {
+            "turn": 61,
+            "type": "HALL",
+            "xy": [
+              2,
+              12
+            ]
+          },
+          {
+            "turn": 61,
+            "type": "HOSPITAL",
+            "xy": [
+              2,
+              10
+            ]
+          }
+        ]
+      }
+    },
+    "timeline": [
+      {
+        "turn": 1,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 0,
+            "F": 2,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 0,
+            "W": 0,
+            "F": 2,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 0,
+            "F": 4,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 0,
+            "W": 0,
+            "F": 4,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 3,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 0,
+            "F": 6,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 0,
+            "W": 0,
+            "F": 6,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 4,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 1,
+            "F": 7,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 0,
+            "W": 0,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 3,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 3,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 11,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 11,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 14,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 14,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 17,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 17,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 9,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 21,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 21,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 10,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 24,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 24,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "teams": {
+          "Y": {
+            "score": 4,
+            "W": 27,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 4,
+            "W": 27,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 12,
+        "teams": {
+          "Y": {
+            "score": 5,
+            "W": 32,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 5,
+            "W": 32,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 13,
+        "teams": {
+          "Y": {
+            "score": 12,
+            "W": 36,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 9,
+            "W": 36,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 14,
+        "teams": {
+          "Y": {
+            "score": 14,
+            "W": 39,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 40,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 15,
+        "teams": {
+          "Y": {
+            "score": 17,
+            "W": 43,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 44,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 16,
+        "teams": {
+          "Y": {
+            "score": 18,
+            "W": 47,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 13,
+            "W": 49,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 17,
+        "teams": {
+          "Y": {
+            "score": 15,
+            "W": 46,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 15,
+            "W": 48,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 18,
+        "teams": {
+          "Y": {
+            "score": 13,
+            "W": 41,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 18,
+            "W": 43,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 19,
+        "teams": {
+          "Y": {
+            "score": 13,
+            "W": 45,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 22,
+            "W": 48,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 20,
+        "teams": {
+          "Y": {
+            "score": 10,
+            "W": 47,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 22,
+            "W": 51,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 21,
+        "teams": {
+          "Y": {
+            "score": 10,
+            "W": 48,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 25,
+            "W": 53,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 22,
+        "teams": {
+          "Y": {
+            "score": 10,
+            "W": 41,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 22,
+            "W": 49,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 23,
+        "teams": {
+          "Y": {
+            "score": 10,
+            "W": 39,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 22,
+            "W": 49,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 24,
+        "teams": {
+          "Y": {
+            "score": 10,
+            "W": 26,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 22,
+            "W": 38,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 25,
+        "teams": {
+          "Y": {
+            "score": 8,
+            "W": 21,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 22,
+            "W": 37,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 26,
+        "teams": {
+          "Y": {
+            "score": 8,
+            "W": 12,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 33,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 27,
+        "teams": {
+          "Y": {
+            "score": 8,
+            "W": 12,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 36,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 28,
+        "teams": {
+          "Y": {
+            "score": 8,
+            "W": 14,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 40,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 29,
+        "teams": {
+          "Y": {
+            "score": 11,
+            "W": 10,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 42,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 30,
+        "teams": {
+          "Y": {
+            "score": 11,
+            "W": 10,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 46,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 31,
+        "teams": {
+          "Y": {
+            "score": 11,
+            "W": 10,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 48,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 32,
+        "teams": {
+          "Y": {
+            "score": 5,
+            "W": 11,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 22,
+            "W": 51,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 33,
+        "teams": {
+          "Y": {
+            "score": 7,
+            "W": 16,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 28,
+            "W": 56,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 34,
+        "teams": {
+          "Y": {
+            "score": 7,
+            "W": 19,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 28,
+            "W": 67,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 35,
+        "teams": {
+          "Y": {
+            "score": 7,
+            "W": 24,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 28,
+            "W": 74,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 36,
+        "teams": {
+          "Y": {
+            "score": 5,
+            "W": 8,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 27,
+            "W": 60,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 37,
+        "teams": {
+          "Y": {
+            "score": 6,
+            "W": 9,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 29,
+            "W": 63,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 38,
+        "teams": {
+          "Y": {
+            "score": 6,
+            "W": 8,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 29,
+            "W": 63,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 39,
+        "teams": {
+          "Y": {
+            "score": 6,
+            "W": 10,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 29,
+            "W": 65,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 40,
+        "teams": {
+          "Y": {
+            "score": 6,
+            "W": 12,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 27,
+            "W": 67,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 41,
+        "teams": {
+          "Y": {
+            "score": 6,
+            "W": 11,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 27,
+            "W": 66,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 42,
+        "teams": {
+          "Y": {
+            "score": 6,
+            "W": 16,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 27,
+            "W": 71,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 43,
+        "teams": {
+          "Y": {
+            "score": 6,
+            "W": 20,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 27,
+            "W": 76,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 44,
+        "teams": {
+          "Y": {
+            "score": 8,
+            "W": 25,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 27,
+            "W": 81,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 45,
+        "teams": {
+          "Y": {
+            "score": 8,
+            "W": 26,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 27,
+            "W": 82,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 46,
+        "teams": {
+          "Y": {
+            "score": 8,
+            "W": 21,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 77,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 47,
+        "teams": {
+          "Y": {
+            "score": 10,
+            "W": 24,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 81,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 48,
+        "teams": {
+          "Y": {
+            "score": 10,
+            "W": 16,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 23,
+            "W": 75,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 49,
+        "teams": {
+          "Y": {
+            "score": 9,
+            "W": 16,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 22,
+            "W": 76,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 50,
+        "teams": {
+          "Y": {
+            "score": 9,
+            "W": 18,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 25,
+            "W": 79,
+            "F": 4,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 51,
+        "teams": {
+          "Y": {
+            "score": 9,
+            "W": 21,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 25,
+            "W": 83,
+            "F": 4,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 52,
+        "teams": {
+          "Y": {
+            "score": 7,
+            "W": 16,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 22,
+            "W": 79,
+            "F": 4,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 53,
+        "teams": {
+          "Y": {
+            "score": 7,
+            "W": 15,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 76,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 54,
+        "teams": {
+          "Y": {
+            "score": 5,
+            "W": 15,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 24,
+            "W": 79,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 55,
+        "teams": {
+          "Y": {
+            "score": 5,
+            "W": 16,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 29,
+            "W": 83,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 56,
+        "teams": {
+          "Y": {
+            "score": 4,
+            "W": 18,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 29,
+            "W": 88,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 57,
+        "teams": {
+          "Y": {
+            "score": 4,
+            "W": 7,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 29,
+            "W": 79,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 58,
+        "teams": {
+          "Y": {
+            "score": 4,
+            "W": 11,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 30,
+            "W": 85,
+            "F": 5,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 59,
+        "teams": {
+          "Y": {
+            "score": 4,
+            "W": 9,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 30,
+            "W": 86,
+            "F": 5,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 60,
+        "teams": {
+          "Y": {
+            "score": 2,
+            "W": 4,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 29,
+            "W": 84,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 61,
+        "teams": {
+          "Y": {
+            "score": 1,
+            "W": 7,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 32,
+            "W": 89,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 2
+          }
+        }
+      },
+      {
+        "turn": 62,
+        "teams": {
+          "Y": {
+            "score": 1,
+            "W": 8,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 34,
+            "W": 92,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 2
+          }
+        }
+      },
+      {
+        "turn": 63,
+        "teams": {
+          "Y": {
+            "score": 1,
+            "W": 11,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 34,
+            "W": 96,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 2
+          }
+        }
+      },
+      {
+        "turn": 64,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 13,
+            "F": 7,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 34,
+            "W": 103,
+            "F": 5,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "out/codex_bot4/replays/regression58/s58_codex_bot4_codex_bot4_zip-vs-codex_bot.json",
+    "seed": 58,
+    "teams": {
+      "Y": {
+        "name": "codex_bot4/codex_bot4.zip",
+        "command": "검사 대상"
+      },
+      "K": {
+        "name": "codex_bot",
+        "command": "검사 대상"
+      }
+    },
+    "result": {
+      "winner": "Y",
+      "reason": "instant",
+      "score": {
+        "Y": 34,
+        "K": 0
+      },
+      "turns": 62,
+      "seed": 58
+    },
+    "statistics": {
+      "Y": {
+        "produced": {
+          "F": 8,
+          "W": 334
+        },
+        "hospital_w": 191,
+        "flag_losses": 5,
+        "warrior_losses": 199,
+        "owned_building_turns": {
+          "DEPOT": 87,
+          "ENG": 76,
+          "HALL": 77,
+          "LIBRARY": 59,
+          "HOSPITAL": 53,
+          "WATCH": 79,
+          "STATION": 136,
+          "PLAZA": 34
+        },
+        "first_capture": {
+          "DEPOT": 6,
+          "ENG": 11,
+          "HALL": 12,
+          "LIBRARY": 13,
+          "HOSPITAL": 13,
+          "WATCH": 13,
+          "STATION": 14,
+          "PLAZA": 25
+        },
+        "ownership_events": [
+          {
+            "turn": 11,
+            "type": "ENG",
+            "xy": [
+              0,
+              9
+            ]
+          },
+          {
+            "turn": 12,
+            "type": "HALL",
+            "xy": [
+              12,
+              2
+            ]
+          },
+          {
+            "turn": 13,
+            "type": "HOSPITAL",
+            "xy": [
+              2,
+              10
+            ]
+          },
+          {
+            "turn": 16,
+            "type": "HALL",
+            "xy": [
+              2,
+              12
+            ]
+          },
+          {
+            "turn": 19,
+            "type": "ENG",
+            "xy": [
+              14,
+              5
+            ]
+          },
+          {
+            "turn": 27,
+            "type": "HALL",
+            "xy": [
+              12,
+              2
+            ]
+          },
+          {
+            "turn": 37,
+            "type": "ENG",
+            "xy": [
+              14,
+              5
+            ]
+          },
+          {
+            "turn": 44,
+            "type": "HALL",
+            "xy": [
+              12,
+              2
+            ]
+          },
+          {
+            "turn": 55,
+            "type": "HALL",
+            "xy": [
+              12,
+              2
+            ]
+          },
+          {
+            "turn": 60,
+            "type": "HOSPITAL",
+            "xy": [
+              12,
+              4
+            ]
+          }
+        ]
+      },
+      "K": {
+        "produced": {
+          "F": 16,
+          "W": 211
+        },
+        "hospital_w": 142,
+        "flag_losses": 8,
+        "warrior_losses": 199,
+        "owned_building_turns": {
+          "DEPOT": 27,
+          "HALL": 20,
+          "ENG": 22,
+          "WATCH": 15,
+          "LIBRARY": 36,
+          "STATION": 52,
+          "HOSPITAL": 42,
+          "PLAZA": 6
+        },
+        "first_capture": {
+          "DEPOT": 5,
+          "HALL": 12,
+          "ENG": 12,
+          "WATCH": 12,
+          "LIBRARY": 13,
+          "STATION": 13,
+          "HOSPITAL": 17,
+          "PLAZA": 18
+        },
+        "ownership_events": [
+          {
+            "turn": 12,
+            "type": "HALL",
+            "xy": [
+              2,
+              12
+            ]
+          },
+          {
+            "turn": 12,
+            "type": "ENG",
+            "xy": [
+              14,
+              5
+            ]
+          },
+          {
+            "turn": 17,
+            "type": "HOSPITAL",
+            "xy": [
+              12,
+              4
+            ]
+          },
+          {
+            "turn": 28,
+            "type": "ENG",
+            "xy": [
+              14,
+              5
+            ]
+          },
+          {
+            "turn": 31,
+            "type": "HALL",
+            "xy": [
+              12,
+              2
+            ]
+          },
+          {
+            "turn": 49,
+            "type": "HALL",
+            "xy": [
+              12,
+              2
+            ]
+          },
+          {
+            "turn": 54,
+            "type": "ENG",
+            "xy": [
+              14,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    "timeline": [
+      {
+        "turn": 1,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 0,
+            "F": 2,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 0,
+            "W": 0,
+            "F": 2,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 0,
+            "F": 4,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 0,
+            "W": 0,
+            "F": 4,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 3,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 0,
+            "F": 6,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 0,
+            "W": 0,
+            "F": 6,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 4,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 0,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 0,
+            "W": 1,
+            "F": 7,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "teams": {
+          "Y": {
+            "score": 0,
+            "W": 3,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 3,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 6,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 11,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 14,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 14,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 17,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 17,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 9,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 21,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 21,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 10,
+        "teams": {
+          "Y": {
+            "score": 3,
+            "W": 24,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 24,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "teams": {
+          "Y": {
+            "score": 4,
+            "W": 27,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 3,
+            "W": 27,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 12,
+        "teams": {
+          "Y": {
+            "score": 5,
+            "W": 32,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 0
+          },
+          "K": {
+            "score": 8,
+            "W": 31,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 13,
+        "teams": {
+          "Y": {
+            "score": 12,
+            "W": 36,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 33,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 14,
+        "teams": {
+          "Y": {
+            "score": 14,
+            "W": 39,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 37,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 15,
+        "teams": {
+          "Y": {
+            "score": 16,
+            "W": 44,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 13,
+            "W": 42,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 16,
+        "teams": {
+          "Y": {
+            "score": 12,
+            "W": 49,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 11,
+            "W": 47,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 17,
+        "teams": {
+          "Y": {
+            "score": 17,
+            "W": 53,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 13,
+            "W": 49,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 18,
+        "teams": {
+          "Y": {
+            "score": 17,
+            "W": 57,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 15,
+            "W": 51,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 19,
+        "teams": {
+          "Y": {
+            "score": 15,
+            "W": 56,
+            "F": 8,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 45,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 20,
+        "teams": {
+          "Y": {
+            "score": 20,
+            "W": 58,
+            "F": 8,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 13,
+            "W": 44,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 21,
+        "teams": {
+          "Y": {
+            "score": 22,
+            "W": 62,
+            "F": 8,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 13,
+            "W": 45,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 22,
+        "teams": {
+          "Y": {
+            "score": 20,
+            "W": 65,
+            "F": 8,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 10,
+            "W": 45,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 23,
+        "teams": {
+          "Y": {
+            "score": 23,
+            "W": 66,
+            "F": 8,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 42,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 24,
+        "teams": {
+          "Y": {
+            "score": 23,
+            "W": 61,
+            "F": 8,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 9,
+            "W": 33,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 25,
+        "teams": {
+          "Y": {
+            "score": 26,
+            "W": 66,
+            "F": 8,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 9,
+            "W": 36,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 26,
+        "teams": {
+          "Y": {
+            "score": 25,
+            "W": 54,
+            "F": 8,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 9,
+            "W": 22,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 27,
+        "teams": {
+          "Y": {
+            "score": 25,
+            "W": 53,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 9,
+            "W": 17,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 28,
+        "teams": {
+          "Y": {
+            "score": 25,
+            "W": 56,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 10,
+            "W": 17,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 29,
+        "teams": {
+          "Y": {
+            "score": 25,
+            "W": 61,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 10,
+            "W": 20,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 30,
+        "teams": {
+          "Y": {
+            "score": 24,
+            "W": 62,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 10,
+            "W": 19,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 31,
+        "teams": {
+          "Y": {
+            "score": 24,
+            "W": 63,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 11,
+            "W": 17,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 32,
+        "teams": {
+          "Y": {
+            "score": 24,
+            "W": 64,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 8,
+            "W": 17,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 33,
+        "teams": {
+          "Y": {
+            "score": 24,
+            "W": 62,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 8,
+            "W": 16,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 34,
+        "teams": {
+          "Y": {
+            "score": 24,
+            "W": 72,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 8,
+            "W": 15,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 35,
+        "teams": {
+          "Y": {
+            "score": 24,
+            "W": 72,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 8,
+            "W": 15,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 36,
+        "teams": {
+          "Y": {
+            "score": 22,
+            "W": 77,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 7,
+            "W": 20,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 37,
+        "teams": {
+          "Y": {
+            "score": 26,
+            "W": 79,
+            "F": 6,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 9,
+            "W": 19,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 38,
+        "teams": {
+          "Y": {
+            "score": 23,
+            "W": 83,
+            "F": 6,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 9,
+            "W": 23,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 39,
+        "teams": {
+          "Y": {
+            "score": 23,
+            "W": 82,
+            "F": 6,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 20,
+            "F": 6,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 40,
+        "teams": {
+          "Y": {
+            "score": 23,
+            "W": 86,
+            "F": 6,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 20,
+            "F": 7,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 41,
+        "teams": {
+          "Y": {
+            "score": 23,
+            "W": 86,
+            "F": 6,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 16,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 42,
+        "teams": {
+          "Y": {
+            "score": 23,
+            "W": 88,
+            "F": 6,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 12,
+            "W": 16,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 43,
+        "teams": {
+          "Y": {
+            "score": 23,
+            "W": 90,
+            "F": 4,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 11,
+            "W": 16,
+            "F": 7,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 44,
+        "teams": {
+          "Y": {
+            "score": 24,
+            "W": 93,
+            "F": 4,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 11,
+            "W": 16,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 45,
+        "teams": {
+          "Y": {
+            "score": 24,
+            "W": 94,
+            "F": 4,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 8,
+            "W": 15,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 46,
+        "teams": {
+          "Y": {
+            "score": 24,
+            "W": 94,
+            "F": 4,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 8,
+            "W": 12,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 47,
+        "teams": {
+          "Y": {
+            "score": 27,
+            "W": 99,
+            "F": 4,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 6,
+            "W": 13,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 48,
+        "teams": {
+          "Y": {
+            "score": 29,
+            "W": 98,
+            "F": 4,
+            "ENG": 2,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 4,
+            "W": 10,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 49,
+        "teams": {
+          "Y": {
+            "score": 30,
+            "W": 92,
+            "F": 3,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 5,
+            "W": 1,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 50,
+        "teams": {
+          "Y": {
+            "score": 30,
+            "W": 98,
+            "F": 3,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 5,
+            "W": 4,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 51,
+        "teams": {
+          "Y": {
+            "score": 30,
+            "W": 104,
+            "F": 3,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 5,
+            "W": 8,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 52,
+        "teams": {
+          "Y": {
+            "score": 30,
+            "W": 107,
+            "F": 3,
+            "ENG": 2,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 5,
+            "W": 9,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 53,
+        "teams": {
+          "Y": {
+            "score": 29,
+            "W": 110,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 5,
+            "W": 10,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 1,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 54,
+        "teams": {
+          "Y": {
+            "score": 29,
+            "W": 114,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 1,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 5,
+            "W": 12,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 55,
+        "teams": {
+          "Y": {
+            "score": 30,
+            "W": 117,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 5,
+            "W": 15,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 56,
+        "teams": {
+          "Y": {
+            "score": 30,
+            "W": 117,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 5,
+            "W": 12,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 57,
+        "teams": {
+          "Y": {
+            "score": 30,
+            "W": 122,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 5,
+            "W": 12,
+            "F": 6,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 58,
+        "teams": {
+          "Y": {
+            "score": 30,
+            "W": 128,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 3,
+            "W": 14,
+            "F": 7,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 1
+          }
+        }
+      },
+      {
+        "turn": 59,
+        "teams": {
+          "Y": {
+            "score": 30,
+            "W": 118,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 1
+          },
+          "K": {
+            "score": 1,
+            "W": 0,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 60,
+        "teams": {
+          "Y": {
+            "score": 34,
+            "W": 124,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 2
+          },
+          "K": {
+            "score": 1,
+            "W": 4,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 61,
+        "teams": {
+          "Y": {
+            "score": 34,
+            "W": 129,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 2
+          },
+          "K": {
+            "score": 1,
+            "W": 8,
+            "F": 8,
+            "ENG": 1,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      },
+      {
+        "turn": 62,
+        "teams": {
+          "Y": {
+            "score": 34,
+            "W": 135,
+            "F": 3,
+            "ENG": 1,
+            "HALL": 2,
+            "HOSPITAL": 2
+          },
+          "K": {
+            "score": 0,
+            "W": 12,
+            "F": 8,
+            "ENG": 0,
+            "HALL": 0,
+            "HOSPITAL": 0
+          }
+        }
+      }
+    ]
+  }
+]

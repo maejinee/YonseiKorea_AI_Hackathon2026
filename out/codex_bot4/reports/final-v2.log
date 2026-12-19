@@ -1,0 +1,50 @@
+공식 엔진 대전 20경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[ 1/20] 시드 400  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 27:0   43턴 즉시 승리  · 응답 최대 Y 98ms / K 1ms (첫 턴 230 / 27ms)
+[ 2/20] 시드 400  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:27  47턴 즉시 승리  · 응답 최대 Y 1ms / K 110ms (첫 턴 29 / 206ms)
+[ 3/20] 시드 401  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 30:0   48턴 즉시 승리  · 응답 최대 Y 103ms / K 21ms (첫 턴 210 / 28ms)
+[ 4/20] 시드 401  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:27  61턴 즉시 승리  · 응답 최대 Y 1ms / K 101ms (첫 턴 29 / 206ms)
+[ 5/20] 시드 402  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 40:0   58턴 즉시 승리  · 응답 최대 Y 82ms / K 1ms (첫 턴 215 / 27ms)
+[ 6/20] 시드 402  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:39  71턴 즉시 승리  · 응답 최대 Y 1ms / K 88ms (첫 턴 29 / 214ms)
+[ 7/20] 시드 403  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 30:0   41턴 즉시 승리  · 응답 최대 Y 91ms / K 1ms (첫 턴 227 / 27ms)
+[ 8/20] 시드 403  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:31  45턴 즉시 승리  · 응답 최대 Y 1ms / K 89ms (첫 턴 29 / 226ms)
+[ 9/20] 시드 404  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 30:0   41턴 즉시 승리  · 응답 최대 Y 95ms / K 1ms (첫 턴 210 / 27ms)
+[10/20] 시드 404  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:29  39턴 즉시 승리  · 응답 최대 Y 1ms / K 90ms (첫 턴 28 / 210ms)
+[11/20] 시드 405  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 31:0   59턴 즉시 승리  · 응답 최대 Y 98ms / K 1ms (첫 턴 199 / 27ms)
+[12/20] 시드 405  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:30  57턴 즉시 승리  · 응답 최대 Y 2ms / K 95ms (첫 턴 30 / 203ms)
+[13/20] 시드 406  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 25:0   67턴 즉시 승리  · 응답 최대 Y 99ms / K 1ms (첫 턴 209 / 27ms)
+[14/20] 시드 406  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:27  62턴 즉시 승리  · 응답 최대 Y 1ms / K 86ms (첫 턴 28 / 208ms)
+[15/20] 시드 407  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 35:0   39턴 즉시 승리  · 응답 최대 Y 105ms / K 1ms (첫 턴 220 / 27ms)
+[16/20] 시드 407  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:36  44턴 즉시 승리  · 응답 최대 Y 1ms / K 90ms (첫 턴 29 / 220ms)
+[17/20] 시드 408  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 35:0   50턴 즉시 승리  · 응답 최대 Y 97ms / K 1ms (첫 턴 212 / 28ms)
+[18/20] 시드 408  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:37  47턴 즉시 승리  · 응답 최대 Y 1ms / K 109ms (첫 턴 29 / 237ms)
+[19/20] 시드 409  연세 codex_bot4/codex_bot4.zip vs 고려 team/v2_squads_20260927_160201.zip
+    → 연세(codex_bot4/codex_bot4.zip) 승 37:0   42턴 즉시 승리  · 응답 최대 Y 89ms / K 1ms (첫 턴 208 / 28ms)
+[20/20] 시드 409  연세 team/v2_squads_20260927_160201.zip vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:39  45턴 즉시 승리  · 응답 최대 Y 1ms / K 91ms (첫 턴 29 / 206ms)
+
+요약 (20경기, 진영 합산)
+  codex_bot4/codex_bot4.zip 20승 0무 0패 · 평균 점수차 +32.1
+  team/v2_squads_20260927_160201.zip 0승 0무 20패 · 평균 점수차 -32.1
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 110ms (제한 300) · 첫 턴 최대 237ms (제한 3000)
+리플레이: out/codex_bot4/replays/final-v2
+  → site/index.html 리플레이 섹션의 '폴더 열기'로 이 폴더를 고르면 재생할 수 있습니다
+JSON: out/codex_bot4/reports/final-v2.json

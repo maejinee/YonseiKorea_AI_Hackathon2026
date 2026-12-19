@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "reports/dev-v3.zip": {
+      "W": 4,
+      "D": 0,
+      "L": 0,
+      "margin": 132
+    },
+    "team/v8_garrison_20260928_004948.zip": {
+      "W": 0,
+      "D": 0,
+      "L": 4,
+      "margin": -132
+    }
+  },
+  "matches": [
+    {
+      "seed": 0,
+      "Y": "reports/dev-v3.zip",
+      "K": "team/v8_garrison_20260928_004948.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 33,
+          "K": 0
+        },
+        "turns": 76,
+        "seed": 0
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 203.06,
+          "max_response_ms": 80.55
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 33.42,
+          "max_response_ms": 0.82
+        }
+      },
+      "replay": "out/codex_bot4/replays/dev-v3-v8/s0_reports_dev-v3_zip-vs-team_v8_garrison_20260928_004948_zip.json"
+    },
+    {
+      "seed": 0,
+      "Y": "team/v8_garrison_20260928_004948.zip",
+      "K": "reports/dev-v3.zip",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 35
+        },
+        "turns": 89,
+        "seed": 0
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 31.48,
+          "max_response_ms": 1.49
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 201.08,
+          "max_response_ms": 90.22
+        }
+      },
+      "replay": "out/codex_bot4/replays/dev-v3-v8/s0_team_v8_garrison_20260928_004948_zip-vs-reports_dev-v3_zip.json"
+    },
+    {
+      "seed": 58,
+      "Y": "reports/dev-v3.zip",
+      "K": "team/v8_garrison_20260928_004948.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "instant",
+        "score": {
+          "Y": 34,
+          "K": 0
+        },
+        "turns": 128,
+        "seed": 58
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 223.93,
+          "max_response_ms": 101.37
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 30.46,
+          "max_response_ms": 1.73
+        }
+      },
+      "replay": "out/codex_bot4/replays/dev-v3-v8/s58_reports_dev-v3_zip-vs-team_v8_garrison_20260928_004948_zip.json"
+    },
+    {
+      "seed": 58,
+      "Y": "team/v8_garrison_20260928_004948.zip",
+      "K": "reports/dev-v3.zip",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 30
+        },
+        "turns": 53,
+        "seed": 58
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 32.31,
+          "max_response_ms": 0.81
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 237.84,
+          "max_response_ms": 97.22
+        }
+      },
+      "replay": "out/codex_bot4/replays/dev-v3-v8/s58_team_v8_garrison_20260928_004948_zip-vs-reports_dev-v3_zip.json"
+    }
+  ]
+}

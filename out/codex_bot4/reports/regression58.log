@@ -1,0 +1,14 @@
+공식 엔진 대전 2경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[1/2] 시드 58   연세 codex_bot4/codex_bot4.zip vs 고려 codex_bot
+    → 연세(codex_bot4/codex_bot4.zip) 승 34:0   62턴 즉시 승리  · 응답 최대 Y 108ms / K 3ms (첫 턴 212 / 30ms)
+[2/2] 시드 58   연세 codex_bot vs 고려 codex_bot4/codex_bot4.zip
+    → 고려(codex_bot4/codex_bot4.zip) 승  0:34  64턴 즉시 승리  · 응답 최대 Y 3ms / K 112ms (첫 턴 31 / 213ms)
+
+요약 (2경기, 진영 합산)
+  codex_bot4/codex_bot4.zip 2승 0무 0패 · 평균 점수차 +34.0
+  codex_bot      0승 0무 2패 · 평균 점수차 -34.0
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 112ms (제한 300) · 첫 턴 최대 213ms (제한 3000)
+리플레이: out/codex_bot4/replays/regression58
+  → site/index.html 리플레이 섹션의 '폴더 열기'로 이 폴더를 고르면 재생할 수 있습니다
+JSON: out/codex_bot4/reports/regression58.json

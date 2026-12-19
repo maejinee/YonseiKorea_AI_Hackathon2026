@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# 실행하면 다시 생기는 것
+__pycache__/
+*.pyc
+dev_tools/.build/
+_to_delete/
+
+# 채점 사이트 캡처본: 팀원 로그인 이메일이 찍혀 있어 올리지 않음
+rules/

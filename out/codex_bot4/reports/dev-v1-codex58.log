@@ -1,0 +1,12 @@
+공식 엔진 대전 2경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[1/2] 시드 58   연세 codex_bot4 vs 고려 codex
+    → 연세(codex_bot4) 승 33:0   47턴 즉시 승리  · 응답 최대 Y 57ms / K 3ms (첫 턴 196 / 29ms)
+[2/2] 시드 58   연세 codex vs 고려 codex_bot4
+    → 고려(codex_bot4) 승  0:33  80턴 즉시 승리  · 응답 최대 Y 4ms / K 60ms (첫 턴 30 / 200ms)
+
+요약 (2경기, 진영 합산)
+  codex_bot4     2승 0무 0패 · 평균 점수차 +33.0
+  codex          0승 0무 2패 · 평균 점수차 -33.0
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 60ms (제한 300) · 첫 턴 최대 200ms (제한 3000)
+JSON: out/codex_bot4/reports/dev-v1-codex58.json

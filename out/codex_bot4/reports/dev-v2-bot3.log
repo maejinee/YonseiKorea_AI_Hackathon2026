@@ -1,0 +1,24 @@
+공식 엔진 대전 8경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[1/8] 시드 0    연세 codex_bot4 vs 고려 codex_bot3
+    → 연세(codex_bot4) 승 33:2   160턴 점수 판정  · 응답 최대 Y 101ms / K 20ms (첫 턴 210 / 68ms)
+[2/8] 시드 0    연세 codex_bot3 vs 고려 codex_bot4
+    → 고려(codex_bot4) 승  4:33  160턴 점수 판정  · 응답 최대 Y 20ms / K 88ms (첫 턴 72 / 207ms)
+[3/8] 시드 1    연세 codex_bot4 vs 고려 codex_bot3
+    → 고려(codex_bot3) 승  0:34  117턴 즉시 승리  · 응답 최대 Y 93ms / K 19ms (첫 턴 217 / 68ms)
+[4/8] 시드 1    연세 codex_bot3 vs 고려 codex_bot4
+    → 연세(codex_bot3) 승 34:0   100턴 즉시 승리  · 응답 최대 Y 17ms / K 76ms (첫 턴 69 / 215ms)
+[5/8] 시드 2    연세 codex_bot4 vs 고려 codex_bot3
+    → 연세(codex_bot4) 승 41:0   157턴 즉시 승리  · 응답 최대 Y 94ms / K 21ms (첫 턴 217 / 68ms)
+[6/8] 시드 2    연세 codex_bot3 vs 고려 codex_bot4
+    → 고려(codex_bot4) 승 20:23  160턴 점수 판정  · 응답 최대 Y 40ms / K 105ms (첫 턴 75 / 217ms)
+[7/8] 시드 3    연세 codex_bot4 vs 고려 codex_bot3
+    → 고려(codex_bot3) 승  0:31  112턴 즉시 승리  · 응답 최대 Y 98ms / K 21ms (첫 턴 221 / 66ms)
+[8/8] 시드 3    연세 codex_bot3 vs 고려 codex_bot4
+    → 연세(codex_bot3) 승 28:0   87턴 즉시 승리  · 응답 최대 Y 21ms / K 102ms (첫 턴 67 / 220ms)
+
+요약 (8경기, 진영 합산)
+  codex_bot4     4승 0무 4패 · 평균 점수차 -2.9
+  codex_bot3     4승 0무 4패 · 평균 점수차 +2.9
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 105ms (제한 300) · 첫 턴 최대 221ms (제한 3000)
+JSON: out/codex_bot4/reports/dev-v2-bot3.json

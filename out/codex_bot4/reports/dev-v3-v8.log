@@ -1,0 +1,18 @@
+공식 엔진 대전 4경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[1/4] 시드 0    연세 reports/dev-v3.zip vs 고려 team/v8_garrison_20260928_004948.zip
+    → 연세(reports/dev-v3.zip) 승 33:0   76턴 즉시 승리  · 응답 최대 Y 81ms / K 1ms (첫 턴 203 / 33ms)
+[2/4] 시드 0    연세 team/v8_garrison_20260928_004948.zip vs 고려 reports/dev-v3.zip
+    → 고려(reports/dev-v3.zip) 승  0:35  89턴 즉시 승리  · 응답 최대 Y 1ms / K 90ms (첫 턴 31 / 201ms)
+[3/4] 시드 58   연세 reports/dev-v3.zip vs 고려 team/v8_garrison_20260928_004948.zip
+    → 연세(reports/dev-v3.zip) 승 34:0   128턴 즉시 승리  · 응답 최대 Y 101ms / K 2ms (첫 턴 224 / 30ms)
+[4/4] 시드 58   연세 team/v8_garrison_20260928_004948.zip vs 고려 reports/dev-v3.zip
+    → 고려(reports/dev-v3.zip) 승  0:30  53턴 즉시 승리  · 응답 최대 Y 1ms / K 97ms (첫 턴 32 / 238ms)
+
+요약 (4경기, 진영 합산)
+  reports/dev-v3.zip 4승 0무 0패 · 평균 점수차 +33.0
+  team/v8_garrison_20260928_004948.zip 0승 0무 4패 · 평균 점수차 -33.0
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 101ms (제한 300) · 첫 턴 최대 238ms (제한 3000)
+리플레이: out/codex_bot4/replays/dev-v3-v8
+  → site/index.html 리플레이 섹션의 '폴더 열기'로 이 폴더를 고르면 재생할 수 있습니다
+JSON: out/codex_bot4/reports/dev-v3-v8.json

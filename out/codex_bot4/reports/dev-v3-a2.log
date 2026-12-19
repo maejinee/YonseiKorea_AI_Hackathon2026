@@ -1,0 +1,18 @@
+공식 엔진 대전 4경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[1/4] 시드 0    연세 reports/dev-v3.zip vs 고려 team/test_submission_a2.zip
+    → 연세(reports/dev-v3.zip) 승 17:16  160턴 점수 판정  · 응답 최대 Y 91ms / K 1ms (첫 턴 202 / 39ms)
+[2/4] 시드 0    연세 team/test_submission_a2.zip vs 고려 reports/dev-v3.zip
+    → 연세(team/test_submission_a2.zip) 승 20:17  160턴 점수 판정  · 응답 최대 Y 1ms / K 94ms (첫 턴 41 / 214ms)
+[3/4] 시드 58   연세 reports/dev-v3.zip vs 고려 team/test_submission_a2.zip
+    → 연세(reports/dev-v3.zip) 승 16:13  160턴 점수 판정  · 응답 최대 Y 111ms / K 1ms (첫 턴 221 / 36ms)
+[4/4] 시드 58   연세 team/test_submission_a2.zip vs 고려 reports/dev-v3.zip
+    → 고려(reports/dev-v3.zip) 승  0:28  105턴 즉시 승리  · 응답 최대 Y 1ms / K 98ms (첫 턴 40 / 218ms)
+
+요약 (4경기, 진영 합산)
+  reports/dev-v3.zip 3승 0무 1패 · 평균 점수차 +7.2
+  team/test_submission_a2.zip 1승 0무 3패 · 평균 점수차 -7.2
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 111ms (제한 300) · 첫 턴 최대 221ms (제한 3000)
+리플레이: out/codex_bot4/replays/dev-v3-a2
+  → site/index.html 리플레이 섹션의 '폴더 열기'로 이 폴더를 고르면 재생할 수 있습니다
+JSON: out/codex_bot4/reports/dev-v3-a2.json

@@ -1,0 +1,89 @@
+{
+  "ok": true,
+  "language": "python",
+  "issues": [],
+  "result": {
+    "winner": "Y",
+    "reason": "instant",
+    "score": {
+      "Y": 16,
+      "K": 0
+    },
+    "turns": 12,
+    "seed": 42
+  },
+  "output_usage": {
+    "stdout_bytes": 3043,
+    "stderr_bytes": 0,
+    "max_line_bytes": 87,
+    "turns": [
+      {
+        "turn": 1,
+        "bytes": 126,
+        "lines": 5
+      },
+      {
+        "turn": 2,
+        "bytes": 141,
+        "lines": 6
+      },
+      {
+        "turn": 3,
+        "bytes": 182,
+        "lines": 9
+      },
+      {
+        "turn": 4,
+        "bytes": 227,
+        "lines": 12
+      },
+      {
+        "turn": 5,
+        "bytes": 232,
+        "lines": 12
+      },
+      {
+        "turn": 6,
+        "bytes": 245,
+        "lines": 13
+      },
+      {
+        "turn": 7,
+        "bytes": 259,
+        "lines": 14
+      },
+      {
+        "turn": 8,
+        "bytes": 288,
+        "lines": 16
+      },
+      {
+        "turn": 9,
+        "bytes": 314,
+        "lines": 18
+      },
+      {
+        "turn": 10,
+        "bytes": 314,
+        "lines": 18
+      },
+      {
+        "turn": 11,
+        "bytes": 353,
+        "lines": 21
+      },
+      {
+        "turn": 12,
+        "bytes": 362,
+        "lines": 22
+      }
+    ],
+    "unfinished_turn": {
+      "turn": 13,
+      "bytes": 0,
+      "lines": 0
+    },
+    "warnings": []
+  },
+  "warnings": []
+}

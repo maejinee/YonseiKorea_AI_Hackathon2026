@@ -1,0 +1,34 @@
+{
+  "holdout": {
+    "W": 37,
+    "D": 0,
+    "L": 13,
+    "margin": 737
+  },
+  "by_side": {
+    "Y": {
+      "wins": 19,
+      "draws": 0,
+      "losses": 6
+    },
+    "K": {
+      "wins": 18,
+      "draws": 0,
+      "losses": 7
+    }
+  },
+  "max_turn_ms": 29.14,
+  "max_first_turn_ms": 50.12,
+  "issues_and_warnings": 0,
+  "source_sha256": {
+    "main.py": "20a0c1b8436dd2ecb9eff075b05cba103c8c152d7de1f774e8c2843cffe3ba01",
+    "tactics.py": "ad462b679b227b21570450425969164872c5d144b38e4d5ae6ca6001990c83e2",
+    "baseline.py": "6bb592acef940b3c79161174adc2ec34fc10751ecdc01cff2f2e148b0f9fcf11",
+    "protocol.py": "67a5d27ced038de39d7cd3b069bf01786bf4cc9e6c1d39269d1f7e67b185c194",
+    "campus_bot.py": "2568119d19d9def58dd824b06eac332f018f23c0dee24ba1ccddf3169a151e7b",
+    "_generated.py": "8cf113fe574425e1f761911e59fe43394aad147946b07ed4a837e1da6b25fcfc",
+    "submission.json": "ff5431b97ab8dc3d045d053fe1e3148eca20bfe900ec66cd9e7f7f5e542f3de5"
+  },
+  "zip_sha256": "80648c51360066931db8bbd53f8610ebb4e98a0e270b58e2832018b2836abaa2",
+  "zip_bytes": 12256
+}

@@ -1,0 +1,24 @@
+공식 엔진 대전 8경기 · 시간 제한 첫 턴 3000ms, 이후 300ms
+[1/8] 시드 0    연세 codex_bot4 vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot4) 승 35:0   94턴 즉시 승리  · 응답 최대 Y 60ms / K 1ms (첫 턴 198 / 37ms)
+[2/8] 시드 0    연세 team/test_submission_a1.zip vs 고려 codex_bot4
+    → 고려(codex_bot4) 승 10:24  160턴 점수 판정  · 응답 최대 Y 1ms / K 68ms (첫 턴 42 / 205ms)
+[3/8] 시드 1    연세 codex_bot4 vs 고려 team/test_submission_a1.zip
+    → 고려(team/test_submission_a1.zip) 승  0:34  146턴 즉시 승리  · 응답 최대 Y 77ms / K 1ms (첫 턴 212 / 36ms)
+[4/8] 시드 1    연세 team/test_submission_a1.zip vs 고려 codex_bot4
+    → 연세(team/test_submission_a1.zip) 승 23:5   160턴 점수 판정  · 응답 최대 Y 1ms / K 63ms (첫 턴 37 / 212ms)
+[5/8] 시드 2    연세 codex_bot4 vs 고려 team/test_submission_a1.zip
+    → 고려(team/test_submission_a1.zip) 승 14:25  160턴 점수 판정  · 응답 최대 Y 67ms / K 1ms (첫 턴 213 / 35ms)
+[6/8] 시드 2    연세 team/test_submission_a1.zip vs 고려 codex_bot4
+    → 연세(team/test_submission_a1.zip) 승 23:20  160턴 점수 판정  · 응답 최대 Y 1ms / K 67ms (첫 턴 38 / 212ms)
+[7/8] 시드 3    연세 codex_bot4 vs 고려 team/test_submission_a1.zip
+    → 연세(codex_bot4) 승 21:12  160턴 점수 판정  · 응답 최대 Y 65ms / K 1ms (첫 턴 220 / 37ms)
+[8/8] 시드 3    연세 team/test_submission_a1.zip vs 고려 codex_bot4
+    → 고려(codex_bot4) 승  0:30  94턴 즉시 승리  · 응답 최대 Y 1ms / K 63ms (첫 턴 36 / 214ms)
+
+요약 (8경기, 진영 합산)
+  codex_bot4     4승 0무 4패 · 평균 점수차 +2.8
+  team/test_submission_a1.zip 4승 0무 4패 · 평균 점수차 -2.8
+
+진단: 몰수 0경기 · 명령/출력 문제 0건 · 최대 응답 77ms (제한 300) · 첫 턴 최대 220ms (제한 3000)
+JSON: out/codex_bot4/reports/dev-v1-a1.json

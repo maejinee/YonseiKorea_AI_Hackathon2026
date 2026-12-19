@@ -1,0 +1,74 @@
+{
+  "seeds": "400-409",
+  "swap": true,
+  "workers": 2,
+  "package_sha256": "bc3686df6f8f03213604ecc253de15d851df44168a938c40fecdcfeb8d3152d2",
+  "sources": {
+    "main.py": "919f8857bb2e356c9588bd9a827f3c09501ee6d4aa6efa89140c8ff10e485d05",
+    "search.py": "9ada3a1ae7de866cdf992b463c74ef716a2ed6290bdafa941fe64d16471eaa0c",
+    "world.py": "c2ab78c7df39cb7d7cdcb324eeb836cb72d72a7ee86610bb541694a463492808",
+    "actions.py": "b80a791e7db25cad6c24c21296c699256f89872252148647503e31df4d1d4d2c",
+    "tactical.py": "75b6c0554d1e60811857a1e1cda6de77697c8def12a8e235db1d8ebc90bd7a02",
+    "policy_core.py": "43b4a45349d3ba06803772188eed367e7928a88413d557b85d20fc9296832f55",
+    "protocol.py": "67a5d27ced038de39d7cd3b069bf01786bf4cc9e6c1d39269d1f7e67b185c194",
+    "campus_bot.py": "2568119d19d9def58dd824b06eac332f018f23c0dee24ba1ccddf3169a151e7b",
+    "_generated.py": "8cf113fe574425e1f761911e59fe43394aad147946b07ed4a837e1da6b25fcfc",
+    "submission.json": "ff5431b97ab8dc3d045d053fe1e3148eca20bfe900ec66cd9e7f7f5e542f3de5"
+  },
+  "rivals": {
+    "a2": {
+      "path": "team/test_submission_a2.zip",
+      "sha256": "ea03dccd0c8543400c9a6b85d230b388c91bdfe3c4bfd4ad5073b2e638af0dd1"
+    },
+    "v8": {
+      "path": "team/v8_garrison_20260928_004948.zip",
+      "sha256": "989b1c52075bae0f03b0a06e456bb9631e78443c530892e157ffa1c748d8e6c6"
+    },
+    "bot3": {
+      "path": "out/codex_bot3",
+      "sha256": {
+        "simulation.py": "52841c027150f3747a2c1a37b1417a9cb55377abd0d693787e491128d2d10495",
+        "tactics.py": "0bbffc64baf0cbc76d7fd3d695169a35a2d8c4b6ea0efc55b72b74a9a90a5462",
+        "build.py": "4e86ded081cae830156e3bd494e8a044909363c68a691e4a928b7088f15b3755",
+        "campus_bot.py": "2568119d19d9def58dd824b06eac332f018f23c0dee24ba1ccddf3169a151e7b",
+        "baseline.py": "6bb592acef940b3c79161174adc2ec34fc10751ecdc01cff2f2e148b0f9fcf11",
+        "_generated.py": "8cf113fe574425e1f761911e59fe43394aad147946b07ed4a837e1da6b25fcfc",
+        "protocol.py": "67a5d27ced038de39d7cd3b069bf01786bf4cc9e6c1d39269d1f7e67b185c194",
+        "legacy_tactics.py": "ad462b679b227b21570450425969164872c5d144b38e4d5ae6ca6001990c83e2",
+        "alpha_policy.py": "f4af5d14c2a5a3d060fe248e9658e5090d466abc6d4beaf7c3848d3083e91fd3",
+        "main.py": "4d2a1aec2b54ca1954053acc37acf7fd71b96cd539841c7195f47cef1745fb22"
+      }
+    },
+    "a1": {
+      "path": "team/test_submission_a1.zip",
+      "sha256": "06b1bdb66c34adfbf57832a0eba5655ad659082b8c346e1acf6b31c84d8e484e"
+    },
+    "codex": {
+      "path": "out/codex_bot",
+      "sha256": {
+        "campus_bot.py": "2568119d19d9def58dd824b06eac332f018f23c0dee24ba1ccddf3169a151e7b",
+        "_generated.py": "8cf113fe574425e1f761911e59fe43394aad147946b07ed4a837e1da6b25fcfc",
+        "protocol.py": "67a5d27ced038de39d7cd3b069bf01786bf4cc9e6c1d39269d1f7e67b185c194",
+        "strategy.py": "66291c4663e5e5acd559b64aeff5a15a714bc693e37ab5047648f5dc8e2ed7da",
+        "search.py": "34cc73421e056d857549d28523ada709c6531152e4a0e08b8f8eddbad5073e45",
+        "main.py": "2e2f3488d25da31b725bf644373a8c01d7616fb5dde34311d01cd081db5a22ef"
+      }
+    },
+    "bot2": {
+      "path": "out/codex_bot2",
+      "sha256": {
+        "tactics.py": "ad462b679b227b21570450425969164872c5d144b38e4d5ae6ca6001990c83e2",
+        "build.py": "665ecdc76d196b11a5ddfc2d03f60591ad8f061deb90ed20def092ef9560c880",
+        "campus_bot.py": "2568119d19d9def58dd824b06eac332f018f23c0dee24ba1ccddf3169a151e7b",
+        "baseline.py": "6bb592acef940b3c79161174adc2ec34fc10751ecdc01cff2f2e148b0f9fcf11",
+        "_generated.py": "8cf113fe574425e1f761911e59fe43394aad147946b07ed4a837e1da6b25fcfc",
+        "protocol.py": "67a5d27ced038de39d7cd3b069bf01786bf4cc9e6c1d39269d1f7e67b185c194",
+        "main.py": "20a0c1b8436dd2ecb9eff075b05cba103c8c152d7de1f774e8c2843cffe3ba01"
+      }
+    },
+    "v2": {
+      "path": "team/v2_squads_20260927_160201.zip",
+      "sha256": "ba705df1be65fe721535a4b3b1834e1bd8a142d882bcaf269043bca5c306095f"
+    }
+  }
+}

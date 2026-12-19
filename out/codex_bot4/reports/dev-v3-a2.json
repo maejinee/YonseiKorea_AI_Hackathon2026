@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "reports/dev-v3.zip": {
+      "W": 3,
+      "D": 0,
+      "L": 1,
+      "margin": 29
+    },
+    "team/test_submission_a2.zip": {
+      "W": 1,
+      "D": 0,
+      "L": 3,
+      "margin": -29
+    }
+  },
+  "matches": [
+    {
+      "seed": 0,
+      "Y": "reports/dev-v3.zip",
+      "K": "team/test_submission_a2.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "score",
+        "score": {
+          "Y": 17,
+          "K": 16
+        },
+        "turns": 160,
+        "seed": 0
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 201.89,
+          "max_response_ms": 90.56
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 38.68,
+          "max_response_ms": 0.81
+        }
+      },
+      "replay": "out/codex_bot4/replays/dev-v3-a2/s0_reports_dev-v3_zip-vs-team_test_submission_a2_zip.json"
+    },
+    {
+      "seed": 0,
+      "Y": "team/test_submission_a2.zip",
+      "K": "reports/dev-v3.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "score",
+        "score": {
+          "Y": 20,
+          "K": 17
+        },
+        "turns": 160,
+        "seed": 0
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 40.51,
+          "max_response_ms": 0.9
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 214.46,
+          "max_response_ms": 94.43
+        }
+      },
+      "replay": "out/codex_bot4/replays/dev-v3-a2/s0_team_test_submission_a2_zip-vs-reports_dev-v3_zip.json"
+    },
+    {
+      "seed": 58,
+      "Y": "reports/dev-v3.zip",
+      "K": "team/test_submission_a2.zip",
+      "result": {
+        "winner": "Y",
+        "reason": "score",
+        "score": {
+          "Y": 16,
+          "K": 13
+        },
+        "turns": 160,
+        "seed": 58
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 220.92,
+          "max_response_ms": 111.34
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 36.1,
+          "max_response_ms": 0.94
+        }
+      },
+      "replay": "out/codex_bot4/replays/dev-v3-a2/s58_reports_dev-v3_zip-vs-team_test_submission_a2_zip.json"
+    },
+    {
+      "seed": 58,
+      "Y": "team/test_submission_a2.zip",
+      "K": "reports/dev-v3.zip",
+      "result": {
+        "winner": "K",
+        "reason": "instant",
+        "score": {
+          "Y": 0,
+          "K": 28
+        },
+        "turns": 105,
+        "seed": 58
+      },
+      "diagnostics": {
+        "Y": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 39.82,
+          "max_response_ms": 1.13
+        },
+        "K": {
+          "issues": [],
+          "warnings": [],
+          "first_turn_ms": 218.35,
+          "max_response_ms": 97.75
+        }
+      },
+      "replay": "out/codex_bot4/replays/dev-v3-a2/s58_team_test_submission_a2_zip-vs-reports_dev-v3_zip.json"
+    }
+  ]
+}
