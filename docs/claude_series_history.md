@@ -1,73 +1,73 @@
-# Claude 시리즈 정리 (제출 → 리플레이 문제 → 해결)
+# Claude Series Log (submission → problems seen in replays → fixes)
 
-제출 순서: a7 → claude5 → a8 → claude6 → claude7+ → claude8
-평가는 모두 서버 속도 에뮬레이션(로컬보다 약 11배 느린 서버를 작업량으로 흉내)으로 했다. 수치는 그때 측정한 승률이다.
-
----
-
-## 1. a7 제출 (9/29, 5위)
-**리플레이에서 본 문제**
-- ACE, tAIger, 붉은산호초에게 짐. 셋 다 깃발병을 3~5명으로 적게 쓰고 전투병을 몰아서 씀(10턴에 전투병 +7).
-- 우리 깃발병이 많이 죽음(40턴까지 2.4명). 13~16턴에 우리 공학관을 뺏김.
-- 막판 역전: 마지막 5턴 광장 손실 35번, 탈취 22번(600판).
-
-**해결 → claude4, claude5**
-- 깃발병 상한 4/4/4, 깃발병을 위험한 곳에 덜 보내기(danger_mult 0.3).
-- 첫 턴 계획 탐색 되살리기: a7은 20판 중 17판에서 기본 계획만 골랐다. 맵 종류별 계획 10개를 넣고 선택 규칙을 완화했다.
-- 종반 경비: 마지막 6턴에 점수 2 이상 건물을 지킴.
-
-## 2. claude5 제출 (9/30 오전, 2위, 1위 tAIger)
-**리플레이·측정에서 본 문제**
-- 몰빵형 팀들은 이겼지만 tAIger에게 짐.
-- 같은 시기 a8이 claude5를 77%로 이김. a8이 바탕으로 더 강했다.
-
-**해결 → claude6 (1차)**
-- a8 위에 claude5의 개선을 옮김: 맵 경로 계획(첫 턴에 "어떤 건물을 어떤 순서로" 후보를 만들어 45턴 평가), 종반 경비.
-- a8_perf 속도 최적화를 합침(결정은 같고 서버에서 탐색량만 늘어남).
-- 깃발병 상한 4는 a8에서는 효과 없음: a8은 이미 깃발병을 잘 살림(손실 1.2명).
-
-## 3. a8 제출 (9/30 오후, 7위)
-**리플레이에서 본 문제**
-- tAIger가 우리 깃발병을 게임당 9.3명 잡고 자기는 2.5명만 잃음.
-- 죽은 우리 깃발병 101명 중 96명은 죽기 한 턴 전에 이미 도망칠 칸이 없었음.
-- tAIger 방식: 이동 중인 깃발병을 반경 3칸 안 2.7배 병력으로 뒤에서 쫓아 가장자리로 몰아 잡음.
-- tAIger는 깃발병 뒤에 전투병을 붙여 다님. 깃발병 호위율이 실전 상위 팀 69~70%, 우리 58%.
-
-**해결 → claude6 (최종)**
-- 무리 사냥(hn): 주변 병력이 2배 이상이면 적 깃발병의 다음 칸·현재 칸·퇴로를 막아 잡음. 대 a8 53% → 63.5%.
-- 깃발병 호위(ec): 적이 가까운 깃발병에 전투병을 붙임. 호위율 58% → 71%, 대 a8 76%.
-- 흉내봇 simt(team/sim_tiger_hunt*.zip)를 만들어 tAIger 대비 실험에 사용.
-
-## 4. claude6 제출 (10/1 오전, 3위)
-**리플레이에서 본 문제**
-- tAIger와는 접전이 됐지만 신인 팀(연세대학교인공지능학과, 야르렁파티, 하면해)에게 짐.
-- 0~60턴 학생회관 보유 턴이 우리 12~35, 상대 65~77. 우리 학생회관을 깃발병 1명(+전투병 0~2)에게 뺏김.
-- 우리 경제 건물이 비어 있는 턴 28~42%, 신인 팀 1~11%. a8 계열 경비는 적에게 노출되지 않은 구석 건물을 아예 비워 둠.
-
-**해결 → claude7, claude7+**
-- 팀의 a11(claude6 개선이 들어간 버전) 위에 학생회관 바닥 경비(ef=1): 학생회관에 항상 전투병 1명. 비어 있는 턴 61% → 34%.
-- a10에게 지던 원인은 계산 시간(0.15초)이었음. 같은 봇끼리 0.18초 쪽이 약 6%p 유리. 그래서 0.165초로 올린 claude7+를 제출.
-- 제출 ZIP은 환경변수를 읽지 않도록 빌드(out/make_noenv.py).
-
-## 5. claude7+ 제출 (10/1 오후, 4위)
-**리플레이에서 본 문제**
-- 5판 모두 짐. 수입은 같았지만 공학관 보유 턴에서 밀림(뉴비입니다 8 대 27, tAIger 17 대 30). 공학관이 없으면 전투병 단가가 2가 아니라 3이다.
-- 넓게 보면 잃은 건물 232번 중 73%가 비어 있을 때였고, 보급소·방송국·도서관 등 모든 종류에 퍼져 있음.
-
-**해결 → claude8**
-- 모든 건물을 지키는 일반 경비(gf)를 시험했지만 크게 손해(병력이 경비에 묶임). 저가치 건물은 지키지 말고 다시 빼앗는 편이 낫다.
-- 원칙: 수입·단가를 정하는 경제 건물(학생회관·공학관)만 지킨다.
-- claude8 = 팀의 a12(공학관 반응 경비) + 학생회관 바닥 경비 + 0.165초.
-
-## 6. claude8 (최종 후보)
-- 16개 상대, 몰수 제외 약 1,480판: claude8 69.8%, a12 66.9%. 12개 상대에서 같거나 나음, 크게 지는 상대 없음.
-- 맞대결: 대 claude7+ 52%(200판), 대 a12 51승 3무 46패(100판).
-- 제출 파일: out/claude8/claude8_noenv.zip
+Submission order: a7 → claude5 → a8 → claude6 → claude7+ → claude8
+All evaluation used server-speed emulation (emulating, by workload, a server about 11× slower than local). The numbers are win rates measured at the time.
 
 ---
 
-### 과정에서 배운 것
-- 결과 변동이 커서 100~200판 차이는 믿기 어렵다. 500판 이상, 다른 시드에서 다시 확인한다.
-- 맵 유형별 약점은 한 데이터에서 찾으면 대부분 우연이다. 찾기와 검증은 다른 시드로 나눈다.
-- 대전을 너무 많이 동시에 돌리면 시간 초과 몰수가 섞인다. 동시 실행은 8경기 이하로 하고, 몰수 경기는 빼고 비교한다.
-- 각 봇의 자세한 근거: out/claude6/NOTES.md, out/claude7/NOTES.md, out/claude8/NOTES.md
+## 1. a7 submitted (9/29, 5th place)
+**Problems seen in replays**
+- Lost to ACE, tAIger and 붉은산호초. All three used few flag carriers (3–5) and massed combat units (+7 combat units by turn 10).
+- Many of our flag carriers died (2.4 by turn 40). We lost our Engineering Hall around turns 13–16.
+- Late reversals: in the last 5 turns, plazas were lost 35 times and captured 22 times (600 games).
+
+**Fixes → claude4, claude5**
+- Flag carrier cap 4/4/4; send flag carriers into danger less often (danger_mult 0.3).
+- Revived the first-turn plan search: a7 picked only the default plan in 17 of 20 games. Added 10 plans per map type and relaxed the selection rule.
+- Endgame guards: guard buildings worth 2 or more points in the last 6 turns.
+
+## 2. claude5 submitted (9/30 morning, 2nd place; 1st was tAIger)
+**Problems seen in replays and measurements**
+- Beat the all-in teams but lost to tAIger.
+- At the same time, a8 beat claude5 77% of the time; a8 was the stronger base.
+
+**Fixes → claude6 (first pass)**
+- Ported claude5's improvements onto a8: map route planning (on the first turn, build candidates for "which buildings in which order" and evaluate them over 45 turns) and endgame guards.
+- Merged the a8_perf speed optimization (same decisions, but more search on the server).
+- A flag carrier cap of 4 had no effect on a8: a8 already keeps its flag carriers alive well (1.2 lost).
+
+## 3. a8 submitted (9/30 afternoon, 7th place)
+**Problems seen in replays**
+- tAIger killed 9.3 of our flag carriers per game while losing only 2.5 of its own.
+- Of our 101 flag carriers that died, 96 already had no cell to escape to one turn before dying.
+- tAIger's method: chase a moving flag carrier from behind with 2.7× the force within a 3-cell radius and pin it against the edge.
+- tAIger keeps combat units right behind its flag carriers. The escort rate of top teams in real games was 69–70%; ours was 58%.
+
+**Fixes → claude6 (final)**
+- Pack hunting (hn): when nearby forces are at least double, block an enemy flag carrier's next cell, current cell and escape routes to catch it. Against a8: 53% → 63.5%.
+- Flag carrier escorts (ec): attach combat units to flag carriers that have enemies nearby. Escort rate 58% → 71%; 76% against a8.
+- Built an imitation bot, simt (team/sim_tiger_hunt*.zip), to test against tAIger's play.
+
+## 4. claude6 submitted (10/1 morning, 3rd place)
+**Problems seen in replays**
+- Close games with tAIger, but losses to newer teams (연세대학교인공지능학과, 야르렁파티, 하면해).
+- Turns holding the Student Union in turns 0–60: 12–35 for us, 65–77 for opponents. Our Student Union was taken by a single flag carrier (plus 0–2 combat units).
+- Our economic buildings sat empty on 28–42% of turns, versus 1–11% for the newer teams. The a8-family guard logic left corner buildings not exposed to the enemy completely empty.
+
+**Fixes → claude7, claude7+**
+- On the team's a11 (the version with claude6's improvements), added a minimum guard on the Student Union (ef=1): always one combat unit there. Empty turns 61% → 34%.
+- Losses to a10 came from compute time (0.15 s). Between identical bots, the 0.18 s side had about a 6-point edge, so claude7+ was submitted with 0.165 s.
+- The submission ZIP is built so that it does not read environment variables (out/make_noenv.py).
+
+## 5. claude7+ submitted (10/1 afternoon, 4th place)
+**Problems seen in replays**
+- Lost all 5 games. Income was even, but we trailed in turns holding the Engineering Hall (뉴비입니다 8 vs 27, tAIger 17 vs 30). Without the Engineering Hall, a combat unit costs 3 instead of 2.
+- More broadly, 73% of the 232 buildings we lost were empty at the time, spread across every type: supply depots, broadcasting stations, libraries and more.
+
+**Fixes → claude8**
+- Tested a general guard on all buildings (gf), which cost a lot (forces tied up guarding). Low-value buildings are better left unguarded and retaken.
+- Principle: guard only the economic buildings that set income and unit cost (Student Union, Engineering Hall).
+- claude8 = the team's a12 (reactive Engineering Hall guard) + minimum Student Union guard + 0.165 s.
+
+## 6. claude8 (final candidate)
+- Against 16 opponents, about 1,480 games excluding forfeits: claude8 69.8%, a12 66.9%. Equal or better against 12 opponents, with no opponent it loses to badly.
+- Head to head: 52% against claude7+ (200 games); 51 wins, 3 draws, 46 losses against a12 (100 games).
+- Submission file: out/claude8/claude8_noenv.zip
+
+---
+
+### Lessons learned
+- Results vary a lot, so differences over 100–200 games are hard to trust. Recheck with 500+ games on different seeds.
+- Map-type weaknesses found in one data set are mostly chance. Use different seeds for finding and for verifying.
+- Running too many matches at once mixes in timeout forfeits. Run 8 games or fewer at a time, and leave forfeited games out of comparisons.
+- Detailed reasoning for each bot: out/claude6/NOTES.md, out/claude7/NOTES.md, out/claude8/NOTES.md
